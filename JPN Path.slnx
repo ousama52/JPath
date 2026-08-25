@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="JPN Path.csproj" />
+  <Project Path="src/JpnPath.Core/JpnPath.Core.csproj" />
+  <Project Path="tests/JpnPath.Core.Tests/JpnPath.Core.Tests.csproj" />
+</Solution>

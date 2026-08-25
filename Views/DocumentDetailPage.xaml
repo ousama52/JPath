@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.DocumentDetailPage"
+    x:DataType="vm:DocumentDetailViewModel"
+    Title="{loc:Translate Nav_Documents}">
+
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <!-- What the procedure requires. Read only: this is reference data. -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="6">
+                    <Label Style="{StaticResource ScreenTitle}"
+                           Text="{Binding LocalizedName}"
+                           SemanticProperties.HeadingLevel="Level1" />
+
+                    <Label Style="{StaticResource JapaneseTerm}" Text="{Binding JapaneseName}" />
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6">
+                        <Label Grid.Column="0" Style="{StaticResource StatusGlyph}" Text="{Binding LevelGlyph}" />
+                        <Label Grid.Column="1" Style="{StaticResource StatusText}" Text="{Binding LevelText}" />
+                    </Grid>
+
+                    <Label Style="{StaticResource BodyText}" Text="{Binding Description}" />
+
+                    <BoxView Style="{StaticResource Divider}" />
+
+                    <Label Style="{StaticResource MutedText}" Text="{loc:Translate Document_WhyNeeded}" />
+                    <Label Style="{StaticResource BodyText}" Text="{Binding Reason}" />
+
+                    <Label Style="{StaticResource MutedText}" Text="{Binding ProvidedByText}" />
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{Binding MaximumAgeText}"
+                           IsVisible="{Binding HasMaximumAge}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- The official source, and whether it has been re-checked. -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding HasSource}">
+                <VerticalStackLayout Spacing="6">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Source_Official}" />
+                    <Label Style="{StaticResource BodyText}" Text="{Binding SourceOrganization}" />
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{loc:Translate Source_NotVerified_Help}"
+                           IsVisible="{Binding SourceNeedsVerification}" />
+
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Action_OpenSource}"
+                            Command="{Binding OpenSourceCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- What the user actually holds. -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="4">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Documents_Yours}"
+                           SemanticProperties.HeadingLevel="Level2" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Document_Status}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding Statuses}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding SelectedStatus}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Document_IssueDate}" />
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox IsChecked="{Binding HasIssueDate}"
+                                  MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                        <DatePicker Date="{Binding IssueDate}"
+                                    IsEnabled="{Binding HasIssueDate}"
+                                    MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                    </HorizontalStackLayout>
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{Binding FreshnessText}"
+                           IsVisible="{Binding HasFreshnessText}" />
+
+                    <StackLayout IsVisible="{Binding ExpiryApplicable}">
+                        <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Document_ExpiryDate}" />
+                        <HorizontalStackLayout Spacing="8">
+                            <CheckBox IsChecked="{Binding HasExpiryDate}"
+                                      MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                            <DatePicker Date="{Binding ExpiryDate}"
+                                        IsEnabled="{Binding HasExpiryDate}"
+                                        MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                        </HorizontalStackLayout>
+                    </StackLayout>
+
+                    <BoxView Style="{StaticResource Divider}" Margin="0,8" />
+
+                    <HorizontalStackLayout Spacing="8" IsVisible="{Binding OriginalRequired}">
+                        <CheckBox IsChecked="{Binding OriginalAvailable}"
+                                  MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                        <Label Style="{StaticResource BodyText}"
+                               VerticalOptions="Center"
+                               Text="{loc:Translate Document_Original}" />
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout Spacing="8" IsVisible="{Binding CopyRequired}">
+                        <CheckBox IsChecked="{Binding CopyAvailable}"
+                                  MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                        <Label Style="{StaticResource BodyText}"
+                               VerticalOptions="Center"
+                               Text="{loc:Translate Document_Copy}" />
+                    </HorizontalStackLayout>
+
+                    <!-- Translation tracking, shown only when a translation is expected. -->
+                    <StackLayout IsVisible="{Binding TranslationRequired}">
+                        <HorizontalStackLayout Spacing="8">
+                            <CheckBox IsChecked="{Binding TranslationAvailable}"
+                                      MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                            <Label Style="{StaticResource BodyText}"
+                                   VerticalOptions="Center"
+                                   Text="{loc:Translate Document_Translation}" />
+                        </HorizontalStackLayout>
+
+                        <HorizontalStackLayout Spacing="8">
+                            <CheckBox IsChecked="{Binding TranslationChecked}"
+                                      MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                            <Label Style="{StaticResource BodyText}"
+                                   VerticalOptions="Center"
+                                   Text="{loc:Translate Document_TranslationChecked}" />
+                        </HorizontalStackLayout>
+                    </StackLayout>
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Document_Notes}" />
+                    <Editor Style="{StaticResource FormEditor}" Text="{Binding Notes}" />
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{loc:Translate Document_AttachmentLocalOnly}"
+                           Margin="0,8,0,0" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{Binding StatusMessage}"
+                   IsVisible="{Binding HasStatus}" />
+
+            <HorizontalStackLayout Spacing="8">
+                <Button Style="{StaticResource PrimaryButton}"
+                        Text="{loc:Translate Action_Save}"
+                        Command="{Binding SaveCommand}" />
+
+                <Button Style="{StaticResource SecondaryButton}"
+                        Text="{loc:Translate Action_Back}"
+                        Command="{Binding GoBackCommand}" />
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

@@ -1,0 +1,1519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Action_Add" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Action_Back" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Action_Call" xml:space="preserve">
+    <value>電話する</value>
+  </data>
+  <data name="Action_Cancel" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="Action_Clear" xml:space="preserve">
+    <value>クリア</value>
+  </data>
+  <data name="Action_Close" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="Action_Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Action_Edit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Action_Email" xml:space="preserve">
+    <value>メール</value>
+  </data>
+  <data name="Action_Finish" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="Action_MarkComplete" xml:space="preserve">
+    <value>完了にする</value>
+  </data>
+  <data name="Action_MarkIncomplete" xml:space="preserve">
+    <value>未完了に戻す</value>
+  </data>
+  <data name="Action_Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="Action_OpenSource" xml:space="preserve">
+    <value>公式情報源を開く</value>
+  </data>
+  <data name="Action_Refresh" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="Action_Regenerate" xml:space="preserve">
+    <value>チェックリストを再生成</value>
+  </data>
+  <data name="Action_Retry" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="Action_Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Action_Search" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="AppLanguage_Burmese" xml:space="preserve">
+    <value>ビルマ語</value>
+  </data>
+  <data name="AppLanguage_English" xml:space="preserve">
+    <value>英語</value>
+  </data>
+  <data name="AppLanguage_Japanese" xml:space="preserve">
+    <value>日本語</value>
+  </data>
+  <data name="App_Name" xml:space="preserve">
+    <value>JPN Path</value>
+  </data>
+  <data name="App_Tagline" xml:space="preserve">
+    <value>日本準備を整える</value>
+  </data>
+  <data name="AppointmentType_Bank" xml:space="preserve">
+    <value>銀行</value>
+  </data>
+  <data name="AppointmentType_CityHall" xml:space="preserve">
+    <value>市区町村役場</value>
+  </data>
+  <data name="AppointmentType_Company" xml:space="preserve">
+    <value>会社</value>
+  </data>
+  <data name="AppointmentType_Embassy" xml:space="preserve">
+    <value>大使館・総領事館</value>
+  </data>
+  <data name="AppointmentType_Immigration" xml:space="preserve">
+    <value>出入国在留管理庁</value>
+  </data>
+  <data name="AppointmentType_Medical" xml:space="preserve">
+    <value>医療</value>
+  </data>
+  <data name="AppointmentType_Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="AppointmentType_School" xml:space="preserve">
+    <value>学校</value>
+  </data>
+  <data name="Appointment_Reminder" xml:space="preserve">
+    <value>通知する</value>
+  </data>
+  <data name="Appointment_ReminderHours" xml:space="preserve">
+    <value>何時間前</value>
+  </data>
+  <data name="Appointment_When" xml:space="preserve">
+    <value>日時</value>
+  </data>
+  <data name="Appointment_Where" xml:space="preserve">
+    <value>場所</value>
+  </data>
+  <data name="Appointments_Empty" xml:space="preserve">
+    <value>予約はありません。</value>
+  </data>
+  <data name="Appointments_Title" xml:space="preserve">
+    <value>予約</value>
+  </data>
+  <data name="Checklist_Empty" xml:space="preserve">
+    <value>タスクがありません。プロフィールを作成するとチェックリストが生成されます。</value>
+  </data>
+  <data name="Checklist_FilterAll" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Checklist_FilterMandatory" xml:space="preserve">
+    <value>必須のみ</value>
+  </data>
+  <data name="Checklist_FilterOutstanding" xml:space="preserve">
+    <value>未完了</value>
+  </data>
+  <data name="Checklist_FilterStage" xml:space="preserve">
+    <value>段階別</value>
+  </data>
+  <data name="Checklist_ItemsInStage" xml:space="preserve">
+    <value>{0} 件</value>
+  </data>
+  <data name="Checklist_NoMatch" xml:space="preserve">
+    <value>この絞り込みに該当するタスクはありません。</value>
+  </data>
+  <data name="Checklist_Regenerated" xml:space="preserve">
+    <value>回答内容からチェックリストを更新しました。完了済みの項目は保持されます。</value>
+  </data>
+  <data name="Checklist_Title" xml:space="preserve">
+    <value>チェックリスト</value>
+  </data>
+  <data name="Common_All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Common_Loading" xml:space="preserve">
+    <value>読み込み中</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>いいえ</value>
+  </data>
+  <data name="Common_None" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="Common_NotSet" xml:space="preserve">
+    <value>未設定</value>
+  </data>
+  <data name="Common_Offline" xml:space="preserve">
+    <value>オフラインで動作</value>
+  </data>
+  <data name="Common_Optional" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="Common_Unknown" xml:space="preserve">
+    <value>わからない</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>はい</value>
+  </data>
+  <data name="Cond_Category1_Explain" xml:space="preserve">
+    <value>所属機関はカテゴリー1のため、通常は会社側の提出書類が少なくなります。</value>
+  </data>
+  <data name="Cond_Category2Or3_Explain" xml:space="preserve">
+    <value>所属機関はカテゴリー2または3のため、通常は法定調書合計表を提出します。</value>
+  </data>
+  <data name="Cond_Category3Or4_ConfirmExplain" xml:space="preserve">
+    <value>所属機関はカテゴリー3または4です。この申告書が該当するかは本アプリでは確認できていません。雇用主または出入国在留管理庁にご確認ください。</value>
+  </data>
+  <data name="Cond_Category3Or4_Explain" xml:space="preserve">
+    <value>所属機関はカテゴリー3または4のため、通常は会社側の書類が多くなります。</value>
+  </data>
+  <data name="Cond_DegreeExperienceOptional_Explain" xml:space="preserve">
+    <value>学歴があるため、職歴資料は主たる証明ではなく補足資料となることが一般的です。</value>
+  </data>
+  <data name="Cond_Dispatch_Explain" xml:space="preserve">
+    <value>派遣による就労のため、通常は派遣に関する資料が必要です。当局にご確認ください。</value>
+  </data>
+  <data name="Cond_HasDegree_Explain" xml:space="preserve">
+    <value>大学等を卒業しているとご回答いただいたため、卒業証明書が学歴の証明資料となります。</value>
+  </data>
+  <data name="Cond_HasLanguageCert_Explain" xml:space="preserve">
+    <value>日本語の資格をお持ちのため、添付すると能力の証明に役立ちます。</value>
+  </data>
+  <data name="Cond_HasQualification_Explain" xml:space="preserve">
+    <value>資格をお持ちとご回答いただいたため、証明資料を添付してください。</value>
+  </data>
+  <data name="Cond_LanguageWork_Explain" xml:space="preserve">
+    <value>語学に関する業務のため、通常は日本語能力の証明が求められます。認められる資料は当局にご確認ください。</value>
+  </data>
+  <data name="Cond_NoDegreeUseExperience_Explain" xml:space="preserve">
+    <value>学歴による証明ができない場合、通常は職歴が証明資料となります。必要年数は業務内容により異なるため、当局にご確認ください。</value>
+  </data>
+  <data name="Cond_NoDegree_Explain" xml:space="preserve">
+    <value>大学等を卒業していないとご回答いただいたため、卒業証明書による証明は該当しません。</value>
+  </data>
+  <data name="Cond_NoQualification_Explain" xml:space="preserve">
+    <value>資格をお持ちでないとご回答いただきました。</value>
+  </data>
+  <data name="Cond_NotCategory1_Explain" xml:space="preserve">
+    <value>この書類はカテゴリー1の所属機関のみが対象です。</value>
+  </data>
+  <data name="Cond_NotCategory2Or3_Explain" xml:space="preserve">
+    <value>この書類はカテゴリー2または3の所属機関が対象です。</value>
+  </data>
+  <data name="Cond_NotCategory3Or4_Explain" xml:space="preserve">
+    <value>この書類はカテゴリー3または4の所属機関が対象です。</value>
+  </data>
+  <data name="Cond_NotDispatch_Explain" xml:space="preserve">
+    <value>派遣による就労ではありません。</value>
+  </data>
+  <data name="Cond_NotLanguageWork_Explain" xml:space="preserve">
+    <value>語学に関する業務ではないため、任意の補足資料となります。</value>
+  </data>
+  <data name="Cond_Summary_AcademicRoute" xml:space="preserve">
+    <value>学歴により異なります</value>
+  </data>
+  <data name="Cond_Summary_Category1" xml:space="preserve">
+    <value>カテゴリー1の所属機関の場合</value>
+  </data>
+  <data name="Cond_Summary_Category2Or3" xml:space="preserve">
+    <value>カテゴリー2または3の所属機関の場合</value>
+  </data>
+  <data name="Cond_Summary_Category3Or4" xml:space="preserve">
+    <value>カテゴリー3または4の所属機関の場合</value>
+  </data>
+  <data name="Cond_Summary_Dispatch" xml:space="preserve">
+    <value>派遣かどうかにより異なります</value>
+  </data>
+  <data name="Cond_Summary_ExperienceRoute" xml:space="preserve">
+    <value>職歴により異なります</value>
+  </data>
+  <data name="Cond_Summary_LanguageWork" xml:space="preserve">
+    <value>語学に関する業務かどうかにより異なります</value>
+  </data>
+  <data name="ContactType_CompanyRepresentative" xml:space="preserve">
+    <value>会社担当者</value>
+  </data>
+  <data name="ContactType_EmergencyContact" xml:space="preserve">
+    <value>緊急連絡先</value>
+  </data>
+  <data name="ContactType_Employer" xml:space="preserve">
+    <value>雇用主</value>
+  </data>
+  <data name="ContactType_Friend" xml:space="preserve">
+    <value>友人</value>
+  </data>
+  <data name="ContactType_Landlord" xml:space="preserve">
+    <value>大家</value>
+  </data>
+  <data name="ContactType_Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="ContactType_School" xml:space="preserve">
+    <value>学校</value>
+  </data>
+  <data name="Contact_Email" xml:space="preserve">
+    <value>メール</value>
+  </data>
+  <data name="Contact_IsEmergency" xml:space="preserve">
+    <value>緊急画面に表示する</value>
+  </data>
+  <data name="Contact_Name" xml:space="preserve">
+    <value>名前</value>
+  </data>
+  <data name="Contact_Organization" xml:space="preserve">
+    <value>所属</value>
+  </data>
+  <data name="Contact_Phone" xml:space="preserve">
+    <value>電話番号</value>
+  </data>
+  <data name="Contacts_Empty" xml:space="preserve">
+    <value>連絡先が登録されていません。</value>
+  </data>
+  <data name="Contacts_Title" xml:space="preserve">
+    <value>連絡先</value>
+  </data>
+  <data name="DeadlineStatus_Cancelled" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="DeadlineStatus_Completed" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="DeadlineStatus_DueToday" xml:space="preserve">
+    <value>本日期限</value>
+  </data>
+  <data name="DeadlineStatus_Overdue" xml:space="preserve">
+    <value>期限超過</value>
+  </data>
+  <data name="DeadlineStatus_Upcoming" xml:space="preserve">
+    <value>予定</value>
+  </data>
+  <data name="Deadline_DaysOverdue" xml:space="preserve">
+    <value>{0} 日超過</value>
+  </data>
+  <data name="Deadline_DaysRemaining" xml:space="preserve">
+    <value>残り {0} 日</value>
+  </data>
+  <data name="Deadline_DueDate" xml:space="preserve">
+    <value>期限日</value>
+  </data>
+  <data name="Deadline_DueTodayLabel" xml:space="preserve">
+    <value>本日期限</value>
+  </data>
+  <data name="Deadline_ReminderDays" xml:space="preserve">
+    <value>何日前に通知するか</value>
+  </data>
+  <data name="Deadline_Title_Field" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Deadlines_Empty" xml:space="preserve">
+    <value>期限はありません。</value>
+  </data>
+  <data name="Deadlines_Title" xml:space="preserve">
+    <value>期限</value>
+  </data>
+  <data name="Disclaimer_Acknowledge" xml:space="preserve">
+    <value>理解しました</value>
+  </data>
+  <data name="Disclaimer_Full" xml:space="preserve">
+    <value>JPN Path は情報整理と準備のためのアプリです。日本政府のサービス、出入国在留管理庁、弁護士、行政書士、査証代行サービスではありません。要件は変更される場合があり、個々の状況により異なる場合があります。最新の要件は適切な公的機関にご確認ください。</value>
+  </data>
+  <data name="Disclaimer_Short" xml:space="preserve">
+    <value>情報整理・準備のためのアプリであり、政府のサービスではありません。</value>
+  </data>
+  <data name="Doc_CoeApplicationForm_Desc" xml:space="preserve">
+    <value>在留資格認定証明書の交付申請書です。出入国在留管理庁が公開している最新の様式を使用してください。</value>
+  </data>
+  <data name="Doc_CoeOriginal_Desc" xml:space="preserve">
+    <value>日本で交付され送付される在留資格認定証明書の原本です。有効期間があるため、査証申請と渡航の予定に注意してください。</value>
+  </data>
+  <data name="Doc_CoePhotograph_Desc" xml:space="preserve">
+    <value>所定の規格に適合した最近の写真です。サイズと撮影時期の要件を確認してください。</value>
+  </data>
+  <data name="Doc_CoeReturnEnvelope_Desc" xml:space="preserve">
+    <value>提出方法によっては、切手を貼付した返信用封筒が必要です。申請方法により異なります。</value>
+  </data>
+  <data name="Doc_CompanyBusinessOutline_Desc" xml:space="preserve">
+    <value>会社案内や事業内容説明書など、事業内容を明らかにする資料です。</value>
+  </data>
+  <data name="Doc_CompanyFinancials_Desc" xml:space="preserve">
+    <value>直近の年度の決算文書の写しです。雇用主が用意します。</value>
+  </data>
+  <data name="Doc_CompanyListing_Desc" xml:space="preserve">
+    <value>上場企業や公的機関の場合、その地位を証明する資料です。雇用主が用意します。</value>
+  </data>
+  <data name="Doc_CompanyRegistration_Desc" xml:space="preserve">
+    <value>会社の登記事項証明書です。通常は発行後間もないものが求められます。</value>
+  </data>
+  <data name="Doc_DegreeCertificate_Desc" xml:space="preserve">
+    <value>従事する業務に関連する学歴の証明資料です。外国語の書類には通常、日本語訳が求められます。</value>
+  </data>
+  <data name="Doc_DispatchArrangement_Desc" xml:space="preserve">
+    <value>他社へ派遣される場合、その派遣に関する資料も通常必要です。</value>
+  </data>
+  <data name="Doc_EmploymentContract_Desc" xml:space="preserve">
+    <value>職務内容、報酬、就業時間、契約期間等を明示した雇用主からの書類です。</value>
+  </data>
+  <data name="Doc_JapaneseLanguage_Desc" xml:space="preserve">
+    <value>日本語能力試験の認定書等の資料です。翻訳、通訳、語学指導に関する業務の場合に特に関係します。</value>
+  </data>
+  <data name="Doc_JobDescription_Desc" xml:space="preserve">
+    <value>実際に従事する業務内容を明らかにする雇用主からの資料です。業務内容は在留資格に適合する必要があります。</value>
+  </data>
+  <data name="Doc_Passport_Desc" xml:space="preserve">
+    <value>手続き期間および日本滞在中、パスポートは有効である必要があります。有効期限を早めに確認してください。</value>
+  </data>
+  <data name="Doc_ProfessionalQualification_Desc" xml:space="preserve">
+    <value>IT等の資格の証明書です。認められる資格は当局が定めます。</value>
+  </data>
+  <data name="Doc_RepresentativeDeclaration_Desc" xml:space="preserve">
+    <value>所属機関の代表者が署名する申告書です。該当するかは本アプリでは確認できていません。雇用主または出入国在留管理庁にご確認ください。</value>
+  </data>
+  <data name="Doc_ResidenceCard_Desc" xml:space="preserve">
+    <value>入国時に交付されるか、住居地に送付されます。常に携帯し、有効期限を記録してください。</value>
+  </data>
+  <data name="Doc_ResidenceRegistration_Desc" xml:space="preserve">
+    <value>住居地を定めた後、市区町村の窓口に届け出ます。具体的な手続と期間は市区町村が定めます。</value>
+  </data>
+  <data name="Doc_VisaApplicationForm_Desc" xml:space="preserve">
+    <value>申請先の日本大使館または総領事館の査証申請書です。</value>
+  </data>
+  <data name="Doc_VisaPhotograph_Desc" xml:space="preserve">
+    <value>大使館または総領事館が定める規格に適合した写真です。</value>
+  </data>
+  <data name="Doc_WithholdingTaxSummary_Desc" xml:space="preserve">
+    <value>前年分の給与所得の源泉徴収票等の法定調書合計表(受付印のあるもの)です。雇用主が用意します。</value>
+  </data>
+  <data name="Doc_WorkExperience_Desc" xml:space="preserve">
+    <value>従事した業務内容と期間を記載した在職証明書等です。認められる年数は業務内容により異なります。</value>
+  </data>
+  <data name="DocumentStatus_AdditionalInformationRequired" xml:space="preserve">
+    <value>追加資料の求め</value>
+  </data>
+  <data name="DocumentStatus_Approved" xml:space="preserve">
+    <value>許可</value>
+  </data>
+  <data name="DocumentStatus_Expired" xml:space="preserve">
+    <value>期限切れ</value>
+  </data>
+  <data name="DocumentStatus_NotApplicable" xml:space="preserve">
+    <value>該当なし</value>
+  </data>
+  <data name="DocumentStatus_NotStarted" xml:space="preserve">
+    <value>未着手</value>
+  </data>
+  <data name="DocumentStatus_Preparing" xml:space="preserve">
+    <value>準備中</value>
+  </data>
+  <data name="DocumentStatus_Processing" xml:space="preserve">
+    <value>審査中</value>
+  </data>
+  <data name="DocumentStatus_Ready" xml:space="preserve">
+    <value>準備完了</value>
+  </data>
+  <data name="DocumentStatus_Rejected" xml:space="preserve">
+    <value>不許可</value>
+  </data>
+  <data name="DocumentStatus_Resubmitted" xml:space="preserve">
+    <value>再提出</value>
+  </data>
+  <data name="DocumentStatus_Submitted" xml:space="preserve">
+    <value>提出済み</value>
+  </data>
+  <data name="Document_Attachment" xml:space="preserve">
+    <value>添付ファイル</value>
+  </data>
+  <data name="Document_AttachmentLocalOnly" xml:space="preserve">
+    <value>添付ファイルはこの端末に保存され、アップロードされません。</value>
+  </data>
+  <data name="Document_Copy" xml:space="preserve">
+    <value>写し</value>
+  </data>
+  <data name="Document_ExpiryDate" xml:space="preserve">
+    <value>有効期限</value>
+  </data>
+  <data name="Document_Freshness_NoIssueDate" xml:space="preserve">
+    <value>確認するには発行日を入力してください。</value>
+  </data>
+  <data name="Document_Freshness_Ok" xml:space="preserve">
+    <value>発行日は所定の期間内です。</value>
+  </data>
+  <data name="Document_Freshness_TooOld" xml:space="preserve">
+    <value>発行から {0} 日経過しており、所定の {1} 日を超えています。</value>
+  </data>
+  <data name="Document_IssueDate" xml:space="preserve">
+    <value>発行日</value>
+  </data>
+  <data name="Document_JapaneseName" xml:space="preserve">
+    <value>日本語名称</value>
+  </data>
+  <data name="Document_MaximumAge" xml:space="preserve">
+    <value>発行後 {0} 日以内</value>
+  </data>
+  <data name="Document_Notes" xml:space="preserve">
+    <value>メモ</value>
+  </data>
+  <data name="Document_Original" xml:space="preserve">
+    <value>原本</value>
+  </data>
+  <data name="Document_ProvidedBy" xml:space="preserve">
+    <value>用意する者</value>
+  </data>
+  <data name="Document_Status" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="Document_Translation" xml:space="preserve">
+    <value>日本語訳</value>
+  </data>
+  <data name="Document_TranslationChecked" xml:space="preserve">
+    <value>翻訳を確認済み</value>
+  </data>
+  <data name="Document_WhyNeeded" xml:space="preserve">
+    <value>この書類が表示される理由</value>
+  </data>
+  <data name="Documents_Empty" xml:space="preserve">
+    <value>表示する書類がありません。</value>
+  </data>
+  <data name="Documents_Required" xml:space="preserve">
+    <value>必要な書類</value>
+  </data>
+  <data name="Documents_Title" xml:space="preserve">
+    <value>書類</value>
+  </data>
+  <data name="Documents_Yours" xml:space="preserve">
+    <value>お持ちの書類</value>
+  </data>
+  <data name="Emergency_FireAmbulance" xml:space="preserve">
+    <value>消防・救急</value>
+  </data>
+  <data name="Emergency_FireAmbulanceNumber" xml:space="preserve">
+    <value>119</value>
+  </data>
+  <data name="Emergency_Intro" xml:space="preserve">
+    <value>日本では、警察は110番、消防と救急は119番です。いずれの電話からも無料です。まず場所を伝えてください。</value>
+  </data>
+  <data name="Emergency_NoContacts" xml:space="preserve">
+    <value>緊急連絡先が登録されていません。</value>
+  </data>
+  <data name="Emergency_Phrases" xml:space="preserve">
+    <value>緊急時のフレーズ</value>
+  </data>
+  <data name="Emergency_Police" xml:space="preserve">
+    <value>警察</value>
+  </data>
+  <data name="Emergency_PoliceNumber" xml:space="preserve">
+    <value>110</value>
+  </data>
+  <data name="Emergency_Title" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="Emergency_YourContacts" xml:space="preserve">
+    <value>緊急連絡先</value>
+  </data>
+  <data name="EmployerCategory_AskEmployer" xml:space="preserve">
+    <value>雇用主に確認する</value>
+  </data>
+  <data name="EmployerCategory_Category1" xml:space="preserve">
+    <value>カテゴリー1</value>
+  </data>
+  <data name="EmployerCategory_Category2" xml:space="preserve">
+    <value>カテゴリー2</value>
+  </data>
+  <data name="EmployerCategory_Category3" xml:space="preserve">
+    <value>カテゴリー3</value>
+  </data>
+  <data name="EmployerCategory_Category4" xml:space="preserve">
+    <value>カテゴリー4</value>
+  </data>
+  <data name="EmployerCategory_Help" xml:space="preserve">
+    <value>所属機関のカテゴリーにより、申請に添付する会社書類が変わります。不明な場合は「わからない」を選び、雇用主に確認してください。通常の確認事項です。</value>
+  </data>
+  <data name="EmployerCategory_Unknown" xml:space="preserve">
+    <value>わからない</value>
+  </data>
+  <data name="EmployerCategory_WhatDoesThisMean" xml:space="preserve">
+    <value>これはどういう意味ですか。</value>
+  </data>
+  <data name="EmploymentType_Contract" xml:space="preserve">
+    <value>契約・業務委託</value>
+  </data>
+  <data name="EmploymentType_DirectEmployment" xml:space="preserve">
+    <value>直接雇用</value>
+  </data>
+  <data name="EmploymentType_Dispatch" xml:space="preserve">
+    <value>派遣</value>
+  </data>
+  <data name="EmploymentType_NotEmployed" xml:space="preserve">
+    <value>未就職</value>
+  </data>
+  <data name="EmploymentType_Unknown" xml:space="preserve">
+    <value>わからない</value>
+  </data>
+  <data name="Error_ExportFailed" xml:space="preserve">
+    <value>書き出しが完了しませんでした。データは削除されていません。</value>
+  </data>
+  <data name="Error_GenerateChecklist" xml:space="preserve">
+    <value>チェックリストを更新できませんでした。完了済みの項目は保持されています。</value>
+  </data>
+  <data name="Error_Generic" xml:space="preserve">
+    <value>問題が発生しました。既存の情報は変更されていません。</value>
+  </data>
+  <data name="Error_ImportFailed" xml:space="preserve">
+    <value>このファイルは JPN Path のバックアップとして読み込めません。</value>
+  </data>
+  <data name="Error_LoadData" xml:space="preserve">
+    <value>データを読み込めませんでした。アプリを再起動してお試しください。</value>
+  </data>
+  <data name="Error_OpenSourceFailed" xml:space="preserve">
+    <value>情報源を開けませんでした。接続を確認して再試行してください。</value>
+  </data>
+  <data name="Error_SaveDocument" xml:space="preserve">
+    <value>この書類を保存できませんでした。既存の情報は変更されていません。</value>
+  </data>
+  <data name="Error_SaveProfile" xml:space="preserve">
+    <value>プロフィールを保存できませんでした。もう一度お試しください。</value>
+  </data>
+  <data name="ExpenseCategory_Food" xml:space="preserve">
+    <value>食費</value>
+  </data>
+  <data name="ExpenseCategory_Healthcare" xml:space="preserve">
+    <value>医療費</value>
+  </data>
+  <data name="ExpenseCategory_Housing" xml:space="preserve">
+    <value>住居</value>
+  </data>
+  <data name="ExpenseCategory_Other" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="ExpenseCategory_Phone" xml:space="preserve">
+    <value>通信費</value>
+  </data>
+  <data name="ExpenseCategory_Transport" xml:space="preserve">
+    <value>交通費</value>
+  </data>
+  <data name="ExpenseCategory_Utilities" xml:space="preserve">
+    <value>光熱費</value>
+  </data>
+  <data name="Field_CurrentCountry" xml:space="preserve">
+    <value>現在の居住国</value>
+  </data>
+  <data name="Field_CurrentLocation" xml:space="preserve">
+    <value>市・町</value>
+  </data>
+  <data name="Field_CurrentPhase" xml:space="preserve">
+    <value>現在の段階</value>
+  </data>
+  <data name="Field_Destination" xml:space="preserve">
+    <value>日本での予定地</value>
+  </data>
+  <data name="Field_DisplayName" xml:space="preserve">
+    <value>お名前</value>
+  </data>
+  <data name="Field_DisplayName_Placeholder" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="Field_EmployerCategory" xml:space="preserve">
+    <value>所属機関のカテゴリー</value>
+  </data>
+  <data name="Field_EmploymentType" xml:space="preserve">
+    <value>就労形態</value>
+  </data>
+  <data name="Field_HasDegree" xml:space="preserve">
+    <value>大学等を卒業していますか。</value>
+  </data>
+  <data name="Field_HasLanguageCertificate" xml:space="preserve">
+    <value>日本語の資格をお持ちですか。</value>
+  </data>
+  <data name="Field_HasQualification" xml:space="preserve">
+    <value>資格をお持ちですか。</value>
+  </data>
+  <data name="Field_IsLanguageWork" xml:space="preserve">
+    <value>業務に翻訳、通訳、語学指導が含まれますか。</value>
+  </data>
+  <data name="Field_Nationality" xml:space="preserve">
+    <value>国籍</value>
+  </data>
+  <data name="Field_Pathway" xml:space="preserve">
+    <value>在留資格</value>
+  </data>
+  <data name="Field_PreferredLanguage" xml:space="preserve">
+    <value>アプリの言語</value>
+  </data>
+  <data name="Field_TargetArrivalDate" xml:space="preserve">
+    <value>渡航予定日</value>
+  </data>
+  <data name="Field_WorkExperienceYears" xml:space="preserve">
+    <value>関連する職歴の年数</value>
+  </data>
+  <data name="GuideCategory_Banking" xml:space="preserve">
+    <value>銀行</value>
+  </data>
+  <data name="GuideCategory_CityHall" xml:space="preserve">
+    <value>市区町村役場</value>
+  </data>
+  <data name="GuideCategory_DailyLife" xml:space="preserve">
+    <value>生活</value>
+  </data>
+  <data name="GuideCategory_Emergency" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="GuideCategory_Employment" xml:space="preserve">
+    <value>就労</value>
+  </data>
+  <data name="GuideCategory_Healthcare" xml:space="preserve">
+    <value>医療</value>
+  </data>
+  <data name="GuideCategory_Housing" xml:space="preserve">
+    <value>住まい</value>
+  </data>
+  <data name="GuideCategory_Immigration" xml:space="preserve">
+    <value>出入国在留管理</value>
+  </data>
+  <data name="GuideCategory_MyNumber" xml:space="preserve">
+    <value>マイナンバー</value>
+  </data>
+  <data name="GuideCategory_Pension" xml:space="preserve">
+    <value>年金</value>
+  </data>
+  <data name="GuideCategory_ResidenceRegistration" xml:space="preserve">
+    <value>住民登録</value>
+  </data>
+  <data name="GuideCategory_ResidenceStatus" xml:space="preserve">
+    <value>在留資格</value>
+  </data>
+  <data name="GuideCategory_Transportation" xml:space="preserve">
+    <value>交通</value>
+  </data>
+  <data name="GuideCategory_Visa" xml:space="preserve">
+    <value>査証(ビザ)</value>
+  </data>
+  <data name="Guide_AppliesTo" xml:space="preserve">
+    <value>対象となる方</value>
+  </data>
+  <data name="Guide_Empty" xml:space="preserve">
+    <value>該当する記事がありません。</value>
+  </data>
+  <data name="Guide_RelatedTasks" xml:space="preserve">
+    <value>関連するタスク</value>
+  </data>
+  <data name="Guide_SearchPlaceholder" xml:space="preserve">
+    <value>ガイドを検索</value>
+  </data>
+  <data name="Guide_Title" xml:space="preserve">
+    <value>ガイド</value>
+  </data>
+  <data name="Guide_bank_account_AppliesTo" xml:space="preserve">
+    <value>日本で就労し給与を受け取るすべての方。</value>
+  </data>
+  <data name="Guide_bank_account_Body" xml:space="preserve">
+    <value>給与の受取には、通常、日本の銀行口座が必要です。必要書類は銀行により異なりますが、在留カード、住所を確認できる書類、日本の電話番号を求められることが多く、印鑑を求める銀行もあります。入国後一定期間は開設できない口座種別を設けている銀行もあります。勤務先の他の従業員が利用している銀行を尋ねると、手続に慣れた窓口で進められます。</value>
+  </data>
+  <data name="Guide_city_hall_first_visit_AppliesTo" xml:space="preserve">
+    <value>日本の市区町村に転入したすべての方。</value>
+  </data>
+  <data name="Guide_city_hall_first_visit_Body" xml:space="preserve">
+    <value>市区町村の窓口は、日本での生活に関する多くの行政手続を扱います。住民票、該当する場合の国民健康保険や国民年金の窓口、各種福祉のほか、多岐にわたります。パスポート、在留カード、住所を持参してください。英語対応が限られる窓口も多いため、住所と用件を紙に書いて持参すると円滑です。複数の手続が必要な場合は、総合案内で手続の順序を尋ねてください。よくある質問です。</value>
+  </data>
+  <data name="Guide_coe_overview_AppliesTo" xml:space="preserve">
+    <value>日本国外から就労のための在留資格を申請するすべての方。</value>
+  </data>
+  <data name="Guide_coe_overview_Body" xml:space="preserve">
+    <value>在留資格認定証明書は、日本の地方出入国在留管理局が交付します。日本で行う予定の活動が在留資格の条件に適合すると認められたことを示すもので、査証そのものではありません。実務上は雇用主等の代理人が日本国内で申請し、交付された証明書が本人に送付されます。その後、日本の大使館または総領事館で査証を申請します。証明書には有効期間があるため、期間内に査証申請と渡航を行う必要があります。最新の様式と必要書類は出入国在留管理庁が公開しています。</value>
+  </data>
+  <data name="Guide_disaster_preparedness_AppliesTo" xml:space="preserve">
+    <value>日本で生活するすべての方。</value>
+  </data>
+  <data name="Guide_disaster_preparedness_Body" xml:space="preserve">
+    <value>地震、台風、大雨は日本の生活の一部であり、備えることは特別なことではありません。最寄りの避難場所を確認し、数日分の水と食料を用意してください。携帯電話には日本語で緊急速報が届きます。地震の際は、屋外に走り出すのではなく、頭を保護し窓から離れてください。市区町村はハザードマップを公開しており、多言語の災害情報を提供する自治体も多くあります。警報は気象庁が発表します。</value>
+  </data>
+  <data name="Guide_emergency_numbers_AppliesTo" xml:space="preserve">
+    <value>日本にいるすべての方。</value>
+  </data>
+  <data name="Guide_emergency_numbers_Body" xml:space="preserve">
+    <value>日本では、警察は110番、消防と救急は119番です。契約のない携帯電話を含め、いずれの電話からも無料でかけられます。まず場所を伝えてください。住所、または最寄りの目標物や交差点を伝え、次に状況を説明します。日本語で対応できない場合は、日本語が話せないことを伝え、電話を切らずにそのままお待ちください。地域により通訳対応が用意されている場合があります。自宅住所を日本語で携帯電話に保存しておいてください。</value>
+  </data>
+  <data name="Guide_employer_categories_AppliesTo" xml:space="preserve">
+    <value>申請にあたり所属機関が書類を提出するすべての方。</value>
+  </data>
+  <data name="Guide_employer_categories_Body" xml:space="preserve">
+    <value>出入国在留管理庁は、所属機関をカテゴリーに区分しており、カテゴリーにより申請時に必要な会社側の書類が変わります。概略として、上場企業や公的機関は上位のカテゴリー、前年分の法定調書合計表において給与支払額が大きい機関は次のカテゴリー、当該調書を提出しているがそれに該当しない機関はその次、提出していない機関は最も多くの書類を要するカテゴリーとなります。したがって、設立間もない中小企業ほど提出書類が多くなる傾向があります。ご自身で判断する必要はありません。雇用主にカテゴリーを確認し、不明な場合は出入国在留管理庁への確認を依頼してください。本アプリで「わからない」を選ぶことも有効な回答です。</value>
+  </data>
+  <data name="Guide_garbage_rules_AppliesTo" xml:space="preserve">
+    <value>日本で居住するすべての方。</value>
+  </data>
+  <data name="Guide_garbage_rules_Body" xml:space="preserve">
+    <value>家庭ごみは分別が必要で、区分と収集日は全国一律ではなく市区町村が定めます。可燃、不燃、缶、びん、プラスチック、紙などの区分が一般的で、大型ごみは事前申込みの有料収集となることが多いです。地域指定の袋の購入が必要な場合もあります。誤った区分や収集日での排出は最初によくある間違いであり、近隣にも影響します。最初の週に市区町村または管理人からカレンダーを受け取ってください。</value>
+  </data>
+  <data name="Guide_health_insurance_AppliesTo" xml:space="preserve">
+    <value>日本の居住者。適用制度は就労形態により異なります。</value>
+  </data>
+  <data name="Guide_health_insurance_Body" xml:space="preserve">
+    <value>日本には公的医療保険の制度があり、居住者は原則としていずれかの制度に加入します。適用される制度は就労形態により異なり、勤務先を通じて加入する場合と、市区町村で加入する場合があります。加入していれば、医療機関で自己負担分を支払い、窓口で保険証を提示します。適用される制度は個々の状況により異なるため、まず雇用主に、次に市区町村に確認してください。本アプリでは加入制度の判断は行いません。</value>
+  </data>
+  <data name="Guide_housing_AppliesTo" xml:space="preserve">
+    <value>日本で住居を手配するすべての方。</value>
+  </data>
+  <data name="Guide_housing_Body" xml:space="preserve">
+    <value>日本での賃貸は、初期費用が想定より大きくなることが多くあります。敷金、地域により礼金、仲介手数料、初月の家賃、火災保険などが必要です。連帯保証人、または保証会社の利用を求められる契約も多くあります。当初の住居を雇用主が用意する場合もあるため、自分で探す前に確認してください。いずれの場合も、住民登録に必要となるため、渡航前に住所を書面で受け取ってください。</value>
+  </data>
+  <data name="Guide_my_number_AppliesTo" xml:space="preserve">
+    <value>日本で住民票のあるすべての方。</value>
+  </data>
+  <data name="Guide_my_number_Body" xml:space="preserve">
+    <value>マイナンバーは、住民票のある方に付番される12桁の番号です。社会保障、税、災害対策に利用され、勤務先から提示を求められることが一般的です。住民登録後に通知が届き、カードの取得は任意で別途申請します。番号は安易に他人に伝えないでください。電話で番号を尋ねる正当な連絡はありません。用途はデジタル庁が公開しています。</value>
+  </data>
+  <data name="Guide_pension_AppliesTo" xml:space="preserve">
+    <value>公的年金制度に加入する日本の居住者。</value>
+  </data>
+  <data name="Guide_pension_Body" xml:space="preserve">
+    <value>日本には公的年金制度があり、居住者は原則として加入します。健康保険と同様に、勤務先を通じて加入するか市区町村で加入するかは就労形態により異なります。日本を離れる場合には脱退一時金の制度があり、要件と期限が定められています。また、社会保障協定により保険料の取扱いが異なる国もあります。現行の取扱いは日本年金機構が公開しており、給与からの控除内容は雇用主に確認できます。</value>
+  </data>
+  <data name="Guide_residence_card_AppliesTo" xml:space="preserve">
+    <value>在留カードを交付されたすべての方。</value>
+  </data>
+  <data name="Guide_residence_card_Body" xml:space="preserve">
+    <value>在留カードは日本における身分証明書です。到着空港により、上陸時に交付される場合と、後日住居地に送付される場合があります。常時携帯が求められます。カードには在留資格、在留期間、住居地が記載され、住居地の記載変更は出入国在留管理庁ではなく市区町村の窓口で行います。紛失や毀損の場合は再交付の手続があり期限が定められているため、速やかに届け出てください。</value>
+  </data>
+  <data name="Guide_residence_registration_AppliesTo" xml:space="preserve">
+    <value>日本の市区町村に転入したすべての方。</value>
+  </data>
+  <data name="Guide_residence_registration_Body" xml:space="preserve">
+    <value>住居地を定めた後、その住所を市区町村の窓口に届け出ます。この届出により住民票が作成され、保険、年金、税、在留カード裏面の住居地記載など多くの手続の基礎となります。パスポートと在留カードを持参してください。具体的な手続、窓口、届出期間は市区町村が定めるため、全国一律と考えず、お住まいの市区町村の案内を確認してください。</value>
+  </data>
+  <data name="Guide_residence_status_AppliesTo" xml:space="preserve">
+    <value>在留資格をもって日本に在留するすべての方。</value>
+  </data>
+  <data name="Guide_residence_status_Body" xml:space="preserve">
+    <value>在留資格は、日本で行うことができる活動とその期間を定めるものです。実務上重要なのは、在留カードに記載された在留期間と、実際の業務内容が在留資格に適合しているかどうかです。職務内容が大きく変わる場合や転職の場合には、届出や申請の手続があり、それぞれ期限が定められています。在留期間の更新は満了前に申請します。各在留資格で認められる活動と該当する手続は出入国在留管理庁が公開しています。本アプリは期日と書類の管理を支援するものです。</value>
+  </data>
+  <data name="Guide_taxes_AppliesTo" xml:space="preserve">
+    <value>日本で所得を得るすべての方。</value>
+  </data>
+  <data name="Guide_taxes_Body" xml:space="preserve">
+    <value>手取りに最も影響する税は所得税と住民税です。所得税は通常、毎月の給与から源泉徴収されます。住民税は前年の所得を基礎として市区町村が課税するため、多くの場合2年目から発生し、想定外に感じられることがあります。日本を離れる場合には未納分に関する手続があります。控除内容は雇用主に確認でき、制度は国税庁が公開しています。</value>
+  </data>
+  <data name="Guide_transportation_AppliesTo" xml:space="preserve">
+    <value>日本で日常的に移動するすべての方。</value>
+  </data>
+  <data name="Guide_transportation_Body" xml:space="preserve">
+    <value>日常の移動は主に鉄道とバスです。チャージ式のICカードは多くの路線で利用でき、最初の手段として簡便です。通勤で同じ区間を利用する場合は、定期券の方が割安になることが一般的で、雇用主が一部を負担する場合も多いため、購入前に確認してください。終電の時刻も確認してください。他国より早く運行が終了し、深夜のタクシーは高額です。</value>
+  </data>
+  <data name="Guide_visa_application_AppliesTo" xml:space="preserve">
+    <value>日本国外から査証を申請するすべての方。</value>
+  </data>
+  <data name="Guide_visa_application_Body" xml:space="preserve">
+    <value>査証は出入国在留管理庁ではなく、日本の大使館または総領事館が発給します。在留資格認定証明書の交付後、管轄の在外公館にパスポート、査証申請書、写真、証明書を提出して申請します。所要期間と必要書類は在外公館が定めており、国や公館により異なる場合があるため、一般的な説明ではなく、申請先の在外公館の案内を確認してください。査証は日本への渡航と上陸申請を可能にするものであり、上陸の許否は上陸港の入国審査官が判断します。</value>
+  </data>
+  <data name="Guide_workplace_basics_AppliesTo" xml:space="preserve">
+    <value>日本で就労するすべての方。</value>
+  </data>
+  <data name="Guide_workplace_basics_Body" xml:space="preserve">
+    <value>日本の労働条件は労働関係法令により定められており、労働条件を明示した書面は保管すべき重要書類です。職務、賃金、労働時間、休日、契約期間が記載されます。時間外労働、年次有給休暇、欠勤時の連絡方法は、最初の週に確認して差し支えない一般的な事項です。実際の取扱いが書面と大きく異なる場合は申し出るべき事柄であり、労働相談の窓口も設けられています。</value>
+  </data>
+  <data name="Home_CurrentPhase" xml:space="preserve">
+    <value>現在の段階</value>
+  </data>
+  <data name="Home_Greeting" xml:space="preserve">
+    <value>おかえりなさい</value>
+  </data>
+  <data name="Home_NextSteps" xml:space="preserve">
+    <value>次にすること</value>
+  </data>
+  <data name="Home_NoNextSteps" xml:space="preserve">
+    <value>この段階で残っている項目はありません。</value>
+  </data>
+  <data name="Home_NoUpcoming" xml:space="preserve">
+    <value>今後の期限や予約はありません。</value>
+  </data>
+  <data name="Home_NoWarnings" xml:space="preserve">
+    <value>現在、注意が必要な項目はありません。</value>
+  </data>
+  <data name="Home_OverallProgress" xml:space="preserve">
+    <value>全体の進捗</value>
+  </data>
+  <data name="Home_SetUpProfile" xml:space="preserve">
+    <value>プロフィールを作成する</value>
+  </data>
+  <data name="Home_TasksDone" xml:space="preserve">
+    <value>{1} 件中 {0} 件完了</value>
+  </data>
+  <data name="Home_Title" xml:space="preserve">
+    <value>あなたの準備状況</value>
+  </data>
+  <data name="Home_Upcoming" xml:space="preserve">
+    <value>予定</value>
+  </data>
+  <data name="Home_Warnings" xml:space="preserve">
+    <value>注意が必要</value>
+  </data>
+  <data name="Language_Burmese" xml:space="preserve">
+    <value>ビルマ語</value>
+  </data>
+  <data name="Language_English" xml:space="preserve">
+    <value>英語</value>
+  </data>
+  <data name="Language_Japanese" xml:space="preserve">
+    <value>日本語</value>
+  </data>
+  <data name="Nav_Appointments" xml:space="preserve">
+    <value>予約</value>
+  </data>
+  <data name="Nav_Checklist" xml:space="preserve">
+    <value>チェックリスト</value>
+  </data>
+  <data name="Nav_Contacts" xml:space="preserve">
+    <value>連絡先</value>
+  </data>
+  <data name="Nav_Deadlines" xml:space="preserve">
+    <value>期限</value>
+  </data>
+  <data name="Nav_Documents" xml:space="preserve">
+    <value>書類</value>
+  </data>
+  <data name="Nav_Emergency" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="Nav_Guide" xml:space="preserve">
+    <value>ガイド</value>
+  </data>
+  <data name="Nav_Home" xml:space="preserve">
+    <value>ホーム</value>
+  </data>
+  <data name="Nav_More" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="Nav_Phrases" xml:space="preserve">
+    <value>フレーズ</value>
+  </data>
+  <data name="Nav_Settings" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Nav_Sources" xml:space="preserve">
+    <value>公式情報源</value>
+  </data>
+  <data name="Notification_AppointmentBody" xml:space="preserve">
+    <value>{1} に {0}。</value>
+  </data>
+  <data name="Notification_AppointmentTitle" xml:space="preserve">
+    <value>予約のお知らせ</value>
+  </data>
+  <data name="Notification_ChecklistBody" xml:space="preserve">
+    <value>現在の段階で未完了のタスクが {0} 件あります。</value>
+  </data>
+  <data name="Notification_ChecklistTitle" xml:space="preserve">
+    <value>未完了のタスク</value>
+  </data>
+  <data name="Notification_DeadlineBody" xml:space="preserve">
+    <value>{0} の期限まで {1} 日です。</value>
+  </data>
+  <data name="Notification_DeadlineDueToday" xml:space="preserve">
+    <value>{0} は本日が期限です。</value>
+  </data>
+  <data name="Notification_DeadlineTitle" xml:space="preserve">
+    <value>期限が近づいています</value>
+  </data>
+  <data name="Notification_DocumentExpiryBody" xml:space="preserve">
+    <value>{0} の有効期限まで {1} 日です。</value>
+  </data>
+  <data name="Notification_DocumentExpiryTitle" xml:space="preserve">
+    <value>書類の期限</value>
+  </data>
+  <data name="Onboarding_Finish_Body" xml:space="preserve">
+    <value>「関係機関に確認」と表示された項目は、本アプリでは判断しないものです。回答は設定から変更できます。</value>
+  </data>
+  <data name="Onboarding_Finish_Title" xml:space="preserve">
+    <value>チェックリストを作成しました</value>
+  </data>
+  <data name="Onboarding_Step_Background" xml:space="preserve">
+    <value>学歴・職歴</value>
+  </data>
+  <data name="Onboarding_Step_Employer" xml:space="preserve">
+    <value>所属機関</value>
+  </data>
+  <data name="Onboarding_Step_Pathway" xml:space="preserve">
+    <value>在留資格の経路</value>
+  </data>
+  <data name="Onboarding_Step_Phase" xml:space="preserve">
+    <value>現在の段階</value>
+  </data>
+  <data name="Onboarding_Step_Profile" xml:space="preserve">
+    <value>基本情報</value>
+  </data>
+  <data name="Onboarding_Step_Review" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="Onboarding_Welcome_Body" xml:space="preserve">
+    <value>いくつかの質問でお客様専用のチェックリストを作成します。データはこの端末に保存され、回答は後から変更できます。</value>
+  </data>
+  <data name="Onboarding_Welcome_Title" xml:space="preserve">
+    <value>JPN Path へようこそ</value>
+  </data>
+  <data name="Pathway_Gijinkoku_Desc" xml:space="preserve">
+    <value>日本で技術職、IT、人文知識または国際業務に従事する方向けの在留資格です。ミャンマーのITエンジニアが最も多く利用する経路です。</value>
+  </data>
+  <data name="PhraseCategory_Apartment" xml:space="preserve">
+    <value>住まい</value>
+  </data>
+  <data name="PhraseCategory_Bank" xml:space="preserve">
+    <value>銀行</value>
+  </data>
+  <data name="PhraseCategory_CityHall" xml:space="preserve">
+    <value>市区町村役場</value>
+  </data>
+  <data name="PhraseCategory_Emergency" xml:space="preserve">
+    <value>緊急</value>
+  </data>
+  <data name="PhraseCategory_Hospital" xml:space="preserve">
+    <value>病院</value>
+  </data>
+  <data name="PhraseCategory_Immigration" xml:space="preserve">
+    <value>出入国在留管理庁</value>
+  </data>
+  <data name="PhraseCategory_TrainStation" xml:space="preserve">
+    <value>駅</value>
+  </data>
+  <data name="PhraseCategory_Workplace" xml:space="preserve">
+    <value>職場</value>
+  </data>
+  <data name="Phrase_Romaji" xml:space="preserve">
+    <value>ローマ字</value>
+  </data>
+  <data name="Phrases_SearchPlaceholder" xml:space="preserve">
+    <value>フレーズを検索</value>
+  </data>
+  <data name="Phrases_Title" xml:space="preserve">
+    <value>使えるフレーズ</value>
+  </data>
+  <data name="PreparationPhase_Arrival" xml:space="preserve">
+    <value>入国</value>
+  </data>
+  <data name="PreparationPhase_CertificateOfEligibility" xml:space="preserve">
+    <value>在留資格認定証明書</value>
+  </data>
+  <data name="PreparationPhase_Departure" xml:space="preserve">
+    <value>出発</value>
+  </data>
+  <data name="PreparationPhase_EmploymentOrSchool" xml:space="preserve">
+    <value>就職・雇用</value>
+  </data>
+  <data name="PreparationPhase_First30Days" xml:space="preserve">
+    <value>最初の30日</value>
+  </data>
+  <data name="PreparationPhase_First90Days" xml:space="preserve">
+    <value>最初の90日</value>
+  </data>
+  <data name="PreparationPhase_Preparation" xml:space="preserve">
+    <value>事前準備</value>
+  </data>
+  <data name="PreparationPhase_Unknown" xml:space="preserve">
+    <value>未選択</value>
+  </data>
+  <data name="PreparationPhase_Visa" xml:space="preserve">
+    <value>査証(ビザ)</value>
+  </data>
+  <data name="Privacy_Summary" xml:space="preserve">
+    <value>アカウント不要、クラウド送信なし、解析なし、書類のアップロードなし。情報はこの端末に保存され、いつでも削除できます。</value>
+  </data>
+  <data name="ProvidedBy_Applicant" xml:space="preserve">
+    <value>本人が用意</value>
+  </data>
+  <data name="ProvidedBy_Authority" xml:space="preserve">
+    <value>公的機関が発行</value>
+  </data>
+  <data name="ProvidedBy_Employer" xml:space="preserve">
+    <value>雇用主が用意</value>
+  </data>
+  <data name="ProvidedBy_School" xml:space="preserve">
+    <value>学校が発行</value>
+  </data>
+  <data name="ProvidedBy_Translator" xml:space="preserve">
+    <value>翻訳者が作成</value>
+  </data>
+  <data name="ProvidedBy_Unknown" xml:space="preserve">
+    <value>未記載</value>
+  </data>
+  <data name="Reason_AlwaysRequiredForPathway" xml:space="preserve">
+    <value>この在留資格を利用するすべての方に該当します。</value>
+  </data>
+  <data name="Reason_ConditionMatched" xml:space="preserve">
+    <value>お客様の状況により該当します。</value>
+  </data>
+  <data name="Reason_InformationMissing" xml:space="preserve">
+    <value>現時点では判断できません。未回答の項目にお答えいただくか、関係機関にご確認ください。</value>
+  </data>
+  <data name="Reason_NoConditionMatched" xml:space="preserve">
+    <value>ご回答の内容では、これは該当しません。</value>
+  </data>
+  <data name="Reason_NoVerifiedSource" xml:space="preserve">
+    <value>確認済みの公式情報源が添付されていないため、必須としては表示していません。関係機関にご確認ください。</value>
+  </data>
+  <data name="Reason_OutsideEffectivePeriod" xml:space="preserve">
+    <value>申請日時点では、この要件は有効期間外です。</value>
+  </data>
+  <data name="Reason_UnsupportedCondition" xml:space="preserve">
+    <value>この条件を安全に評価できませんでした。関係機関にご確認ください。</value>
+  </data>
+  <data name="RequirementLevel_Conditional" xml:space="preserve">
+    <value>状況により必要</value>
+  </data>
+  <data name="RequirementLevel_Conditional_Help" xml:space="preserve">
+    <value>状況により必要となる場合があります。</value>
+  </data>
+  <data name="RequirementLevel_ConfirmWithAuthority" xml:space="preserve">
+    <value>関係機関に確認</value>
+  </data>
+  <data name="RequirementLevel_ConfirmWithAuthority_Help" xml:space="preserve">
+    <value>関係機関にご確認ください。本アプリでは判断しません。</value>
+  </data>
+  <data name="RequirementLevel_NotApplicable" xml:space="preserve">
+    <value>該当しない</value>
+  </data>
+  <data name="RequirementLevel_Optional" xml:space="preserve">
+    <value>任意</value>
+  </data>
+  <data name="RequirementLevel_Recommended" xml:space="preserve">
+    <value>推奨</value>
+  </data>
+  <data name="RequirementLevel_Required" xml:space="preserve">
+    <value>必須</value>
+  </data>
+  <data name="RequirementLevel_Required_Help" xml:space="preserve">
+    <value>選択された申請区分では必須です。</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>このアプリについて</value>
+  </data>
+  <data name="Settings_BackupSensitiveWarning" xml:space="preserve">
+    <value>書き出したファイルには個人情報が含まれます。安全な場所に保管し、共有しないでください。</value>
+  </data>
+  <data name="Settings_Data" xml:space="preserve">
+    <value>データ</value>
+  </data>
+  <data name="Settings_DataDeleted" xml:space="preserve">
+    <value>この端末のデータを削除しました。</value>
+  </data>
+  <data name="Settings_DeleteAllData" xml:space="preserve">
+    <value>すべてのデータを削除</value>
+  </data>
+  <data name="Settings_DeleteConfirm" xml:space="preserve">
+    <value>この端末上のプロフィール、チェックリスト、書類、期限、連絡先を完全に削除します。公式の参照情報は残ります。取り消しはできません。</value>
+  </data>
+  <data name="Settings_ExportData" xml:space="preserve">
+    <value>データを書き出す</value>
+  </data>
+  <data name="Settings_ExportSucceeded" xml:space="preserve">
+    <value>データを {0} に書き出しました。</value>
+  </data>
+  <data name="Settings_ImportData" xml:space="preserve">
+    <value>データを読み込む</value>
+  </data>
+  <data name="Settings_ImportSucceeded" xml:space="preserve">
+    <value>データを読み込みました。</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Settings_Notifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Settings_NotificationsEnabled" xml:space="preserve">
+    <value>通知を有効にする</value>
+  </data>
+  <data name="Settings_Privacy" xml:space="preserve">
+    <value>プライバシー</value>
+  </data>
+  <data name="Settings_Profile" xml:space="preserve">
+    <value>プロフィール</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Source_LastVerified" xml:space="preserve">
+    <value>最終確認日</value>
+  </data>
+  <data name="Source_NotVerified" xml:space="preserve">
+    <value>本アプリでは未確認</value>
+  </data>
+  <data name="Source_NotVerified_Help" xml:space="preserve">
+    <value>収録されている内容はこの機関の情報に基づいていますが、公開ページと再照合していません。ご利用の前に情報源をご確認ください。</value>
+  </data>
+  <data name="Source_Official" xml:space="preserve">
+    <value>公式情報源</value>
+  </data>
+  <data name="Source_Organization" xml:space="preserve">
+    <value>機関</value>
+  </data>
+  <data name="Sources_Intro" xml:space="preserve">
+    <value>本アプリの各要件には、それを公開している機関を明記しています。要件は変更されるため、情報源を開いて最新の内容をご確認ください。</value>
+  </data>
+  <data name="Sources_Title" xml:space="preserve">
+    <value>公式情報源</value>
+  </data>
+  <data name="Stage_Arrival_Desc" xml:space="preserve">
+    <value>在留カード、住民登録、保険と年金、銀行口座、携帯電話の手続きです。</value>
+  </data>
+  <data name="Stage_Arrival_Title" xml:space="preserve">
+    <value>入国・上陸手続</value>
+  </data>
+  <data name="Stage_CertificateOfEligibility_Desc" xml:space="preserve">
+    <value>査証申請の前に、通常は雇用主が日本国内で行う申請です。</value>
+  </data>
+  <data name="Stage_CertificateOfEligibility_Title" xml:space="preserve">
+    <value>在留資格認定証明書交付申請</value>
+  </data>
+  <data name="Stage_Departure_Desc" xml:space="preserve">
+    <value>航空券、当初の滞在先、最初の数週間の資金、到着後に必要な連絡先を準備します。</value>
+  </data>
+  <data name="Stage_Departure_Title" xml:space="preserve">
+    <value>出発準備</value>
+  </data>
+  <data name="Stage_EmploymentOrSchool_Desc" xml:space="preserve">
+    <value>内定内容、労働条件、および所属機関のカテゴリーを確認します。</value>
+  </data>
+  <data name="Stage_EmploymentOrSchool_Title" xml:space="preserve">
+    <value>就職・雇用契約</value>
+  </data>
+  <data name="Stage_First30Days_Desc" xml:space="preserve">
+    <value>マイナンバー、地域のルール、通勤経路、相談先など生活の立ち上げです。</value>
+  </data>
+  <data name="Stage_First30Days_Title" xml:space="preserve">
+    <value>最初の30日</value>
+  </data>
+  <data name="Stage_First90Days_Desc" xml:space="preserve">
+    <value>書類の見直し、在留資格の管理、税金の基本の理解を行います。</value>
+  </data>
+  <data name="Stage_First90Days_Title" xml:space="preserve">
+    <value>最初の90日</value>
+  </data>
+  <data name="Stage_Preparation_Desc" xml:space="preserve">
+    <value>雇用主や当局から求められる前に、必要な個人書類を準備します。</value>
+  </data>
+  <data name="Stage_Preparation_Title" xml:space="preserve">
+    <value>事前準備</value>
+  </data>
+  <data name="Stage_Visa_Desc" xml:space="preserve">
+    <value>在留資格認定証明書の交付後に、日本の大使館または総領事館で行う申請です。</value>
+  </data>
+  <data name="Stage_Visa_Title" xml:space="preserve">
+    <value>査証(ビザ)申請</value>
+  </data>
+  <data name="Task_AskEmployerCategory_Desc" xml:space="preserve">
+    <value>カテゴリーにより必要な会社書類が変わります。雇用主に確認して構いません。</value>
+  </data>
+  <data name="Task_AskEmployerCategory_Title" xml:space="preserve">
+    <value>所属機関のカテゴリーを確認する</value>
+  </data>
+  <data name="Task_BookEmbassyAppointment_Desc" xml:space="preserve">
+    <value>申請先の日本大使館または総領事館で最新の手続を確認します。</value>
+  </data>
+  <data name="Task_BookEmbassyAppointment_Title" xml:space="preserve">
+    <value>大使館・総領事館の予約をする</value>
+  </data>
+  <data name="Task_BookFlight_Desc" xml:space="preserve">
+    <value>雇用主と滞在先の都合に合わせて日程を決めます。</value>
+  </data>
+  <data name="Task_BookFlight_Title" xml:space="preserve">
+    <value>航空券を予約する</value>
+  </data>
+  <data name="Task_CheckCoeValidity_Desc" xml:space="preserve">
+    <value>証明書には有効期間があります。期間内に査証申請と渡航を計画します。</value>
+  </data>
+  <data name="Task_CheckCoeValidity_Title" xml:space="preserve">
+    <value>認定証明書の有効期間を確認する</value>
+  </data>
+  <data name="Task_CheckPassportValidity_Desc" xml:space="preserve">
+    <value>手続き期間と滞在予定期間をカバーしているか確認します。</value>
+  </data>
+  <data name="Task_CheckPassportValidity_Title" xml:space="preserve">
+    <value>パスポートの有効期限を確認する</value>
+  </data>
+  <data name="Task_CollectDegreeCertificate_Desc" xml:space="preserve">
+    <value>出身校に公式の証明書を請求します。</value>
+  </data>
+  <data name="Task_CollectDegreeCertificate_Title" xml:space="preserve">
+    <value>卒業証明書を取得する</value>
+  </data>
+  <data name="Task_CollectEmployerDocuments_Desc" xml:space="preserve">
+    <value>必要な会社書類は所属機関のカテゴリーにより異なります。</value>
+  </data>
+  <data name="Task_CollectEmployerDocuments_Title" xml:space="preserve">
+    <value>会社側の書類を集める</value>
+  </data>
+  <data name="Task_CollectWorkExperience_Desc" xml:space="preserve">
+    <value>以前の雇用主に業務内容と期間の証明書を依頼します。</value>
+  </data>
+  <data name="Task_CollectWorkExperience_Title" xml:space="preserve">
+    <value>職歴証明書を集める</value>
+  </data>
+  <data name="Task_CompleteCoeForm_Desc" xml:space="preserve">
+    <value>最新の様式を使用します。通常は雇用主が日本国内で申請します。</value>
+  </data>
+  <data name="Task_CompleteCoeForm_Title" xml:space="preserve">
+    <value>在留資格認定証明書交付申請書を作成する</value>
+  </data>
+  <data name="Task_CompleteVisaForm_Desc" xml:space="preserve">
+    <value>申請先の大使館または総領事館の様式に記入します。</value>
+  </data>
+  <data name="Task_CompleteVisaForm_Title" xml:space="preserve">
+    <value>査証申請書を作成する</value>
+  </data>
+  <data name="Task_ConfirmAccommodation_Desc" xml:space="preserve">
+    <value>住民登録に必要なため、到着前に住所を確認します。</value>
+  </data>
+  <data name="Task_ConfirmAccommodation_Title" xml:space="preserve">
+    <value>当初の滞在先を確定する</value>
+  </data>
+  <data name="Task_ConfirmJobDescription_Desc" xml:space="preserve">
+    <value>記載された業務内容は申請する在留資格に適合している必要があります。</value>
+  </data>
+  <data name="Task_ConfirmJobDescription_Title" xml:space="preserve">
+    <value>業務内容を確認する</value>
+  </data>
+  <data name="Task_EnrolInsurancePension_Desc" xml:space="preserve">
+    <value>適用される制度は就労形態により異なります。雇用主と市区町村に確認します。</value>
+  </data>
+  <data name="Task_EnrolInsurancePension_Title" xml:space="preserve">
+    <value>保険と年金について確認する</value>
+  </data>
+  <data name="Task_GetMobilePhone_Desc" xml:space="preserve">
+    <value>他の手続きで日本の電話番号が必要になることが多いです。</value>
+  </data>
+  <data name="Task_GetMobilePhone_Title" xml:space="preserve">
+    <value>携帯電話を契約する</value>
+  </data>
+  <data name="Task_LearnCommuteRoute_Desc" xml:space="preserve">
+    <value>経路、所要時間、定期券の必要性を確認します。</value>
+  </data>
+  <data name="Task_LearnCommuteRoute_Title" xml:space="preserve">
+    <value>通勤経路を確認する</value>
+  </data>
+  <data name="Task_LearnGarbageRules_Desc" xml:space="preserve">
+    <value>分別と収集日は地域ごとに定められています。近隣との関係にも関わります。</value>
+  </data>
+  <data name="Task_LearnGarbageRules_Title" xml:space="preserve">
+    <value>ごみの出し方を覚える</value>
+  </data>
+  <data name="Task_NoteResidenceCardExpiry_Desc" xml:space="preserve">
+    <value>余裕をもって対応できるよう、期限前にリマインダーを設定します。</value>
+  </data>
+  <data name="Task_NoteResidenceCardExpiry_Title" xml:space="preserve">
+    <value>在留カードの有効期限を記録する</value>
+  </data>
+  <data name="Task_OpenBankAccount_Desc" xml:space="preserve">
+    <value>給与の受取に通常必要です。必要書類は銀行により異なります。</value>
+  </data>
+  <data name="Task_OpenBankAccount_Title" xml:space="preserve">
+    <value>銀行口座を開設する</value>
+  </data>
+  <data name="Task_PrepareCoePhotograph_Desc" xml:space="preserve">
+    <value>撮影前に規格と撮影時期の要件を確認します。</value>
+  </data>
+  <data name="Task_PrepareCoePhotograph_Title" xml:space="preserve">
+    <value>写真を準備する</value>
+  </data>
+  <data name="Task_PrepareInitialMoney_Desc" xml:space="preserve">
+    <value>初任給は着任から数週間後になる場合があります。家賃、初期費用、生活費を見込みます。</value>
+  </data>
+  <data name="Task_PrepareInitialMoney_Title" xml:space="preserve">
+    <value>最初の数週間の資金を準備する</value>
+  </data>
+  <data name="Task_PrepareJapaneseStudy_Desc" xml:space="preserve">
+    <value>この経路の法的要件ではありませんが、生活と就労が大きく楽になります。</value>
+  </data>
+  <data name="Task_PrepareJapaneseStudy_Title" xml:space="preserve">
+    <value>日本語学習を続ける</value>
+  </data>
+  <data name="Task_ReceiveEmploymentContract_Desc" xml:space="preserve">
+    <value>署名前に職務、報酬、就業時間、契約期間を必ず確認します。</value>
+  </data>
+  <data name="Task_ReceiveEmploymentContract_Title" xml:space="preserve">
+    <value>労働条件の書類を受け取る</value>
+  </data>
+  <data name="Task_ReceiveMyNumber_Desc" xml:space="preserve">
+    <value>住民に交付される番号です。受取方法と時期を市区町村に確認します。</value>
+  </data>
+  <data name="Task_ReceiveMyNumber_Title" xml:space="preserve">
+    <value>マイナンバーについて確認する</value>
+  </data>
+  <data name="Task_ReceiveResidenceCard_Desc" xml:space="preserve">
+    <value>空港で交付されるか住居地に送付されます。常に携帯します。</value>
+  </data>
+  <data name="Task_ReceiveResidenceCard_Title" xml:space="preserve">
+    <value>在留カードを受け取る</value>
+  </data>
+  <data name="Task_RegisterResidence_Desc" xml:space="preserve">
+    <value>住居地を定めた後、市区町村の窓口で手続きます。手続と期間は市区町村が定めます。</value>
+  </data>
+  <data name="Task_RegisterResidence_Title" xml:space="preserve">
+    <value>市区町村で住民登録をする</value>
+  </data>
+  <data name="Task_ReviewDocuments_Desc" xml:space="preserve">
+    <value>有効期限切れがないか、写しと翻訳が揃っているかを確認します。</value>
+  </data>
+  <data name="Task_ReviewDocuments_Title" xml:space="preserve">
+    <value>書類を見直す</value>
+  </data>
+  <data name="Task_SaveEmergencyContacts_Desc" xml:space="preserve">
+    <value>雇用主、家族、大使館の連絡先をオフラインでも見られるようにします。</value>
+  </data>
+  <data name="Task_SaveEmergencyContacts_Title" xml:space="preserve">
+    <value>緊急連絡先を保存する</value>
+  </data>
+  <data name="Task_SaveLocalEmergencyInfo_Desc" xml:space="preserve">
+    <value>最寄りの病院、避難場所、地域の緊急連絡先を記録します。</value>
+  </data>
+  <data name="Task_SaveLocalEmergencyInfo_Title" xml:space="preserve">
+    <value>地域の緊急情報を記録する</value>
+  </data>
+  <data name="Task_TrackCoeProgress_Desc" xml:space="preserve">
+    <value>申請日と雇用主が受けた連絡を記録します。</value>
+  </data>
+  <data name="Task_TrackCoeProgress_Title" xml:space="preserve">
+    <value>申請の進捗を記録する</value>
+  </data>
+  <data name="Task_TranslateDegreeCertificate_Desc" xml:space="preserve">
+    <value>外国語の書類には通常、日本語訳が必要です。翻訳者情報も保管してください。</value>
+  </data>
+  <data name="Task_TranslateDegreeCertificate_Title" xml:space="preserve">
+    <value>日本語訳を準備する</value>
+  </data>
+  <data name="Task_UnderstandTaxBasics_Desc" xml:space="preserve">
+    <value>住民税と所得税は手取りに影響します。控除内容を雇用主に確認します。</value>
+  </data>
+  <data name="Task_UnderstandTaxBasics_Title" xml:space="preserve">
+    <value>税金の基本を理解する</value>
+  </data>
+  <data name="TriState_No" xml:space="preserve">
+    <value>いいえ</value>
+  </data>
+  <data name="TriState_Unknown" xml:space="preserve">
+    <value>わからない</value>
+  </data>
+  <data name="TriState_Yes" xml:space="preserve">
+    <value>はい</value>
+  </data>
+  <data name="Validation_AmountPositive" xml:space="preserve">
+    <value>0 より大きい金額を入力してください。</value>
+  </data>
+  <data name="Validation_DateRequired" xml:space="preserve">
+    <value>日付を選択してください。</value>
+  </data>
+  <data name="Validation_DeadlineInPast" xml:space="preserve">
+    <value>その日付は過去です。そのまま保存するか、別の日付を選択してください。</value>
+  </data>
+  <data name="Validation_ExpiryBeforeIssue" xml:space="preserve">
+    <value>有効期限は発行日より前に設定できません。</value>
+  </data>
+  <data name="Validation_FileTooLarge" xml:space="preserve">
+    <value>ファイルサイズが {0} MB を超えています。</value>
+  </data>
+  <data name="Validation_FileTypeNotAllowed" xml:space="preserve">
+    <value>添付できるのは PDF、JPG、PNG のみです。</value>
+  </data>
+  <data name="Validation_IssueDateInFuture" xml:space="preserve">
+    <value>発行日に将来の日付は設定できません。</value>
+  </data>
+  <data name="Validation_NameRequired" xml:space="preserve">
+    <value>名前を入力してください。</value>
+  </data>
+  <data name="Validation_ReminderDaysRange" xml:space="preserve">
+    <value>0 日から 365 日の間で設定してください。</value>
+  </data>
+  <data name="Validation_TitleRequired" xml:space="preserve">
+    <value>内容を入力してください。</value>
+  </data>
+  <data name="Warning_DeadlineOverdue" xml:space="preserve">
+    <value>{0} は期限を過ぎています。</value>
+  </data>
+  <data name="Warning_DocumentExpired" xml:space="preserve">
+    <value>{0} の期限が切れています。</value>
+  </data>
+  <data name="Warning_DocumentExpiring" xml:space="preserve">
+    <value>{0} の期限まで {1} 日です。</value>
+  </data>
+  <data name="Warning_DocumentTooOld" xml:space="preserve">
+    <value>{0} は発行日が古い可能性があります。発行日の要件を確認してください。</value>
+  </data>
+  <data name="Warning_MissingRequiredDocument" xml:space="preserve">
+    <value>{0} が未準備です。</value>
+  </data>
+  <data name="Warning_PassportExpiring" xml:space="preserve">
+    <value>パスポートの有効期限まで {0} 日です。</value>
+  </data>
+  <data name="Warning_TranslationMissing" xml:space="preserve">
+    <value>{0} の日本語訳が未準備です。</value>
+  </data>
+  <data name="Warning_UnansweredQuestions" xml:space="preserve">
+    <value>未回答の質問により {0} 件が未確定です。</value>
+  </data>
+</root>

@@ -1,0 +1,210 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:models="clr-namespace:JpnPath.Core.Models;assembly=JpnPath.Core"
+    xmlns:enums="clr-namespace:JpnPath.Core.Domain.Enums;assembly=JpnPath.Core"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.OnboardingPage"
+    x:DataType="vm:OnboardingViewModel"
+    Title="{loc:Translate Onboarding_Welcome_Title}">
+
+    <Grid RowDefinitions="Auto,*,Auto">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,16,16,4" Spacing="6">
+            <Label Style="{StaticResource MutedText}" Text="{Binding StepText}" />
+
+            <!-- Language can be changed here so the questions can be read first. -->
+            <FlexLayout Wrap="Wrap" AlignItems="Center">
+                <Button Style="{StaticResource ChipButton}"
+                        Margin="0,0,8,4"
+                        Text="{loc:Translate Language_English}"
+                        Command="{Binding ChangeLanguageCommand}"
+                        CommandParameter="{x:Static enums:AppLanguage.English}" />
+                <Button Style="{StaticResource ChipButton}"
+                        Margin="0,0,8,4"
+                        Text="{loc:Translate Language_Japanese}"
+                        Command="{Binding ChangeLanguageCommand}"
+                        CommandParameter="{x:Static enums:AppLanguage.Japanese}" />
+                <Button Style="{StaticResource ChipButton}"
+                        Margin="0,0,8,4"
+                        Text="{loc:Translate Language_Burmese}"
+                        Command="{Binding ChangeLanguageCommand}"
+                        CommandParameter="{x:Static enums:AppLanguage.Burmese}" />
+            </FlexLayout>
+        </VerticalStackLayout>
+
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+                <!-- Step 0: welcome and who you are -->
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding StepIndex, Converter={StaticResource StepVisible}, ConverterParameter=0}">
+                    <Label Style="{StaticResource ScreenTitle}"
+                           Text="{loc:Translate Onboarding_Welcome_Title}"
+                           SemanticProperties.HeadingLevel="Level1" />
+                    <Label Style="{StaticResource BodyText}" Text="{loc:Translate Onboarding_Welcome_Body}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_DisplayName}" />
+                    <Entry Style="{StaticResource FormEntry}"
+                           Text="{Binding DisplayName}"
+                           Placeholder="{loc:Translate Field_DisplayName_Placeholder}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_CurrentLocation}" />
+                    <Entry Style="{StaticResource FormEntry}" Text="{Binding CurrentLocation}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_Destination}" />
+                    <Entry Style="{StaticResource FormEntry}" Text="{Binding DestinationInJapan}" />
+                </VerticalStackLayout>
+
+                <!-- Step 1: pathway -->
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding StepIndex, Converter={StaticResource StepVisible}, ConverterParameter=1}">
+                    <Label Style="{StaticResource ScreenTitle}"
+                           Text="{loc:Translate Onboarding_Step_Pathway}"
+                           SemanticProperties.HeadingLevel="Level1" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_Pathway}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding Pathways}"
+                            ItemDisplayBinding="{Binding JapaneseName}"
+                            SelectedItem="{Binding SelectedPathway}" />
+
+                    <Label Style="{StaticResource MutedText}" Text="{loc:Translate Pathway_Gijinkoku_Desc}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_CurrentPhase}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding Phases}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding SelectedPhase}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_TargetArrivalDate}" />
+                    <HorizontalStackLayout Spacing="8">
+                        <CheckBox IsChecked="{Binding HasTargetArrivalDate}"
+                                  MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                        <DatePicker Date="{Binding TargetArrivalDate}"
+                                    IsEnabled="{Binding HasTargetArrivalDate}"
+                                    MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+
+                <!-- Step 2: employer. "I do not know" is a first class answer. -->
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding StepIndex, Converter={StaticResource StepVisible}, ConverterParameter=2}">
+                    <Label Style="{StaticResource ScreenTitle}"
+                           Text="{loc:Translate Onboarding_Step_Employer}"
+                           SemanticProperties.HeadingLevel="Level1" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_EmployerCategory}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding EmployerCategories}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding SelectedEmployerCategory}" />
+
+                    <Border Style="{StaticResource Card}">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Style="{StaticResource SectionTitle}"
+                                   Text="{loc:Translate EmployerCategory_WhatDoesThisMean}" />
+                            <Label Style="{StaticResource BodyText}" Text="{loc:Translate EmployerCategory_Help}" />
+                            <Label Style="{StaticResource StatusText}" Text="{loc:Translate EmployerCategory_AskEmployer}" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_EmploymentType}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding EmploymentTypes}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding SelectedEmploymentType}" />
+                </VerticalStackLayout>
+
+                <!-- Step 3: background -->
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding StepIndex, Converter={StaticResource StepVisible}, ConverterParameter=3}">
+                    <Label Style="{StaticResource ScreenTitle}"
+                           Text="{loc:Translate Onboarding_Step_Background}"
+                           SemanticProperties.HeadingLevel="Level1" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_HasDegree}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding DegreeAnswers}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding HasDegree}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_WorkExperienceYears}" />
+                    <Entry Style="{StaticResource FormEntry}"
+                           Keyboard="Numeric"
+                           Text="{Binding WorkExperienceYearsText}"
+                           Placeholder="{loc:Translate Common_Unknown}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_HasQualification}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding QualificationAnswers}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding HasQualification}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_IsLanguageWork}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding LanguageWorkAnswers}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding IsLanguageWork}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Field_HasLanguageCertificate}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding LanguageCertificateAnswers}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding HasLanguageCertificate}" />
+                </VerticalStackLayout>
+
+                <!-- Step 4: review and the disclaimer -->
+                <VerticalStackLayout Spacing="6" IsVisible="{Binding StepIndex, Converter={StaticResource StepVisible}, ConverterParameter=4}">
+                    <Label Style="{StaticResource ScreenTitle}"
+                           Text="{loc:Translate Onboarding_Step_Review}"
+                           SemanticProperties.HeadingLevel="Level1" />
+
+                    <Label Style="{StaticResource BodyText}" Text="{loc:Translate Onboarding_Finish_Body}" />
+
+                    <Border Style="{StaticResource Card}">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_About}" />
+                            <Label Style="{StaticResource BodyText}" Text="{loc:Translate Disclaimer_Full}" />
+
+                            <HorizontalStackLayout Spacing="8">
+                                <CheckBox IsChecked="{Binding DisclaimerAcknowledged}"
+                                          MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                                <Label Style="{StaticResource BodyText}"
+                                       VerticalOptions="Center"
+                                       Text="{loc:Translate Disclaimer_Acknowledge}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </VerticalStackLayout>
+
+                <Label Style="{StaticResource ErrorText}"
+                       Text="{Binding ErrorMessage}"
+                       IsVisible="{Binding HasError}" />
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <Grid Grid.Row="2" Padding="16" ColumnDefinitions="*,*,*" ColumnSpacing="8">
+            <!-- Back is always live: on the first step it leaves onboarding. -->
+            <Button Grid.Column="0"
+                    Style="{StaticResource SecondaryButton}"
+                    Text="{loc:Translate Action_Back}"
+                    Command="{Binding PreviousStepCommand}" />
+
+            <!-- Next is hidden rather than disabled on the last step, so the footer
+                 never shows a button that looks pressable but is not. -->
+            <Button Grid.Column="1"
+                    Style="{StaticResource PrimaryButton}"
+                    Text="{loc:Translate Action_Next}"
+                    IsVisible="{Binding IsLastStep, Converter={StaticResource InvertBool}}"
+                    Command="{Binding NextStepCommand}" />
+
+            <Button Grid.Column="2"
+                    Style="{StaticResource PrimaryButton}"
+                    Text="{loc:Translate Action_Finish}"
+                    IsVisible="{Binding IsLastStep}"
+                    Command="{Binding FinishCommand}" />
+        </Grid>
+    </Grid>
+
+</views:ContentPageBase>

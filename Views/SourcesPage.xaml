@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.SourcesPage"
+    x:DataType="vm:SourcesViewModel"
+    Title="{loc:Translate Nav_Sources}">
+
+    <Grid RowDefinitions="Auto,*">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,16,16,8" Spacing="8">
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Sources_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Style="{StaticResource BodyText}" Text="{loc:Translate Sources_Intro}" />
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="1" Margin="16,8,16,16" ItemsSource="{Binding Items}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="vm:SourceDisplay">
+                    <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Style="{StaticResource ItemTitle}"
+                                   Text="{Binding Organization}"
+                                   SemanticProperties.Description="{Binding AccessibilityDescription}" />
+
+                            <Label Style="{StaticResource JapaneseTerm}" Text="{Binding Title}" />
+
+                            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6">
+                                <Label Grid.Column="0" Style="{StaticResource MutedText}" Text="{loc:Translate Source_LastVerified}" />
+                                <Label Grid.Column="1" Style="{StaticResource MutedText}" Text="{Binding LastVerifiedText}" />
+                            </Grid>
+
+                            <Label Style="{StaticResource MutedText}"
+                                   Text="{loc:Translate Source_NotVerified_Help}"
+                                   IsVisible="{Binding NeedsVerification}" />
+
+                            <Button Style="{StaticResource SecondaryButton}"
+                                    HorizontalOptions="Start"
+                                    Text="{loc:Translate Action_OpenSource}"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:SourcesViewModel}}, Path=OpenCommand}"
+                                    CommandParameter="{Binding .}" />
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</views:ContentPageBase>

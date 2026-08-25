@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.HomePage"
+    x:DataType="vm:HomeViewModel"
+    Title="{loc:Translate Nav_Home}">
+
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Home_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- Shown until the user has been through onboarding. -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding NeedsOnboarding}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Onboarding_Welcome_Title}" />
+                    <Label Style="{StaticResource BodyText}"
+                           Text="{loc:Translate Onboarding_Welcome_Body}" />
+                    <Button Style="{StaticResource PrimaryButton}"
+                            Text="{loc:Translate Home_SetUpProfile}"
+                            Command="{Binding StartOnboardingCommand}"
+                            SemanticProperties.Hint="{loc:Translate Onboarding_Step_Profile}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}"
+                               IsVisible="{Binding IsBusy}"
+                               HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <!-- Progress -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding NeedsOnboarding, Converter={StaticResource InvertBool}}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Home_OverallProgress}" />
+
+                    <ProgressBar Progress="{Binding ProgressFraction}"
+                                 HeightRequest="10"
+                                 ProgressColor="{StaticResource Primary}" />
+
+                    <!-- The percentage is also written out, so progress is never bar-only. -->
+                    <Label Style="{StaticResource BodyText}" Text="{Binding ProgressText}" />
+
+                    <BoxView Style="{StaticResource Divider}" />
+
+                    <Label Style="{StaticResource MutedText}" Text="{loc:Translate Home_CurrentPhase}" />
+                    <Label Style="{StaticResource ItemTitle}" Text="{Binding CurrentPhaseText}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Needs attention -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding HasWarnings}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Home_Warnings}" />
+
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Warnings}">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="x:String">
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="8" Margin="0,3">
+                                    <Label Grid.Column="0" Style="{StaticResource StatusGlyph}" Text="⚠" />
+                                    <Label Grid.Column="1" Style="{StaticResource BodyText}" Text="{Binding .}" />
+                                </Grid>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- What to do next -->
+            <Border Style="{StaticResource Card}"
+                    IsVisible="{Binding NeedsOnboarding, Converter={StaticResource InvertBool}}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Home_NextSteps}" />
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{loc:Translate Home_NoNextSteps}"
+                           IsVisible="{Binding HasNextSteps, Converter={StaticResource InvertBool}}" />
+
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding NextSteps}" Spacing="10">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:NextStepDisplay">
+                                <VerticalStackLayout Spacing="2">
+                                    <Label Style="{StaticResource ItemTitle}" Text="{Binding Title}" />
+                                    <Label Style="{StaticResource MutedText}" Text="{Binding Description}" />
+                                    <Label Style="{StaticResource StatusText}" Text="{Binding LevelText}" />
+                                </VerticalStackLayout>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Nav_Checklist}"
+                            Command="{Binding OpenChecklistCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Coming up -->
+            <Border Style="{StaticResource Card}"
+                    IsVisible="{Binding NeedsOnboarding, Converter={StaticResource InvertBool}}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Home_Upcoming}" />
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{loc:Translate Home_NoUpcoming}"
+                           IsVisible="{Binding HasUpcoming, Converter={StaticResource InvertBool}}" />
+
+                    <VerticalStackLayout BindableLayout.ItemsSource="{Binding Upcoming}" Spacing="8">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate x:DataType="vm:UpcomingDisplay">
+                                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                                    <Label Grid.Column="0" Style="{StaticResource BodyText}" Text="{Binding Title}" />
+                                    <Label Grid.Column="1" Style="{StaticResource MutedText}" Text="{Binding Detail}" />
+                                </Grid>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Nav_Deadlines}"
+                            Command="{Binding OpenDeadlinesCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- The disclaimer is present on the home screen but does not dominate it. -->
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Disclaimer_Short}"
+                   HorizontalTextAlignment="Center"
+                   Margin="0,8,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

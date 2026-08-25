@@ -1,0 +1,21 @@
+﻿<?xml version = "1.0" encoding = "UTF-8" ?>
+<Application xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:JPN_Path"
+             xmlns:converters="clr-namespace:JPN_Path.Converters"
+             x:Class="JPN_Path.App">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+                <ResourceDictionary Source="Resources/Styles/AppStyles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <converters:InvertBoolConverter x:Key="InvertBool" />
+            <converters:StringNotEmptyConverter x:Key="StringNotEmpty" />
+            <converters:StatusColorConverter x:Key="StatusColor" />
+            <converters:StepVisibleConverter x:Key="StepVisible" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

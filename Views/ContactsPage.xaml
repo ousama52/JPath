@@ -1,0 +1,119 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:models="clr-namespace:JpnPath.Core.Models;assembly=JpnPath.Core"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.ContactsPage"
+    x:DataType="vm:ContactsViewModel"
+    Title="{loc:Translate Nav_Contacts}">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,16,16,8" Spacing="10">
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Contacts_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Button Style="{StaticResource PrimaryButton}"
+                    Text="{loc:Translate Action_Add}"
+                    IsVisible="{Binding IsEditing, Converter={StaticResource InvertBool}}"
+                    Command="{Binding StartAddingCommand}" />
+
+            <Border Style="{StaticResource Card}" IsVisible="{Binding IsEditing}">
+                <VerticalStackLayout Spacing="4">
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Contact_Name}" />
+                    <Entry Style="{StaticResource FormEntry}" Text="{Binding EditName}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Contact_Phone}" />
+                    <Entry Style="{StaticResource FormEntry}" Keyboard="Telephone" Text="{Binding EditPhone}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Contact_Email}" />
+                    <Entry Style="{StaticResource FormEntry}" Keyboard="Email" Text="{Binding EditEmail}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Contact_Organization}" />
+                    <Entry Style="{StaticResource FormEntry}" Text="{Binding EditOrganization}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate ContactType_Other}" />
+                    <Picker Style="{StaticResource FormPicker}"
+                            ItemsSource="{Binding ContactTypes}"
+                            ItemDisplayBinding="{Binding Display}"
+                            SelectedItem="{Binding EditType}" />
+
+                    <HorizontalStackLayout Spacing="8" Margin="0,8,0,0">
+                        <CheckBox IsChecked="{Binding EditIsEmergency}"
+                                  MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                        <Label Style="{StaticResource BodyText}"
+                               VerticalOptions="Center"
+                               Text="{loc:Translate Contact_IsEmergency}" />
+                    </HorizontalStackLayout>
+
+                    <HorizontalStackLayout Spacing="8" Margin="0,10,0,0">
+                        <Button Style="{StaticResource PrimaryButton}"
+                                Text="{loc:Translate Action_Save}"
+                                Command="{Binding SaveCommand}" />
+                        <Button Style="{StaticResource SecondaryButton}"
+                                Text="{loc:Translate Action_Cancel}"
+                                Command="{Binding CancelEditingCommand}" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="1" Padding="16,0" Spacing="6">
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Contacts_Empty}"
+                   IsVisible="{Binding IsEmpty}" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="2" Margin="16,8,16,16" ItemsSource="{Binding Items}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Contact">
+                    <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Style="{StaticResource ItemTitle}" Text="{Binding Name}" />
+                            <Label Style="{StaticResource MutedText}" Text="{Binding Organization}" />
+                            <Label Style="{StaticResource BodyText}" Text="{Binding PhoneNumber}" />
+                            <Label Style="{StaticResource BodyText}" Text="{Binding Email}" />
+
+                            <FlexLayout Wrap="Wrap" AlignItems="Center">
+                                <Button Style="{StaticResource SecondaryButton}"
+                                        Margin="0,4,8,0"
+                                        Text="{loc:Translate Action_Call}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ContactsViewModel}}, Path=CallCommand}"
+                                        CommandParameter="{Binding .}" />
+
+                                <Button Style="{StaticResource SecondaryButton}"
+                                        Margin="0,4,8,0"
+                                        Text="{loc:Translate Action_Email}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ContactsViewModel}}, Path=EmailCommand}"
+                                        CommandParameter="{Binding .}" />
+
+                                <Button Style="{StaticResource SecondaryButton}"
+                                        Margin="0,4,8,0"
+                                        Text="{loc:Translate Action_Edit}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ContactsViewModel}}, Path=StartEditingCommand}"
+                                        CommandParameter="{Binding .}" />
+
+                                <Button Style="{StaticResource DangerButton}"
+                                        Margin="0,4,8,0"
+                                        Text="{loc:Translate Action_Delete}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ContactsViewModel}}, Path=DeleteCommand}"
+                                        CommandParameter="{Binding .}" />
+                            </FlexLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</views:ContentPageBase>

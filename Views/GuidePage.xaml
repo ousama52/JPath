@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.GuidePage"
+    x:DataType="vm:GuideViewModel"
+    Title="{loc:Translate Nav_Guide}">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,16,16,8" Spacing="10">
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Guide_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <SearchBar Text="{Binding SearchText}"
+                       Placeholder="{loc:Translate Guide_SearchPlaceholder}"
+                       MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="1" Padding="16,0" Spacing="6">
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Guide_Empty}"
+                   IsVisible="{Binding IsEmpty}" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="2" Margin="16,8,16,16" ItemsSource="{Binding Items}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="vm:GuideListItem">
+                    <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Style="{StaticResource MutedText}" Text="{Binding CategoryText}" />
+                            <Label Style="{StaticResource ItemTitle}" Text="{Binding LocalizedTitle}" />
+
+                            <!-- The Japanese title is kept so official wording stays findable. -->
+                            <Label Style="{StaticResource JapaneseTerm}" Text="{Binding SecondaryTitle}" />
+
+                            <Label Style="{StaticResource MutedText}"
+                                   Text="{loc:Translate Source_NotVerified}"
+                                   IsVisible="{Binding SourceNeedsVerification}" />
+
+                            <Button Style="{StaticResource SecondaryButton}"
+                                    Text="{loc:Translate Action_Next}"
+                                    HorizontalOptions="Start"
+                                    Command="{Binding Source={RelativeSource AncestorType={x:Type vm:GuideViewModel}}, Path=OpenCommand}"
+                                    CommandParameter="{Binding .}" />
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</views:ContentPageBase>

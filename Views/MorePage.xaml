@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.MorePage"
+    x:DataType="vm:MoreViewModel"
+    Title="{loc:Translate Nav_More}">
+
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Nav_More}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- Emergency comes first: it is the one screen people need in a hurry. -->
+            <Button Style="{StaticResource PrimaryButton}"
+                    Text="{loc:Translate Nav_Emergency}"
+                    Command="{Binding OpenEmergencyCommand}" />
+
+            <Button Style="{StaticResource SecondaryButton}"
+                    Text="{loc:Translate Nav_Phrases}"
+                    Command="{Binding OpenPhrasesCommand}" />
+
+            <Button Style="{StaticResource SecondaryButton}"
+                    Text="{loc:Translate Nav_Contacts}"
+                    Command="{Binding OpenContactsCommand}" />
+
+            <Button Style="{StaticResource SecondaryButton}"
+                    Text="{loc:Translate Nav_Sources}"
+                    Command="{Binding OpenSourcesCommand}" />
+
+            <Button Style="{StaticResource SecondaryButton}"
+                    Text="{loc:Translate Nav_Settings}"
+                    Command="{Binding OpenSettingsCommand}" />
+
+            <BoxView Style="{StaticResource Divider}" Margin="0,10" />
+
+            <Label Style="{StaticResource MutedText}" Text="{loc:Translate Disclaimer_Full}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

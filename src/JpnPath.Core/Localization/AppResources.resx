@@ -1,0 +1,1519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Action_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Action_Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Action_Call" xml:space="preserve">
+    <value>Call</value>
+  </data>
+  <data name="Action_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Action_Clear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="Action_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Action_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Action_Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Action_Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Action_Finish" xml:space="preserve">
+    <value>Finish</value>
+  </data>
+  <data name="Action_MarkComplete" xml:space="preserve">
+    <value>Mark as done</value>
+  </data>
+  <data name="Action_MarkIncomplete" xml:space="preserve">
+    <value>Mark as not done</value>
+  </data>
+  <data name="Action_Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Action_OpenSource" xml:space="preserve">
+    <value>Open official source</value>
+  </data>
+  <data name="Action_Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="Action_Regenerate" xml:space="preserve">
+    <value>Regenerate checklist</value>
+  </data>
+  <data name="Action_Retry" xml:space="preserve">
+    <value>Try again</value>
+  </data>
+  <data name="Action_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Action_Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="AppLanguage_Burmese" xml:space="preserve">
+    <value>Burmese</value>
+  </data>
+  <data name="AppLanguage_English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="AppLanguage_Japanese" xml:space="preserve">
+    <value>Japanese</value>
+  </data>
+  <data name="App_Name" xml:space="preserve">
+    <value>JPN Path</value>
+  </data>
+  <data name="App_Tagline" xml:space="preserve">
+    <value>Your Japan preparation, organised</value>
+  </data>
+  <data name="AppointmentType_Bank" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="AppointmentType_CityHall" xml:space="preserve">
+    <value>Municipal office</value>
+  </data>
+  <data name="AppointmentType_Company" xml:space="preserve">
+    <value>Company</value>
+  </data>
+  <data name="AppointmentType_Embassy" xml:space="preserve">
+    <value>Embassy or consulate</value>
+  </data>
+  <data name="AppointmentType_Immigration" xml:space="preserve">
+    <value>Immigration</value>
+  </data>
+  <data name="AppointmentType_Medical" xml:space="preserve">
+    <value>Medical</value>
+  </data>
+  <data name="AppointmentType_Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="AppointmentType_School" xml:space="preserve">
+    <value>School</value>
+  </data>
+  <data name="Appointment_Reminder" xml:space="preserve">
+    <value>Remind me</value>
+  </data>
+  <data name="Appointment_ReminderHours" xml:space="preserve">
+    <value>Hours before</value>
+  </data>
+  <data name="Appointment_When" xml:space="preserve">
+    <value>Date and time</value>
+  </data>
+  <data name="Appointment_Where" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="Appointments_Empty" xml:space="preserve">
+    <value>No appointments yet.</value>
+  </data>
+  <data name="Appointments_Title" xml:space="preserve">
+    <value>Appointments</value>
+  </data>
+  <data name="Checklist_Empty" xml:space="preserve">
+    <value>No tasks yet. Complete your profile to generate your checklist.</value>
+  </data>
+  <data name="Checklist_FilterAll" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Checklist_FilterMandatory" xml:space="preserve">
+    <value>Required only</value>
+  </data>
+  <data name="Checklist_FilterOutstanding" xml:space="preserve">
+    <value>Outstanding</value>
+  </data>
+  <data name="Checklist_FilterStage" xml:space="preserve">
+    <value>By stage</value>
+  </data>
+  <data name="Checklist_ItemsInStage" xml:space="preserve">
+    <value>{0} tasks</value>
+  </data>
+  <data name="Checklist_NoMatch" xml:space="preserve">
+    <value>No tasks match this filter.</value>
+  </data>
+  <data name="Checklist_Regenerated" xml:space="preserve">
+    <value>Checklist updated from your answers. Completed tasks were kept.</value>
+  </data>
+  <data name="Checklist_Title" xml:space="preserve">
+    <value>Your checklist</value>
+  </data>
+  <data name="Common_All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Common_Loading" xml:space="preserve">
+    <value>Loading</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Common_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Common_NotSet" xml:space="preserve">
+    <value>Not set</value>
+  </data>
+  <data name="Common_Offline" xml:space="preserve">
+    <value>Works offline</value>
+  </data>
+  <data name="Common_Optional" xml:space="preserve">
+    <value>Optional</value>
+  </data>
+  <data name="Common_Unknown" xml:space="preserve">
+    <value>I do not know</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Cond_Category1_Explain" xml:space="preserve">
+    <value>Your employer is Category 1, which normally means fewer employer documents.</value>
+  </data>
+  <data name="Cond_Category2Or3_Explain" xml:space="preserve">
+    <value>Your employer is Category 2 or 3, so the statutory withholding report summary is normally submitted.</value>
+  </data>
+  <data name="Cond_Category3Or4_ConfirmExplain" xml:space="preserve">
+    <value>Your employer is Category 3 or 4. Whether this declaration applies to your application has not been confirmed here. Ask your employer or the Immigration Services Agency.</value>
+  </data>
+  <data name="Cond_Category3Or4_Explain" xml:space="preserve">
+    <value>Your employer is Category 3 or 4, so more company documents are normally required.</value>
+  </data>
+  <data name="Cond_DegreeExperienceOptional_Explain" xml:space="preserve">
+    <value>You have a degree, so experience evidence is usually supporting material rather than the main evidence.</value>
+  </data>
+  <data name="Cond_Dispatch_Explain" xml:space="preserve">
+    <value>You are employed through a dispatch arrangement, so material about the dispatch is normally needed. Confirm with the authority.</value>
+  </data>
+  <data name="Cond_HasDegree_Explain" xml:space="preserve">
+    <value>You told us you hold a university degree, so your graduation certificate is the evidence of your background.</value>
+  </data>
+  <data name="Cond_HasLanguageCert_Explain" xml:space="preserve">
+    <value>You hold a Japanese language certificate. Including it can help show your ability.</value>
+  </data>
+  <data name="Cond_HasQualification_Explain" xml:space="preserve">
+    <value>You told us you hold a professional qualification, so include the evidence.</value>
+  </data>
+  <data name="Cond_LanguageWork_Explain" xml:space="preserve">
+    <value>Your work involves language duties, so evidence of your Japanese ability is normally expected. Confirm the accepted evidence with the authority.</value>
+  </data>
+  <data name="Cond_NoDegreeUseExperience_Explain" xml:space="preserve">
+    <value>Without a degree, your professional experience is normally what evidences your background. The required length depends on the work. Confirm with the authority.</value>
+  </data>
+  <data name="Cond_NoDegree_Explain" xml:space="preserve">
+    <value>You told us you do not hold a university degree, so a graduation certificate is not the route for you.</value>
+  </data>
+  <data name="Cond_NoQualification_Explain" xml:space="preserve">
+    <value>You told us you do not hold a professional qualification.</value>
+  </data>
+  <data name="Cond_NotCategory1_Explain" xml:space="preserve">
+    <value>This document is for Category 1 employers only.</value>
+  </data>
+  <data name="Cond_NotCategory2Or3_Explain" xml:space="preserve">
+    <value>This document is for Category 2 or 3 employers.</value>
+  </data>
+  <data name="Cond_NotCategory3Or4_Explain" xml:space="preserve">
+    <value>This document is for Category 3 or 4 employers.</value>
+  </data>
+  <data name="Cond_NotDispatch_Explain" xml:space="preserve">
+    <value>You are not employed through a dispatch arrangement.</value>
+  </data>
+  <data name="Cond_NotLanguageWork_Explain" xml:space="preserve">
+    <value>Your work does not involve language duties, so this is optional supporting material.</value>
+  </data>
+  <data name="Cond_Summary_AcademicRoute" xml:space="preserve">
+    <value>Depends on your academic background</value>
+  </data>
+  <data name="Cond_Summary_Category1" xml:space="preserve">
+    <value>For Category 1 employers</value>
+  </data>
+  <data name="Cond_Summary_Category2Or3" xml:space="preserve">
+    <value>For Category 2 or 3 employers</value>
+  </data>
+  <data name="Cond_Summary_Category3Or4" xml:space="preserve">
+    <value>For Category 3 or 4 employers</value>
+  </data>
+  <data name="Cond_Summary_Dispatch" xml:space="preserve">
+    <value>Depends on whether you are dispatched</value>
+  </data>
+  <data name="Cond_Summary_ExperienceRoute" xml:space="preserve">
+    <value>Depends on your work experience</value>
+  </data>
+  <data name="Cond_Summary_LanguageWork" xml:space="preserve">
+    <value>Depends on whether your work involves language duties</value>
+  </data>
+  <data name="ContactType_CompanyRepresentative" xml:space="preserve">
+    <value>Company representative</value>
+  </data>
+  <data name="ContactType_EmergencyContact" xml:space="preserve">
+    <value>Emergency contact</value>
+  </data>
+  <data name="ContactType_Employer" xml:space="preserve">
+    <value>Employer</value>
+  </data>
+  <data name="ContactType_Friend" xml:space="preserve">
+    <value>Friend</value>
+  </data>
+  <data name="ContactType_Landlord" xml:space="preserve">
+    <value>Landlord</value>
+  </data>
+  <data name="ContactType_Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="ContactType_School" xml:space="preserve">
+    <value>School</value>
+  </data>
+  <data name="Contact_Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Contact_IsEmergency" xml:space="preserve">
+    <value>Show on the emergency screen</value>
+  </data>
+  <data name="Contact_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Contact_Organization" xml:space="preserve">
+    <value>Organization</value>
+  </data>
+  <data name="Contact_Phone" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="Contacts_Empty" xml:space="preserve">
+    <value>No contacts saved yet.</value>
+  </data>
+  <data name="Contacts_Title" xml:space="preserve">
+    <value>Contacts</value>
+  </data>
+  <data name="DeadlineStatus_Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="DeadlineStatus_Completed" xml:space="preserve">
+    <value>Completed</value>
+  </data>
+  <data name="DeadlineStatus_DueToday" xml:space="preserve">
+    <value>Due today</value>
+  </data>
+  <data name="DeadlineStatus_Overdue" xml:space="preserve">
+    <value>Overdue</value>
+  </data>
+  <data name="DeadlineStatus_Upcoming" xml:space="preserve">
+    <value>Upcoming</value>
+  </data>
+  <data name="Deadline_DaysOverdue" xml:space="preserve">
+    <value>{0} days overdue</value>
+  </data>
+  <data name="Deadline_DaysRemaining" xml:space="preserve">
+    <value>{0} days left</value>
+  </data>
+  <data name="Deadline_DueDate" xml:space="preserve">
+    <value>Due date</value>
+  </data>
+  <data name="Deadline_DueTodayLabel" xml:space="preserve">
+    <value>Due today</value>
+  </data>
+  <data name="Deadline_ReminderDays" xml:space="preserve">
+    <value>Remind me this many days before</value>
+  </data>
+  <data name="Deadline_Title_Field" xml:space="preserve">
+    <value>What is due</value>
+  </data>
+  <data name="Deadlines_Empty" xml:space="preserve">
+    <value>No deadlines yet.</value>
+  </data>
+  <data name="Deadlines_Title" xml:space="preserve">
+    <value>Deadlines</value>
+  </data>
+  <data name="Disclaimer_Acknowledge" xml:space="preserve">
+    <value>I understand</value>
+  </data>
+  <data name="Disclaimer_Full" xml:space="preserve">
+    <value>JPN Path is an information and preparation tool. It is not a Japanese government service, immigration authority, lawyer or visa service. Requirements may change and may depend on individual circumstances. Confirm current requirements with the appropriate official authority.</value>
+  </data>
+  <data name="Disclaimer_Short" xml:space="preserve">
+    <value>Information and preparation tool. Not a government service.</value>
+  </data>
+  <data name="Doc_CoeApplicationForm_Desc" xml:space="preserve">
+    <value>The application form for the Certificate of Eligibility. Use the current form published by the Immigration Services Agency.</value>
+  </data>
+  <data name="Doc_CoeOriginal_Desc" xml:space="preserve">
+    <value>The original certificate issued in Japan and sent to you. It has a validity period, so plan your visa application and travel around it.</value>
+  </data>
+  <data name="Doc_CoePhotograph_Desc" xml:space="preserve">
+    <value>A recent photograph meeting the published specification. Check the size and how recent it must be.</value>
+  </data>
+  <data name="Doc_CoeReturnEnvelope_Desc" xml:space="preserve">
+    <value>Some submission methods need a self-addressed envelope with postage. Whether it is needed depends on how the application is filed.</value>
+  </data>
+  <data name="Doc_CompanyBusinessOutline_Desc" xml:space="preserve">
+    <value>Material such as a company brochure or business description that shows what the organization does.</value>
+  </data>
+  <data name="Doc_CompanyFinancials_Desc" xml:space="preserve">
+    <value>A copy of the most recent financial statements for the company. Your employer provides this.</value>
+  </data>
+  <data name="Doc_CompanyListing_Desc" xml:space="preserve">
+    <value>For a listed or publicly funded organization, evidence of that status. Your employer provides this.</value>
+  </data>
+  <data name="Doc_CompanyRegistration_Desc" xml:space="preserve">
+    <value>The certificate of registered matters for the company. Recently issued copies are normally expected.</value>
+  </data>
+  <data name="Doc_DegreeCertificate_Desc" xml:space="preserve">
+    <value>Evidence of the studies that relate to the work you will do. A Japanese translation is normally expected for documents in other languages.</value>
+  </data>
+  <data name="Doc_DispatchArrangement_Desc" xml:space="preserve">
+    <value>When you are dispatched to another company, material about that arrangement is normally needed as well.</value>
+  </data>
+  <data name="Doc_EmploymentContract_Desc" xml:space="preserve">
+    <value>The document from your employer setting out your role, salary, working hours and contract period.</value>
+  </data>
+  <data name="Doc_JapaneseLanguage_Desc" xml:space="preserve">
+    <value>Evidence such as a Japanese language proficiency certificate. Most often relevant when the work involves translation, interpretation or language instruction.</value>
+  </data>
+  <data name="Doc_JobDescription_Desc" xml:space="preserve">
+    <value>Material from your employer describing the work you will actually perform. The work has to match the status of residence.</value>
+  </data>
+  <data name="Doc_Passport_Desc" xml:space="preserve">
+    <value>Your passport must normally stay valid for the whole procedure and your stay in Japan. Check the expiry date early.</value>
+  </data>
+  <data name="Doc_ProfessionalQualification_Desc" xml:space="preserve">
+    <value>Certificates for IT or other professional qualifications you hold. Which qualifications are recognised is decided by the authority.</value>
+  </data>
+  <data name="Doc_RepresentativeDeclaration_Desc" xml:space="preserve">
+    <value>A declaration signed by the representative of the employing organization. Whether it applies to your application has not been confirmed in this app. Ask your employer or the Immigration Services Agency.</value>
+  </data>
+  <data name="Doc_ResidenceCard_Desc" xml:space="preserve">
+    <value>Issued on arrival or sent to your address. Carry it with you and note the expiry date.</value>
+  </data>
+  <data name="Doc_ResidenceRegistration_Desc" xml:space="preserve">
+    <value>Notify your municipal office of your address after you move in. The municipality decides the exact procedure and period.</value>
+  </data>
+  <data name="Doc_VisaApplicationForm_Desc" xml:space="preserve">
+    <value>The visa application form for the Japanese embassy or consulate handling your application.</value>
+  </data>
+  <data name="Doc_VisaPhotograph_Desc" xml:space="preserve">
+    <value>A photograph meeting the specification published by the embassy or consulate.</value>
+  </data>
+  <data name="Doc_WithholdingTaxSummary_Desc" xml:space="preserve">
+    <value>The previous year statutory report summary for withholding tax on employment income, with the receipt stamp. Your employer provides this.</value>
+  </data>
+  <data name="Doc_WorkExperience_Desc" xml:space="preserve">
+    <value>A statement from your employers describing what you did and for how long. The length that counts depends on the work.</value>
+  </data>
+  <data name="DocumentStatus_AdditionalInformationRequired" xml:space="preserve">
+    <value>More information requested</value>
+  </data>
+  <data name="DocumentStatus_Approved" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="DocumentStatus_Expired" xml:space="preserve">
+    <value>Expired</value>
+  </data>
+  <data name="DocumentStatus_NotApplicable" xml:space="preserve">
+    <value>Not applicable</value>
+  </data>
+  <data name="DocumentStatus_NotStarted" xml:space="preserve">
+    <value>Not started</value>
+  </data>
+  <data name="DocumentStatus_Preparing" xml:space="preserve">
+    <value>Preparing</value>
+  </data>
+  <data name="DocumentStatus_Processing" xml:space="preserve">
+    <value>Processing</value>
+  </data>
+  <data name="DocumentStatus_Ready" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="DocumentStatus_Rejected" xml:space="preserve">
+    <value>Not accepted</value>
+  </data>
+  <data name="DocumentStatus_Resubmitted" xml:space="preserve">
+    <value>Resubmitted</value>
+  </data>
+  <data name="DocumentStatus_Submitted" xml:space="preserve">
+    <value>Submitted</value>
+  </data>
+  <data name="Document_Attachment" xml:space="preserve">
+    <value>Attachment</value>
+  </data>
+  <data name="Document_AttachmentLocalOnly" xml:space="preserve">
+    <value>Attachments stay on this device. Nothing is uploaded.</value>
+  </data>
+  <data name="Document_Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Document_ExpiryDate" xml:space="preserve">
+    <value>Expiry date</value>
+  </data>
+  <data name="Document_Freshness_NoIssueDate" xml:space="preserve">
+    <value>Add the issue date to check this.</value>
+  </data>
+  <data name="Document_Freshness_Ok" xml:space="preserve">
+    <value>Issue date is within the stated limit.</value>
+  </data>
+  <data name="Document_Freshness_TooOld" xml:space="preserve">
+    <value>Issued {0} days ago, which is outside the stated limit of {1} days.</value>
+  </data>
+  <data name="Document_IssueDate" xml:space="preserve">
+    <value>Issue date</value>
+  </data>
+  <data name="Document_JapaneseName" xml:space="preserve">
+    <value>Japanese name</value>
+  </data>
+  <data name="Document_MaximumAge" xml:space="preserve">
+    <value>Must be issued within {0} days</value>
+  </data>
+  <data name="Document_Notes" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="Document_Original" xml:space="preserve">
+    <value>Original</value>
+  </data>
+  <data name="Document_ProvidedBy" xml:space="preserve">
+    <value>Provided by</value>
+  </data>
+  <data name="Document_Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Document_Translation" xml:space="preserve">
+    <value>Japanese translation</value>
+  </data>
+  <data name="Document_TranslationChecked" xml:space="preserve">
+    <value>Translation checked</value>
+  </data>
+  <data name="Document_WhyNeeded" xml:space="preserve">
+    <value>Why this is on your list</value>
+  </data>
+  <data name="Documents_Empty" xml:space="preserve">
+    <value>No documents to show yet.</value>
+  </data>
+  <data name="Documents_Required" xml:space="preserve">
+    <value>What is required</value>
+  </data>
+  <data name="Documents_Title" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="Documents_Yours" xml:space="preserve">
+    <value>Your documents</value>
+  </data>
+  <data name="Emergency_FireAmbulance" xml:space="preserve">
+    <value>Fire and ambulance</value>
+  </data>
+  <data name="Emergency_FireAmbulanceNumber" xml:space="preserve">
+    <value>119</value>
+  </data>
+  <data name="Emergency_Intro" xml:space="preserve">
+    <value>In Japan, 110 reaches the police and 119 reaches the fire service and ambulance. Both are free from any phone. Say where you are first.</value>
+  </data>
+  <data name="Emergency_NoContacts" xml:space="preserve">
+    <value>No emergency contacts saved yet.</value>
+  </data>
+  <data name="Emergency_Phrases" xml:space="preserve">
+    <value>Emergency phrases</value>
+  </data>
+  <data name="Emergency_Police" xml:space="preserve">
+    <value>Police</value>
+  </data>
+  <data name="Emergency_PoliceNumber" xml:space="preserve">
+    <value>110</value>
+  </data>
+  <data name="Emergency_Title" xml:space="preserve">
+    <value>Emergency</value>
+  </data>
+  <data name="Emergency_YourContacts" xml:space="preserve">
+    <value>Your emergency contacts</value>
+  </data>
+  <data name="EmployerCategory_AskEmployer" xml:space="preserve">
+    <value>Ask your employer</value>
+  </data>
+  <data name="EmployerCategory_Category1" xml:space="preserve">
+    <value>Category 1</value>
+  </data>
+  <data name="EmployerCategory_Category2" xml:space="preserve">
+    <value>Category 2</value>
+  </data>
+  <data name="EmployerCategory_Category3" xml:space="preserve">
+    <value>Category 3</value>
+  </data>
+  <data name="EmployerCategory_Category4" xml:space="preserve">
+    <value>Category 4</value>
+  </data>
+  <data name="EmployerCategory_Help" xml:space="preserve">
+    <value>The employer category decides which company documents accompany the application. If you are not sure, choose I do not know and ask your employer. That is a normal question to ask.</value>
+  </data>
+  <data name="EmployerCategory_Unknown" xml:space="preserve">
+    <value>I do not know</value>
+  </data>
+  <data name="EmployerCategory_WhatDoesThisMean" xml:space="preserve">
+    <value>What does this mean?</value>
+  </data>
+  <data name="EmploymentType_Contract" xml:space="preserve">
+    <value>Contract or service agreement</value>
+  </data>
+  <data name="EmploymentType_DirectEmployment" xml:space="preserve">
+    <value>Directly employed</value>
+  </data>
+  <data name="EmploymentType_Dispatch" xml:space="preserve">
+    <value>Dispatched to another company</value>
+  </data>
+  <data name="EmploymentType_NotEmployed" xml:space="preserve">
+    <value>Not employed yet</value>
+  </data>
+  <data name="EmploymentType_Unknown" xml:space="preserve">
+    <value>I do not know</value>
+  </data>
+  <data name="Error_ExportFailed" xml:space="preserve">
+    <value>The export did not complete. Nothing was deleted.</value>
+  </data>
+  <data name="Error_GenerateChecklist" xml:space="preserve">
+    <value>We could not update your checklist. Your completed tasks are safe.</value>
+  </data>
+  <data name="Error_Generic" xml:space="preserve">
+    <value>Something went wrong. Your existing information has not been changed.</value>
+  </data>
+  <data name="Error_ImportFailed" xml:space="preserve">
+    <value>That file could not be read as a JPN Path backup.</value>
+  </data>
+  <data name="Error_LoadData" xml:space="preserve">
+    <value>We could not load your data. Close and open the app to try again.</value>
+  </data>
+  <data name="Error_OpenSourceFailed" xml:space="preserve">
+    <value>We could not open the source. Check your connection and try again.</value>
+  </data>
+  <data name="Error_SaveDocument" xml:space="preserve">
+    <value>We could not save this document. Your existing information has not been changed.</value>
+  </data>
+  <data name="Error_SaveProfile" xml:space="preserve">
+    <value>We could not save your profile. Please try again.</value>
+  </data>
+  <data name="ExpenseCategory_Food" xml:space="preserve">
+    <value>Food</value>
+  </data>
+  <data name="ExpenseCategory_Healthcare" xml:space="preserve">
+    <value>Healthcare</value>
+  </data>
+  <data name="ExpenseCategory_Housing" xml:space="preserve">
+    <value>Housing</value>
+  </data>
+  <data name="ExpenseCategory_Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="ExpenseCategory_Phone" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="ExpenseCategory_Transport" xml:space="preserve">
+    <value>Transport</value>
+  </data>
+  <data name="ExpenseCategory_Utilities" xml:space="preserve">
+    <value>Utilities</value>
+  </data>
+  <data name="Field_CurrentCountry" xml:space="preserve">
+    <value>Where you are now</value>
+  </data>
+  <data name="Field_CurrentLocation" xml:space="preserve">
+    <value>City or town</value>
+  </data>
+  <data name="Field_CurrentPhase" xml:space="preserve">
+    <value>Your current stage</value>
+  </data>
+  <data name="Field_Destination" xml:space="preserve">
+    <value>Where in Japan</value>
+  </data>
+  <data name="Field_DisplayName" xml:space="preserve">
+    <value>Your name</value>
+  </data>
+  <data name="Field_DisplayName_Placeholder" xml:space="preserve">
+    <value>Optional</value>
+  </data>
+  <data name="Field_EmployerCategory" xml:space="preserve">
+    <value>Employer category</value>
+  </data>
+  <data name="Field_EmploymentType" xml:space="preserve">
+    <value>How you are employed</value>
+  </data>
+  <data name="Field_HasDegree" xml:space="preserve">
+    <value>Do you hold a university or college degree?</value>
+  </data>
+  <data name="Field_HasLanguageCertificate" xml:space="preserve">
+    <value>Do you hold a Japanese language certificate?</value>
+  </data>
+  <data name="Field_HasQualification" xml:space="preserve">
+    <value>Do you hold a professional qualification?</value>
+  </data>
+  <data name="Field_IsLanguageWork" xml:space="preserve">
+    <value>Does your work involve translation, interpretation or language teaching?</value>
+  </data>
+  <data name="Field_Nationality" xml:space="preserve">
+    <value>Nationality</value>
+  </data>
+  <data name="Field_Pathway" xml:space="preserve">
+    <value>Status of residence</value>
+  </data>
+  <data name="Field_PreferredLanguage" xml:space="preserve">
+    <value>App language</value>
+  </data>
+  <data name="Field_TargetArrivalDate" xml:space="preserve">
+    <value>Target arrival date</value>
+  </data>
+  <data name="Field_WorkExperienceYears" xml:space="preserve">
+    <value>Years of relevant work experience</value>
+  </data>
+  <data name="GuideCategory_Banking" xml:space="preserve">
+    <value>Banking</value>
+  </data>
+  <data name="GuideCategory_CityHall" xml:space="preserve">
+    <value>Municipal office</value>
+  </data>
+  <data name="GuideCategory_DailyLife" xml:space="preserve">
+    <value>Daily life</value>
+  </data>
+  <data name="GuideCategory_Emergency" xml:space="preserve">
+    <value>Emergency</value>
+  </data>
+  <data name="GuideCategory_Employment" xml:space="preserve">
+    <value>Employment</value>
+  </data>
+  <data name="GuideCategory_Healthcare" xml:space="preserve">
+    <value>Healthcare</value>
+  </data>
+  <data name="GuideCategory_Housing" xml:space="preserve">
+    <value>Housing</value>
+  </data>
+  <data name="GuideCategory_Immigration" xml:space="preserve">
+    <value>Immigration</value>
+  </data>
+  <data name="GuideCategory_MyNumber" xml:space="preserve">
+    <value>My Number</value>
+  </data>
+  <data name="GuideCategory_Pension" xml:space="preserve">
+    <value>Pension</value>
+  </data>
+  <data name="GuideCategory_ResidenceRegistration" xml:space="preserve">
+    <value>Resident registration</value>
+  </data>
+  <data name="GuideCategory_ResidenceStatus" xml:space="preserve">
+    <value>Status of residence</value>
+  </data>
+  <data name="GuideCategory_Transportation" xml:space="preserve">
+    <value>Transport</value>
+  </data>
+  <data name="GuideCategory_Visa" xml:space="preserve">
+    <value>Visa</value>
+  </data>
+  <data name="Guide_AppliesTo" xml:space="preserve">
+    <value>Who this applies to</value>
+  </data>
+  <data name="Guide_Empty" xml:space="preserve">
+    <value>No articles match your search.</value>
+  </data>
+  <data name="Guide_RelatedTasks" xml:space="preserve">
+    <value>Related tasks</value>
+  </data>
+  <data name="Guide_SearchPlaceholder" xml:space="preserve">
+    <value>Search the guide</value>
+  </data>
+  <data name="Guide_Title" xml:space="preserve">
+    <value>Guide</value>
+  </data>
+  <data name="Guide_bank_account_AppliesTo" xml:space="preserve">
+    <value>Anyone working in Japan and receiving a salary.</value>
+  </data>
+  <data name="Guide_bank_account_Body" xml:space="preserve">
+    <value>You will normally need a Japanese bank account for your salary. Requirements differ between banks, but the residence card, a document showing your address and often a Japanese phone number are commonly asked for, and some banks ask for a personal seal. A few banks apply a waiting period after arrival before opening certain account types. Ask your employer which bank other staff use: branch staff who are used to the paperwork make the appointment much easier.</value>
+  </data>
+  <data name="Guide_city_hall_first_visit_AppliesTo" xml:space="preserve">
+    <value>Anyone who has just moved into a municipality in Japan.</value>
+  </data>
+  <data name="Guide_city_hall_first_visit_Body" xml:space="preserve">
+    <value>Your municipal office handles most of the everyday administration of living in Japan: the resident record, the national health insurance and pension counters where they apply to you, and often child and welfare services. Bring your passport and your residence card, and the address you are living at. Many offices have limited English, so writing your address and what you need on paper in advance helps a great deal. If several procedures are needed, ask at the information desk for the order to do them in: they are used to the question.</value>
+  </data>
+  <data name="Guide_coe_overview_AppliesTo" xml:space="preserve">
+    <value>Anyone applying for a work status of residence from outside Japan.</value>
+  </data>
+  <data name="Guide_coe_overview_Body" xml:space="preserve">
+    <value>The Certificate of Eligibility is issued in Japan by a regional immigration services bureau. It confirms that the activity you plan in Japan appears to meet the conditions for a status of residence. It is not the visa itself. In practice the employer or another proxy in Japan files the application, then sends you the certificate. You then apply for the visa at a Japanese embassy or consulate. The certificate has a validity period, so the visa application and travel need to happen inside it. The Immigration Services Agency publishes the current forms and document lists.</value>
+  </data>
+  <data name="Guide_disaster_preparedness_AppliesTo" xml:space="preserve">
+    <value>Everyone living in Japan.</value>
+  </data>
+  <data name="Guide_disaster_preparedness_Body" xml:space="preserve">
+    <value>Earthquakes, typhoons and heavy rain are part of life in Japan, and preparation is ordinary rather than alarmist. Find your nearest evacuation site now, keep a few days of water and food, and know that your phone will receive emergency alerts in Japanese. During an earthquake, protect your head and stay away from windows rather than running outside. Municipalities publish hazard maps and many provide multilingual disaster information, and the Japan Meteorological Agency publishes warnings.</value>
+  </data>
+  <data name="Guide_emergency_numbers_AppliesTo" xml:space="preserve">
+    <value>Everyone in Japan.</value>
+  </data>
+  <data name="Guide_emergency_numbers_Body" xml:space="preserve">
+    <value>In Japan, 110 reaches the police and 119 reaches the fire service and ambulance. Both are free from any phone, including a mobile without a contract. Say where you are first: the address, or the nearest landmark or intersection, then what has happened. If you cannot manage it in Japanese, say that you do not speak Japanese and stay on the line rather than hanging up. Some areas offer interpretation support on emergency calls. Save your own address in Japanese on your phone now, before you need it.</value>
+  </data>
+  <data name="Guide_employer_categories_AppliesTo" xml:space="preserve">
+    <value>Anyone whose employer files documents as part of the application.</value>
+  </data>
+  <data name="Guide_employer_categories_Body" xml:space="preserve">
+    <value>The Immigration Services Agency groups employing organizations into categories, and the category decides how many company documents accompany an application. Broadly: listed companies and public bodies sit in the first group; organizations whose previous year statutory withholding report shows a large payroll sit in the second; organizations that filed that report but are not in the second group sit in the third; and organizations that did not file it sit in the fourth. Smaller and newer companies therefore usually need to supply more paperwork. You do not need to work this out yourself. Ask your employer which category they fall into, and if they are not sure, ask them to confirm it with the Immigration Services Agency. Selecting I do not know in this app is a valid answer, and the checklist will tell you what is still undecided.</value>
+  </data>
+  <data name="Guide_garbage_rules_AppliesTo" xml:space="preserve">
+    <value>Anyone living in housing in Japan.</value>
+  </data>
+  <data name="Guide_garbage_rules_Body" xml:space="preserve">
+    <value>Household waste is sorted, and the categories and collection days are set by your municipality rather than nationally. Burnable, non burnable, cans, bottles, plastics and paper are common categories, and large items usually need a paid collection arranged in advance. Some areas require designated bags bought locally. Putting the wrong bag out on the wrong day is a common early mistake and neighbours do notice, so pick up the calendar from your municipal office or building manager in your first week.</value>
+  </data>
+  <data name="Guide_health_insurance_AppliesTo" xml:space="preserve">
+    <value>Residents of Japan. Which scheme applies depends on your employment.</value>
+  </data>
+  <data name="Guide_health_insurance_Body" xml:space="preserve">
+    <value>Japan operates public medical insurance, and residents are generally expected to be covered by one of the schemes. Which one applies to you depends on your employment: many employees are enrolled through their workplace, while others enrol at the municipal office. With coverage you pay a share of the cost at the clinic and show your insurance card at the counter. Because the scheme that applies depends on your situation, ask your employer first, then your municipal office. This application deliberately does not tell you which scheme you are in.</value>
+  </data>
+  <data name="Guide_housing_AppliesTo" xml:space="preserve">
+    <value>Anyone arranging accommodation in Japan.</value>
+  </data>
+  <data name="Guide_housing_Body" xml:space="preserve">
+    <value>Renting in Japan usually involves more upfront cost than newcomers expect: a deposit, sometimes key money, an agency fee, the first month of rent and a fire insurance policy. Many contracts also require a guarantor, or a guarantor company in place of one. Some employers arrange the first accommodation, which removes most of this at the start, so ask before you look yourself. Whatever you sign, get the address in writing before you fly: you need it for the resident registration.</value>
+  </data>
+  <data name="Guide_my_number_AppliesTo" xml:space="preserve">
+    <value>Anyone on the resident record in Japan.</value>
+  </data>
+  <data name="Guide_my_number_Body" xml:space="preserve">
+    <value>My Number is a twelve digit number assigned to people on the resident record. It is used for social security, tax and disaster response, and your employer will normally ask for it. A notification arrives after your resident registration, and a physical card is optional and applied for separately. Keep the number private: it is not something to share casually, and no legitimate caller will ask for it by phone. The Digital Agency publishes what the number is used for.</value>
+  </data>
+  <data name="Guide_pension_AppliesTo" xml:space="preserve">
+    <value>Residents of Japan participating in the public pension system.</value>
+  </data>
+  <data name="Guide_pension_Body" xml:space="preserve">
+    <value>Japan also operates a public pension system, and residents are generally expected to participate. As with health insurance, whether you are enrolled through your workplace or at the municipal office depends on your employment. If you later leave Japan, there is a lump sum withdrawal procedure with conditions and time limits, and there are social security agreements between Japan and some countries that affect how contributions are treated. The Japan Pension Service publishes the current rules, and your employer can tell you what is deducted from your salary.</value>
+  </data>
+  <data name="Guide_residence_card_AppliesTo" xml:space="preserve">
+    <value>Everyone issued a residence card.</value>
+  </data>
+  <data name="Guide_residence_card_Body" xml:space="preserve">
+    <value>The residence card is your identity document in Japan. Depending on the airport you arrive at, it is handed to you on landing or sent to your registered address afterwards. You are expected to carry it. The card shows your status, your period of stay and your address, and the address is updated at your municipal office rather than at an immigration office. If it is lost or damaged there is a reissue procedure with its own time limit, so report it promptly.</value>
+  </data>
+  <data name="Guide_residence_registration_AppliesTo" xml:space="preserve">
+    <value>Anyone who has moved into a municipality in Japan.</value>
+  </data>
+  <data name="Guide_residence_registration_Body" xml:space="preserve">
+    <value>After you decide where you will live, you notify your municipal office of that address. The notification is what puts you on the resident record, and a great deal follows from it: insurance, pension, tax and the address printed on the back of your residence card. Bring your passport and residence card. The municipality sets the exact procedure, the counter and the period within which you should come, so check the page for your own city, ward, town or village rather than assuming a nationwide rule.</value>
+  </data>
+  <data name="Guide_residence_status_AppliesTo" xml:space="preserve">
+    <value>Anyone living in Japan with a status of residence.</value>
+  </data>
+  <data name="Guide_residence_status_Body" xml:space="preserve">
+    <value>Your status of residence sets what you are permitted to do in Japan and for how long. Two things matter in practice: the period of stay printed on your residence card, and the match between your actual work and the status you hold. If your role changes substantially, or you change employer, there are notification and application procedures, and they have their own deadlines. Renewal is applied for before the period of stay ends. The Immigration Services Agency publishes what each status permits and which procedure applies, and this application only helps you keep track of dates and paperwork.</value>
+  </data>
+  <data name="Guide_taxes_AppliesTo" xml:space="preserve">
+    <value>Anyone earning income in Japan.</value>
+  </data>
+  <data name="Guide_taxes_Body" xml:space="preserve">
+    <value>Two taxes affect your take home pay most: income tax and residence tax. Income tax is usually withheld from your salary each month. Residence tax is based on the previous year income and is billed by your municipality, which is why it often starts in your second year and can surprise people. If you leave Japan there are procedures for the tax still owed. Your employer can tell you exactly what is deducted, and the National Tax Agency publishes the rules.</value>
+  </data>
+  <data name="Guide_transportation_AppliesTo" xml:space="preserve">
+    <value>Anyone travelling daily in Japan.</value>
+  </data>
+  <data name="Guide_transportation_Body" xml:space="preserve">
+    <value>Trains and buses cover most daily travel. A rechargeable IC card works on most networks and is the simplest way to start. If you travel the same route to work, a commuter pass over that section is usually cheaper than paying each day, and employers often reimburse part of it, so ask before you buy. Check the last train for your line: services stop earlier than in many other countries, and taxis late at night are expensive.</value>
+  </data>
+  <data name="Guide_visa_application_AppliesTo" xml:space="preserve">
+    <value>Anyone applying for a Japanese visa from outside Japan.</value>
+  </data>
+  <data name="Guide_visa_application_Body" xml:space="preserve">
+    <value>The visa is issued by a Japanese embassy or consulate, not by the Immigration Services Agency. Once you hold the certificate of eligibility, you apply at the mission responsible for your area with your passport, the application form, a photograph and the certificate. Processing time and the exact document list are set by the mission, and they can differ between countries and even between offices, so check the page for the embassy or consulate that will handle your application rather than relying on a general description. A visa allows you to travel to Japan and seek entry: the immigration officer at the port of entry makes the landing decision.</value>
+  </data>
+  <data name="Guide_workplace_basics_AppliesTo" xml:space="preserve">
+    <value>Anyone employed in Japan.</value>
+  </data>
+  <data name="Guide_workplace_basics_Body" xml:space="preserve">
+    <value>Working conditions in Japan are governed by labour law, and the written statement of your conditions is the document to keep. It should set out your role, pay, working hours, days off and the contract period. Overtime, paid leave and how to report sickness are ordinary things to ask about in your first week, and asking early is normal rather than awkward. If something in practice differs materially from what you signed, that is worth raising, and labour consultation services exist for exactly that.</value>
+  </data>
+  <data name="Home_CurrentPhase" xml:space="preserve">
+    <value>Current stage</value>
+  </data>
+  <data name="Home_Greeting" xml:space="preserve">
+    <value>Welcome back</value>
+  </data>
+  <data name="Home_NextSteps" xml:space="preserve">
+    <value>What to do next</value>
+  </data>
+  <data name="Home_NoNextSteps" xml:space="preserve">
+    <value>Nothing outstanding for this stage.</value>
+  </data>
+  <data name="Home_NoUpcoming" xml:space="preserve">
+    <value>No deadlines or appointments coming up.</value>
+  </data>
+  <data name="Home_NoWarnings" xml:space="preserve">
+    <value>Nothing needs attention right now.</value>
+  </data>
+  <data name="Home_OverallProgress" xml:space="preserve">
+    <value>Overall progress</value>
+  </data>
+  <data name="Home_SetUpProfile" xml:space="preserve">
+    <value>Set up your profile</value>
+  </data>
+  <data name="Home_TasksDone" xml:space="preserve">
+    <value>{0} of {1} done</value>
+  </data>
+  <data name="Home_Title" xml:space="preserve">
+    <value>Your journey</value>
+  </data>
+  <data name="Home_Upcoming" xml:space="preserve">
+    <value>Coming up</value>
+  </data>
+  <data name="Home_Warnings" xml:space="preserve">
+    <value>Needs attention</value>
+  </data>
+  <data name="Language_Burmese" xml:space="preserve">
+    <value>Burmese</value>
+  </data>
+  <data name="Language_English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="Language_Japanese" xml:space="preserve">
+    <value>Japanese</value>
+  </data>
+  <data name="Nav_Appointments" xml:space="preserve">
+    <value>Appointments</value>
+  </data>
+  <data name="Nav_Checklist" xml:space="preserve">
+    <value>Checklist</value>
+  </data>
+  <data name="Nav_Contacts" xml:space="preserve">
+    <value>Contacts</value>
+  </data>
+  <data name="Nav_Deadlines" xml:space="preserve">
+    <value>Deadlines</value>
+  </data>
+  <data name="Nav_Documents" xml:space="preserve">
+    <value>Documents</value>
+  </data>
+  <data name="Nav_Emergency" xml:space="preserve">
+    <value>Emergency</value>
+  </data>
+  <data name="Nav_Guide" xml:space="preserve">
+    <value>Guide</value>
+  </data>
+  <data name="Nav_Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Nav_More" xml:space="preserve">
+    <value>More</value>
+  </data>
+  <data name="Nav_Phrases" xml:space="preserve">
+    <value>Phrases</value>
+  </data>
+  <data name="Nav_Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Nav_Sources" xml:space="preserve">
+    <value>Official sources</value>
+  </data>
+  <data name="Notification_AppointmentBody" xml:space="preserve">
+    <value>{0} at {1}.</value>
+  </data>
+  <data name="Notification_AppointmentTitle" xml:space="preserve">
+    <value>Appointment reminder</value>
+  </data>
+  <data name="Notification_ChecklistBody" xml:space="preserve">
+    <value>You have {0} incomplete tasks for your current stage.</value>
+  </data>
+  <data name="Notification_ChecklistTitle" xml:space="preserve">
+    <value>Tasks waiting</value>
+  </data>
+  <data name="Notification_DeadlineBody" xml:space="preserve">
+    <value>{0} is due in {1} days.</value>
+  </data>
+  <data name="Notification_DeadlineDueToday" xml:space="preserve">
+    <value>{0} is due today.</value>
+  </data>
+  <data name="Notification_DeadlineTitle" xml:space="preserve">
+    <value>Deadline approaching</value>
+  </data>
+  <data name="Notification_DocumentExpiryBody" xml:space="preserve">
+    <value>{0} expires in {1} days.</value>
+  </data>
+  <data name="Notification_DocumentExpiryTitle" xml:space="preserve">
+    <value>Document expiring</value>
+  </data>
+  <data name="Onboarding_Finish_Body" xml:space="preserve">
+    <value>Items marked Confirm with the authority are ones we deliberately do not decide for you. You can change any answer in Settings.</value>
+  </data>
+  <data name="Onboarding_Finish_Title" xml:space="preserve">
+    <value>Your checklist is ready</value>
+  </data>
+  <data name="Onboarding_Step_Background" xml:space="preserve">
+    <value>Your background</value>
+  </data>
+  <data name="Onboarding_Step_Employer" xml:space="preserve">
+    <value>Your employer</value>
+  </data>
+  <data name="Onboarding_Step_Pathway" xml:space="preserve">
+    <value>Your route to Japan</value>
+  </data>
+  <data name="Onboarding_Step_Phase" xml:space="preserve">
+    <value>Where you are now</value>
+  </data>
+  <data name="Onboarding_Step_Profile" xml:space="preserve">
+    <value>About you</value>
+  </data>
+  <data name="Onboarding_Step_Review" xml:space="preserve">
+    <value>Review</value>
+  </data>
+  <data name="Onboarding_Welcome_Body" xml:space="preserve">
+    <value>A few questions set up your personal checklist. Everything stays on this device, and you can change your answers later.</value>
+  </data>
+  <data name="Onboarding_Welcome_Title" xml:space="preserve">
+    <value>Welcome to JPN Path</value>
+  </data>
+  <data name="Pathway_Gijinkoku_Desc" xml:space="preserve">
+    <value>For people employed in Japan in engineering, IT, humanities or international work. This is the route most Myanmar IT engineers use.</value>
+  </data>
+  <data name="PhraseCategory_Apartment" xml:space="preserve">
+    <value>Apartment</value>
+  </data>
+  <data name="PhraseCategory_Bank" xml:space="preserve">
+    <value>Bank</value>
+  </data>
+  <data name="PhraseCategory_CityHall" xml:space="preserve">
+    <value>Municipal office</value>
+  </data>
+  <data name="PhraseCategory_Emergency" xml:space="preserve">
+    <value>Emergency</value>
+  </data>
+  <data name="PhraseCategory_Hospital" xml:space="preserve">
+    <value>Hospital</value>
+  </data>
+  <data name="PhraseCategory_Immigration" xml:space="preserve">
+    <value>Immigration</value>
+  </data>
+  <data name="PhraseCategory_TrainStation" xml:space="preserve">
+    <value>Train station</value>
+  </data>
+  <data name="PhraseCategory_Workplace" xml:space="preserve">
+    <value>Workplace</value>
+  </data>
+  <data name="Phrase_Romaji" xml:space="preserve">
+    <value>Romaji</value>
+  </data>
+  <data name="Phrases_SearchPlaceholder" xml:space="preserve">
+    <value>Search phrases</value>
+  </data>
+  <data name="Phrases_Title" xml:space="preserve">
+    <value>Useful phrases</value>
+  </data>
+  <data name="PreparationPhase_Arrival" xml:space="preserve">
+    <value>Arrival</value>
+  </data>
+  <data name="PreparationPhase_CertificateOfEligibility" xml:space="preserve">
+    <value>Certificate of Eligibility</value>
+  </data>
+  <data name="PreparationPhase_Departure" xml:space="preserve">
+    <value>Departure</value>
+  </data>
+  <data name="PreparationPhase_EmploymentOrSchool" xml:space="preserve">
+    <value>Employment</value>
+  </data>
+  <data name="PreparationPhase_First30Days" xml:space="preserve">
+    <value>First 30 days</value>
+  </data>
+  <data name="PreparationPhase_First90Days" xml:space="preserve">
+    <value>First 90 days</value>
+  </data>
+  <data name="PreparationPhase_Preparation" xml:space="preserve">
+    <value>Preparation</value>
+  </data>
+  <data name="PreparationPhase_Unknown" xml:space="preserve">
+    <value>Not selected</value>
+  </data>
+  <data name="PreparationPhase_Visa" xml:space="preserve">
+    <value>Visa</value>
+  </data>
+  <data name="Privacy_Summary" xml:space="preserve">
+    <value>No account. No cloud. No analytics. No document upload. Your information stays on this device and you can delete it at any time.</value>
+  </data>
+  <data name="ProvidedBy_Applicant" xml:space="preserve">
+    <value>You provide this</value>
+  </data>
+  <data name="ProvidedBy_Authority" xml:space="preserve">
+    <value>An authority issues this</value>
+  </data>
+  <data name="ProvidedBy_Employer" xml:space="preserve">
+    <value>Your employer provides this</value>
+  </data>
+  <data name="ProvidedBy_School" xml:space="preserve">
+    <value>Your school provides this</value>
+  </data>
+  <data name="ProvidedBy_Translator" xml:space="preserve">
+    <value>A translator prepares this</value>
+  </data>
+  <data name="ProvidedBy_Unknown" xml:space="preserve">
+    <value>Not stated</value>
+  </data>
+  <data name="Reason_AlwaysRequiredForPathway" xml:space="preserve">
+    <value>This applies to everyone using this route.</value>
+  </data>
+  <data name="Reason_ConditionMatched" xml:space="preserve">
+    <value>This applies because of your circumstances.</value>
+  </data>
+  <data name="Reason_InformationMissing" xml:space="preserve">
+    <value>We cannot tell yet. Answer the missing question, or confirm with the relevant authority.</value>
+  </data>
+  <data name="Reason_NoConditionMatched" xml:space="preserve">
+    <value>Based on your answers, this does not apply to you.</value>
+  </data>
+  <data name="Reason_NoVerifiedSource" xml:space="preserve">
+    <value>No confirmed official source is attached, so this is not presented as required. Confirm with the relevant authority.</value>
+  </data>
+  <data name="Reason_OutsideEffectivePeriod" xml:space="preserve">
+    <value>This requirement is not in effect for your application date.</value>
+  </data>
+  <data name="Reason_UnsupportedCondition" xml:space="preserve">
+    <value>This rule could not be evaluated safely. Confirm with the relevant authority.</value>
+  </data>
+  <data name="RequirementLevel_Conditional" xml:space="preserve">
+    <value>Depends on your situation</value>
+  </data>
+  <data name="RequirementLevel_Conditional_Help" xml:space="preserve">
+    <value>May be required depending on your circumstances.</value>
+  </data>
+  <data name="RequirementLevel_ConfirmWithAuthority" xml:space="preserve">
+    <value>Confirm with the authority</value>
+  </data>
+  <data name="RequirementLevel_ConfirmWithAuthority_Help" xml:space="preserve">
+    <value>Confirm with the relevant authority. This app does not decide it for you.</value>
+  </data>
+  <data name="RequirementLevel_NotApplicable" xml:space="preserve">
+    <value>Does not apply to you</value>
+  </data>
+  <data name="RequirementLevel_Optional" xml:space="preserve">
+    <value>Optional</value>
+  </data>
+  <data name="RequirementLevel_Recommended" xml:space="preserve">
+    <value>Recommended</value>
+  </data>
+  <data name="RequirementLevel_Required" xml:space="preserve">
+    <value>Required</value>
+  </data>
+  <data name="RequirementLevel_Required_Help" xml:space="preserve">
+    <value>Required for your selected application category.</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Settings_BackupSensitiveWarning" xml:space="preserve">
+    <value>An export contains your personal information. Keep the file somewhere safe and do not share it.</value>
+  </data>
+  <data name="Settings_Data" xml:space="preserve">
+    <value>Your data</value>
+  </data>
+  <data name="Settings_DataDeleted" xml:space="preserve">
+    <value>Your data was deleted from this device.</value>
+  </data>
+  <data name="Settings_DeleteAllData" xml:space="preserve">
+    <value>Delete all my data</value>
+  </data>
+  <data name="Settings_DeleteConfirm" xml:space="preserve">
+    <value>This permanently deletes your profile, checklist, documents, deadlines and contacts from this device. Official reference content stays. This cannot be undone.</value>
+  </data>
+  <data name="Settings_ExportData" xml:space="preserve">
+    <value>Export your data</value>
+  </data>
+  <data name="Settings_ExportSucceeded" xml:space="preserve">
+    <value>Your data was exported to {0}.</value>
+  </data>
+  <data name="Settings_ImportData" xml:space="preserve">
+    <value>Import data</value>
+  </data>
+  <data name="Settings_ImportSucceeded" xml:space="preserve">
+    <value>Your data was imported.</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Settings_Notifications" xml:space="preserve">
+    <value>Reminders</value>
+  </data>
+  <data name="Settings_NotificationsEnabled" xml:space="preserve">
+    <value>Enable reminders</value>
+  </data>
+  <data name="Settings_Privacy" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="Settings_Profile" xml:space="preserve">
+    <value>Your profile</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Source_LastVerified" xml:space="preserve">
+    <value>Last verified</value>
+  </data>
+  <data name="Source_NotVerified" xml:space="preserve">
+    <value>Not verified in this app</value>
+  </data>
+  <data name="Source_NotVerified_Help" xml:space="preserve">
+    <value>The bundled text was compiled from this organization but has not been re-checked against the live page. Open the source before relying on it.</value>
+  </data>
+  <data name="Source_Official" xml:space="preserve">
+    <value>Official source</value>
+  </data>
+  <data name="Source_Organization" xml:space="preserve">
+    <value>Organization</value>
+  </data>
+  <data name="Sources_Intro" xml:space="preserve">
+    <value>Every requirement in this app names the organization that publishes it. Requirements change, so open the source and check the current text.</value>
+  </data>
+  <data name="Sources_Title" xml:space="preserve">
+    <value>Official sources</value>
+  </data>
+  <data name="Stage_Arrival_Desc" xml:space="preserve">
+    <value>Residence card, resident registration, insurance and pension, a bank account and a phone.</value>
+  </data>
+  <data name="Stage_Arrival_Title" xml:space="preserve">
+    <value>Arrival procedures</value>
+  </data>
+  <data name="Stage_CertificateOfEligibility_Desc" xml:space="preserve">
+    <value>The application filed in Japan, usually by the employer, before you apply for a visa.</value>
+  </data>
+  <data name="Stage_CertificateOfEligibility_Title" xml:space="preserve">
+    <value>Certificate of Eligibility</value>
+  </data>
+  <data name="Stage_Departure_Desc" xml:space="preserve">
+    <value>Flights, first accommodation, money for the first weeks and the contacts you will need on arrival.</value>
+  </data>
+  <data name="Stage_Departure_Title" xml:space="preserve">
+    <value>Departure preparation</value>
+  </data>
+  <data name="Stage_EmploymentOrSchool_Desc" xml:space="preserve">
+    <value>Confirm the offer, the working conditions and which employer category applies.</value>
+  </data>
+  <data name="Stage_EmploymentOrSchool_Title" xml:space="preserve">
+    <value>Employment and contract</value>
+  </data>
+  <data name="Stage_First30Days_Desc" xml:space="preserve">
+    <value>Settling in: My Number, local rules, your commute and where to get help.</value>
+  </data>
+  <data name="Stage_First30Days_Title" xml:space="preserve">
+    <value>First 30 days</value>
+  </data>
+  <data name="Stage_First90Days_Desc" xml:space="preserve">
+    <value>Reviewing your documents, tracking your status of residence and understanding tax basics.</value>
+  </data>
+  <data name="Stage_First90Days_Title" xml:space="preserve">
+    <value>First 90 days</value>
+  </data>
+  <data name="Stage_Preparation_Desc" xml:space="preserve">
+    <value>Gather the personal documents you will need before an employer or the authority asks for them.</value>
+  </data>
+  <data name="Stage_Preparation_Title" xml:space="preserve">
+    <value>Preparation</value>
+  </data>
+  <data name="Stage_Visa_Desc" xml:space="preserve">
+    <value>The application at the Japanese embassy or consulate once the certificate is issued.</value>
+  </data>
+  <data name="Stage_Visa_Title" xml:space="preserve">
+    <value>Visa application</value>
+  </data>
+  <data name="Task_AskEmployerCategory_Desc" xml:space="preserve">
+    <value>The employer category decides which company documents are needed. It is normal to ask.</value>
+  </data>
+  <data name="Task_AskEmployerCategory_Title" xml:space="preserve">
+    <value>Ask your employer which category they are</value>
+  </data>
+  <data name="Task_BookEmbassyAppointment_Desc" xml:space="preserve">
+    <value>Check the current procedure with the Japanese embassy or consulate handling your application.</value>
+  </data>
+  <data name="Task_BookEmbassyAppointment_Title" xml:space="preserve">
+    <value>Book the embassy or consulate appointment</value>
+  </data>
+  <data name="Task_BookFlight_Desc" xml:space="preserve">
+    <value>Coordinate the date with your employer and your accommodation.</value>
+  </data>
+  <data name="Task_BookFlight_Title" xml:space="preserve">
+    <value>Book your flight</value>
+  </data>
+  <data name="Task_CheckCoeValidity_Desc" xml:space="preserve">
+    <value>The certificate is valid for a limited time. Plan the visa application and travel within it.</value>
+  </data>
+  <data name="Task_CheckCoeValidity_Title" xml:space="preserve">
+    <value>Check the certificate validity period</value>
+  </data>
+  <data name="Task_CheckPassportValidity_Desc" xml:space="preserve">
+    <value>Confirm the expiry date covers the whole procedure and your intended stay.</value>
+  </data>
+  <data name="Task_CheckPassportValidity_Title" xml:space="preserve">
+    <value>Check your passport validity</value>
+  </data>
+  <data name="Task_CollectDegreeCertificate_Desc" xml:space="preserve">
+    <value>Request an official copy from your university or college.</value>
+  </data>
+  <data name="Task_CollectDegreeCertificate_Title" xml:space="preserve">
+    <value>Get your graduation certificate</value>
+  </data>
+  <data name="Task_CollectEmployerDocuments_Desc" xml:space="preserve">
+    <value>Which company documents are needed depends on the employer category.</value>
+  </data>
+  <data name="Task_CollectEmployerDocuments_Title" xml:space="preserve">
+    <value>Collect the employer documents</value>
+  </data>
+  <data name="Task_CollectWorkExperience_Desc" xml:space="preserve">
+    <value>Ask former employers for a statement of the work you did and the period.</value>
+  </data>
+  <data name="Task_CollectWorkExperience_Title" xml:space="preserve">
+    <value>Collect employment history evidence</value>
+  </data>
+  <data name="Task_CompleteCoeForm_Desc" xml:space="preserve">
+    <value>Use the current form. The employer usually files the application in Japan.</value>
+  </data>
+  <data name="Task_CompleteCoeForm_Title" xml:space="preserve">
+    <value>Complete the certificate application form</value>
+  </data>
+  <data name="Task_CompleteVisaForm_Desc" xml:space="preserve">
+    <value>Fill in the form for the embassy or consulate where you will apply.</value>
+  </data>
+  <data name="Task_CompleteVisaForm_Title" xml:space="preserve">
+    <value>Complete the visa application form</value>
+  </data>
+  <data name="Task_ConfirmAccommodation_Desc" xml:space="preserve">
+    <value>Know the address before you land: you will need it for the resident registration.</value>
+  </data>
+  <data name="Task_ConfirmAccommodation_Title" xml:space="preserve">
+    <value>Confirm your first accommodation</value>
+  </data>
+  <data name="Task_ConfirmJobDescription_Desc" xml:space="preserve">
+    <value>The work described must match the status of residence you are applying for.</value>
+  </data>
+  <data name="Task_ConfirmJobDescription_Title" xml:space="preserve">
+    <value>Confirm the job description</value>
+  </data>
+  <data name="Task_EnrolInsurancePension_Desc" xml:space="preserve">
+    <value>Which scheme applies depends on your employment. Ask your employer and your municipal office.</value>
+  </data>
+  <data name="Task_EnrolInsurancePension_Title" xml:space="preserve">
+    <value>Ask about insurance and pension</value>
+  </data>
+  <data name="Task_GetMobilePhone_Desc" xml:space="preserve">
+    <value>A Japanese number is often needed for other procedures.</value>
+  </data>
+  <data name="Task_GetMobilePhone_Title" xml:space="preserve">
+    <value>Set up a mobile phone</value>
+  </data>
+  <data name="Task_LearnCommuteRoute_Desc" xml:space="preserve">
+    <value>Check the route, the time and whether a commuter pass is worthwhile.</value>
+  </data>
+  <data name="Task_LearnCommuteRoute_Title" xml:space="preserve">
+    <value>Work out your commute</value>
+  </data>
+  <data name="Task_LearnGarbageRules_Desc" xml:space="preserve">
+    <value>Sorting and collection days are set locally and matter to your neighbours.</value>
+  </data>
+  <data name="Task_LearnGarbageRules_Title" xml:space="preserve">
+    <value>Learn the local waste rules</value>
+  </data>
+  <data name="Task_NoteResidenceCardExpiry_Desc" xml:space="preserve">
+    <value>Set a reminder well before the expiry date so you have time to act.</value>
+  </data>
+  <data name="Task_NoteResidenceCardExpiry_Title" xml:space="preserve">
+    <value>Note your residence card expiry</value>
+  </data>
+  <data name="Task_OpenBankAccount_Desc" xml:space="preserve">
+    <value>Usually needed for your salary. Requirements differ between banks.</value>
+  </data>
+  <data name="Task_OpenBankAccount_Title" xml:space="preserve">
+    <value>Open a bank account</value>
+  </data>
+  <data name="Task_PrepareCoePhotograph_Desc" xml:space="preserve">
+    <value>Check the size and how recent the photograph must be before you have it taken.</value>
+  </data>
+  <data name="Task_PrepareCoePhotograph_Title" xml:space="preserve">
+    <value>Prepare the photograph</value>
+  </data>
+  <data name="Task_PrepareInitialMoney_Desc" xml:space="preserve">
+    <value>Your first salary may arrive weeks after you start. Plan for rent, deposits and daily costs.</value>
+  </data>
+  <data name="Task_PrepareInitialMoney_Title" xml:space="preserve">
+    <value>Prepare money for the first weeks</value>
+  </data>
+  <data name="Task_PrepareJapaneseStudy_Desc" xml:space="preserve">
+    <value>Not a legal requirement for this route, but it makes arrival and work much easier.</value>
+  </data>
+  <data name="Task_PrepareJapaneseStudy_Title" xml:space="preserve">
+    <value>Continue your Japanese study</value>
+  </data>
+  <data name="Task_ReceiveEmploymentContract_Desc" xml:space="preserve">
+    <value>Read the role, salary, hours and contract period carefully before signing.</value>
+  </data>
+  <data name="Task_ReceiveEmploymentContract_Title" xml:space="preserve">
+    <value>Receive the working conditions document</value>
+  </data>
+  <data name="Task_ReceiveMyNumber_Desc" xml:space="preserve">
+    <value>A number issued to residents. Ask your municipal office what you receive and when.</value>
+  </data>
+  <data name="Task_ReceiveMyNumber_Title" xml:space="preserve">
+    <value>Find out about My Number</value>
+  </data>
+  <data name="Task_ReceiveResidenceCard_Desc" xml:space="preserve">
+    <value>Issued at the airport or sent to your address. Carry it with you.</value>
+  </data>
+  <data name="Task_ReceiveResidenceCard_Title" xml:space="preserve">
+    <value>Receive your residence card</value>
+  </data>
+  <data name="Task_RegisterResidence_Desc" xml:space="preserve">
+    <value>Go to your municipal office after you move in. The municipality sets the procedure and period.</value>
+  </data>
+  <data name="Task_RegisterResidence_Title" xml:space="preserve">
+    <value>Register your residence at the municipal office</value>
+  </data>
+  <data name="Task_ReviewDocuments_Desc" xml:space="preserve">
+    <value>Check nothing has expired and that copies and translations are still complete.</value>
+  </data>
+  <data name="Task_ReviewDocuments_Title" xml:space="preserve">
+    <value>Review all your documents</value>
+  </data>
+  <data name="Task_SaveEmergencyContacts_Desc" xml:space="preserve">
+    <value>Employer contact, a family contact and the embassy. Keep them where you can reach them offline.</value>
+  </data>
+  <data name="Task_SaveEmergencyContacts_Title" xml:space="preserve">
+    <value>Save your emergency contacts</value>
+  </data>
+  <data name="Task_SaveLocalEmergencyInfo_Desc" xml:space="preserve">
+    <value>Nearest hospital, evacuation site and the emergency numbers for your area.</value>
+  </data>
+  <data name="Task_SaveLocalEmergencyInfo_Title" xml:space="preserve">
+    <value>Note your local emergency information</value>
+  </data>
+  <data name="Task_TrackCoeProgress_Desc" xml:space="preserve">
+    <value>Keep a record of when it was filed and what the employer hears back.</value>
+  </data>
+  <data name="Task_TrackCoeProgress_Title" xml:space="preserve">
+    <value>Track the application progress</value>
+  </data>
+  <data name="Task_TranslateDegreeCertificate_Desc" xml:space="preserve">
+    <value>Documents in other languages normally need a Japanese translation. Keep the translator details.</value>
+  </data>
+  <data name="Task_TranslateDegreeCertificate_Title" xml:space="preserve">
+    <value>Arrange the Japanese translation</value>
+  </data>
+  <data name="Task_UnderstandTaxBasics_Desc" xml:space="preserve">
+    <value>Residence tax and income tax affect your take-home pay. Ask your employer what is deducted.</value>
+  </data>
+  <data name="Task_UnderstandTaxBasics_Title" xml:space="preserve">
+    <value>Understand the tax basics</value>
+  </data>
+  <data name="TriState_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="TriState_Unknown" xml:space="preserve">
+    <value>I do not know</value>
+  </data>
+  <data name="TriState_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Validation_AmountPositive" xml:space="preserve">
+    <value>Enter an amount greater than zero.</value>
+  </data>
+  <data name="Validation_DateRequired" xml:space="preserve">
+    <value>Choose a date.</value>
+  </data>
+  <data name="Validation_DeadlineInPast" xml:space="preserve">
+    <value>That date has already passed. Save it anyway or choose another date.</value>
+  </data>
+  <data name="Validation_ExpiryBeforeIssue" xml:space="preserve">
+    <value>The expiry date cannot be before the issue date.</value>
+  </data>
+  <data name="Validation_FileTooLarge" xml:space="preserve">
+    <value>That file is larger than {0} MB.</value>
+  </data>
+  <data name="Validation_FileTypeNotAllowed" xml:space="preserve">
+    <value>Only PDF, JPG and PNG files can be attached.</value>
+  </data>
+  <data name="Validation_IssueDateInFuture" xml:space="preserve">
+    <value>The issue date cannot be in the future.</value>
+  </data>
+  <data name="Validation_NameRequired" xml:space="preserve">
+    <value>Enter a name.</value>
+  </data>
+  <data name="Validation_ReminderDaysRange" xml:space="preserve">
+    <value>Choose between 0 and 365 days.</value>
+  </data>
+  <data name="Validation_TitleRequired" xml:space="preserve">
+    <value>Enter a title.</value>
+  </data>
+  <data name="Warning_DeadlineOverdue" xml:space="preserve">
+    <value>{0} is overdue.</value>
+  </data>
+  <data name="Warning_DocumentExpired" xml:space="preserve">
+    <value>{0} has expired.</value>
+  </data>
+  <data name="Warning_DocumentExpiring" xml:space="preserve">
+    <value>{0} expires in {1} days.</value>
+  </data>
+  <data name="Warning_DocumentTooOld" xml:space="preserve">
+    <value>{0} may be too old for submission. Check the issue date rule.</value>
+  </data>
+  <data name="Warning_MissingRequiredDocument" xml:space="preserve">
+    <value>{0} is still missing.</value>
+  </data>
+  <data name="Warning_PassportExpiring" xml:space="preserve">
+    <value>Your passport expires in {0} days.</value>
+  </data>
+  <data name="Warning_TranslationMissing" xml:space="preserve">
+    <value>{0} still needs a Japanese translation.</value>
+  </data>
+  <data name="Warning_UnansweredQuestions" xml:space="preserve">
+    <value>{0} items depend on questions you have not answered yet.</value>
+  </data>
+</root>

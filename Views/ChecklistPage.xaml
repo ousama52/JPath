@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:items="clr-namespace:JPN_Path.ViewModels.Items"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.ChecklistPage"
+    x:DataType="vm:ChecklistViewModel"
+    Title="{loc:Translate Nav_Checklist}">
+
+    <!--
+        The stages are drawn with a nested layout rather than a grouped
+        CollectionView. On Windows the grouped CollectionView faults when its source
+        is empty or is cleared, and both happen here: empty on first render while the
+        data loads, and cleared on every reload and filter change. A checklist is a
+        few dozen rows, so virtualization is not needed to keep this responsive.
+    -->
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Checklist_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- Filters wrap so a long translation does not force sideways scrolling. -->
+            <FlexLayout Wrap="Wrap" JustifyContent="Start" AlignItems="Center"
+                        IsVisible="{Binding HasProfile}">
+                <Button Style="{StaticResource ChipButton}"
+                        Margin="0,0,8,8"
+                        Text="{loc:Translate Checklist_FilterAll}"
+                        Command="{Binding SetFilterCommand}"
+                        CommandParameter="{x:Static vm:ChecklistFilter.All}" />
+
+                <Button Style="{StaticResource ChipButton}"
+                        Margin="0,0,8,8"
+                        Text="{loc:Translate Checklist_FilterOutstanding}"
+                        Command="{Binding SetFilterCommand}"
+                        CommandParameter="{x:Static vm:ChecklistFilter.Outstanding}" />
+
+                <Button Style="{StaticResource ChipButton}"
+                        Margin="0,0,8,8"
+                        Text="{loc:Translate Checklist_FilterMandatory}"
+                        Command="{Binding SetFilterCommand}"
+                        CommandParameter="{x:Static vm:ChecklistFilter.MandatoryOnly}" />
+
+                <Button Style="{StaticResource SecondaryButton}"
+                        Margin="0,0,8,8"
+                        Text="{loc:Translate Action_Regenerate}"
+                        Command="{Binding RegenerateCommand}" />
+            </FlexLayout>
+
+            <ActivityIndicator IsRunning="{Binding IsBusy}"
+                               IsVisible="{Binding IsBusy}"
+                               HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{Binding StatusMessage}"
+                   IsVisible="{Binding HasStatus}" />
+
+            <!-- Nothing to show because onboarding has not run: offer to start it. -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding NeedsOnboarding}">
+                <VerticalStackLayout Spacing="10">
+                    <Label Style="{StaticResource SectionTitle}"
+                           Text="{loc:Translate Onboarding_Welcome_Title}" />
+                    <Label Style="{StaticResource BodyText}"
+                           Text="{loc:Translate Checklist_Empty}" />
+                    <Button Style="{StaticResource PrimaryButton}"
+                            Text="{loc:Translate Home_SetUpProfile}"
+                            Command="{Binding StartOnboardingCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- A profile exists, but this filter hides everything. -->
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Checklist_NoMatch}"
+                   IsVisible="{Binding IsFilteredEmpty}" />
+
+            <VerticalStackLayout BindableLayout.ItemsSource="{Binding Groups}" Spacing="6">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="vm:ChecklistStageGroup">
+                        <VerticalStackLayout Spacing="6" Margin="0,8,0,0">
+
+                            <Label Style="{StaticResource SectionTitle}"
+                                   Text="{Binding Title}"
+                                   SemanticProperties.HeadingLevel="Level2" />
+
+                            <Label Style="{StaticResource MutedText}" Text="{Binding Subtitle}" />
+
+                            <VerticalStackLayout BindableLayout.ItemsSource="{Binding Items}" Spacing="10">
+                                <BindableLayout.ItemTemplate>
+                                    <DataTemplate x:DataType="items:ChecklistItemViewModel">
+                                        <Border Style="{StaticResource Card}">
+                                            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+
+                                                <Label Grid.Column="0"
+                                                       FontSize="22"
+                                                       VerticalOptions="Start"
+                                                       Text="{Binding CompletedGlyph}"
+                                                       SemanticProperties.Description="{Binding AccessibilityDescription}" />
+
+                                                <VerticalStackLayout Grid.Column="1" Spacing="4">
+                                                    <Label Style="{StaticResource ItemTitle}" Text="{Binding Title}" />
+                                                    <Label Style="{StaticResource MutedText}" Text="{Binding Description}" />
+
+                                                    <!-- Level is a glyph plus text, never colour alone. -->
+                                                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6">
+                                                        <Label Grid.Column="0"
+                                                               Style="{StaticResource StatusGlyph}"
+                                                               Text="{Binding LevelGlyph}" />
+                                                        <Label Grid.Column="1"
+                                                               Style="{StaticResource StatusText}"
+                                                               Text="{Binding LevelText}"
+                                                               TextColor="{Binding Level, Converter={StaticResource StatusColor}}" />
+                                                    </Grid>
+
+                                                    <Label Style="{StaticResource MutedText}" Text="{Binding Reason}" />
+
+                                                    <FlexLayout Wrap="Wrap" AlignItems="Center">
+                                                        <Button Style="{StaticResource SecondaryButton}"
+                                                                Margin="0,4,8,0"
+                                                                Text="{loc:Translate Action_MarkComplete}"
+                                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ChecklistViewModel}}, Path=ToggleCommand}"
+                                                                CommandParameter="{Binding .}" />
+
+                                                        <Button Style="{StaticResource SecondaryButton}"
+                                                                Margin="0,4,8,0"
+                                                                IsVisible="{Binding HasDocument}"
+                                                                Text="{loc:Translate Nav_Documents}"
+                                                                Command="{Binding Source={RelativeSource AncestorType={x:Type vm:ChecklistViewModel}}, Path=OpenDocumentCommand}"
+                                                                CommandParameter="{Binding .}" />
+                                                    </FlexLayout>
+                                                </VerticalStackLayout>
+                                            </Grid>
+                                        </Border>
+                                    </DataTemplate>
+                                </BindableLayout.ItemTemplate>
+                            </VerticalStackLayout>
+                        </VerticalStackLayout>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

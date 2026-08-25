@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.DeadlinesPage"
+    x:DataType="vm:DeadlinesViewModel"
+    Title="{loc:Translate Nav_Deadlines}">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,16,16,8" Spacing="10">
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Deadlines_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Button Style="{StaticResource PrimaryButton}"
+                    Text="{loc:Translate Action_Add}"
+                    IsVisible="{Binding IsAdding, Converter={StaticResource InvertBool}}"
+                    Command="{Binding StartAddingCommand}" />
+
+            <Border Style="{StaticResource Card}" IsVisible="{Binding IsAdding}">
+                <VerticalStackLayout Spacing="4">
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Deadline_Title_Field}" />
+                    <Entry Style="{StaticResource FormEntry}" Text="{Binding NewTitle}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Deadline_DueDate}" />
+                    <DatePicker Date="{Binding NewDueDate}"
+                                MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+
+                    <Label Style="{StaticResource FormLabel}" Text="{loc:Translate Deadline_ReminderDays}" />
+                    <Entry Style="{StaticResource FormEntry}"
+                           Keyboard="Numeric"
+                           Text="{Binding NewReminderDays}" />
+
+                    <HorizontalStackLayout Spacing="8" Margin="0,10,0,0">
+                        <Button Style="{StaticResource PrimaryButton}"
+                                Text="{loc:Translate Action_Save}"
+                                Command="{Binding AddCommand}" />
+                        <Button Style="{StaticResource SecondaryButton}"
+                                Text="{loc:Translate Action_Cancel}"
+                                Command="{Binding CancelAddingCommand}" />
+                    </HorizontalStackLayout>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="1" Padding="16,0" Spacing="6">
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Deadlines_Empty}"
+                   IsVisible="{Binding IsEmpty}" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="2" Margin="16,8,16,16" ItemsSource="{Binding Items}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="vm:DeadlineDisplay">
+                    <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Style="{StaticResource ItemTitle}" Text="{Binding Title}" />
+
+                            <!-- Status is a glyph, a label and a colour together. -->
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="6">
+                                <Label Grid.Column="0" Style="{StaticResource StatusGlyph}" Text="{Binding Glyph}" />
+                                <Label Grid.Column="1" Style="{StaticResource StatusText}" Text="{Binding StatusText}" />
+                                <Label Grid.Column="2" Style="{StaticResource MutedText}" Text="{Binding DetailText}" />
+                            </Grid>
+
+                            <Label Style="{StaticResource MutedText}"
+                                   Text="{loc:Translate Common_Offline}"
+                                   IsVisible="{Binding IsSystemGenerated}" />
+
+                            <HorizontalStackLayout Spacing="8">
+                                <Button Style="{StaticResource SecondaryButton}"
+                                        Text="{loc:Translate Action_MarkComplete}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DeadlinesViewModel}}, Path=CompleteCommand}"
+                                        CommandParameter="{Binding .}" />
+
+                                <Button Style="{StaticResource DangerButton}"
+                                        Text="{loc:Translate Action_Delete}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DeadlinesViewModel}}, Path=DeleteCommand}"
+                                        CommandParameter="{Binding .}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</views:ContentPageBase>

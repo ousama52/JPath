@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:enums="clr-namespace:JpnPath.Core.Domain.Enums;assembly=JpnPath.Core"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.SettingsPage"
+    x:DataType="vm:SettingsViewModel"
+    Title="{loc:Translate Nav_Settings}">
+
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Settings_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <!-- Language -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_Language}" />
+
+                    <FlexLayout Wrap="Wrap" AlignItems="Center">
+                        <Button Style="{StaticResource ChipButton}"
+                                Margin="0,0,8,8"
+                                Text="{loc:Translate Language_English}"
+                                Command="{Binding ChangeLanguageCommand}"
+                                CommandParameter="{x:Static enums:AppLanguage.English}" />
+
+                        <Button Style="{StaticResource ChipButton}"
+                                Margin="0,0,8,8"
+                                Text="{loc:Translate Language_Japanese}"
+                                Command="{Binding ChangeLanguageCommand}"
+                                CommandParameter="{x:Static enums:AppLanguage.Japanese}" />
+
+                        <Button Style="{StaticResource ChipButton}"
+                                Margin="0,0,8,8"
+                                Text="{loc:Translate Language_Burmese}"
+                                Command="{Binding ChangeLanguageCommand}"
+                                CommandParameter="{x:Static enums:AppLanguage.Burmese}" />
+                    </FlexLayout>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Profile -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_Profile}" />
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Action_Edit}"
+                            Command="{Binding OpenProfileCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Reminders -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_Notifications}" />
+
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <Label Grid.Column="0"
+                               Style="{StaticResource BodyText}"
+                               VerticalOptions="Center"
+                               Text="{loc:Translate Settings_NotificationsEnabled}" />
+                        <Switch Grid.Column="1"
+                                IsToggled="{Binding NotificationsEnabled}"
+                                MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                    </Grid>
+
+                    <Label Style="{StaticResource MutedText}" Text="{loc:Translate Common_Offline}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Data -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_Data}" />
+
+                    <Label Style="{StaticResource MutedText}" Text="{Binding ExportWarning}" />
+
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Settings_ExportData}"
+                            Command="{Binding ExportCommand}" />
+
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Settings_ImportData}"
+                            Command="{Binding ImportCommand}" />
+
+                    <Button Style="{StaticResource DangerButton}"
+                            Text="{loc:Translate Settings_DeleteAllData}"
+                            Command="{Binding DeleteAllDataCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Privacy and the disclaimer -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_Privacy}" />
+                    <Label Style="{StaticResource BodyText}" Text="{Binding PrivacySummary}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="8">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Settings_About}" />
+                    <Label Style="{StaticResource BodyText}" Text="{Binding DisclaimerText}" />
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Nav_Sources}"
+                            Command="{Binding OpenSourcesCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{Binding StatusMessage}"
+                   IsVisible="{Binding HasStatus}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

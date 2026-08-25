@@ -1,0 +1,112 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:models="clr-namespace:JpnPath.Core.Models;assembly=JpnPath.Core"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.EmergencyPage"
+    x:DataType="vm:EmergencyViewModel"
+    Title="{loc:Translate Nav_Emergency}">
+
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Emergency_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Style="{StaticResource BodyText}" Text="{loc:Translate Emergency_Intro}" />
+
+            <!-- The two national numbers, large and reachable with one tap. -->
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="12">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0">
+                            <Label Style="{StaticResource ItemTitle}" Text="{loc:Translate Emergency_Police}" />
+                            <Label Style="{StaticResource ScreenTitle}" Text="110" />
+                        </VerticalStackLayout>
+                        <Button Grid.Column="1"
+                                Style="{StaticResource PrimaryButton}"
+                                VerticalOptions="Center"
+                                Text="{loc:Translate Action_Call}"
+                                Command="{Binding CallPoliceCommand}"
+                                SemanticProperties.Hint="{loc:Translate Emergency_Police}" />
+                    </Grid>
+
+                    <BoxView Style="{StaticResource Divider}" />
+
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                        <VerticalStackLayout Grid.Column="0">
+                            <Label Style="{StaticResource ItemTitle}" Text="{loc:Translate Emergency_FireAmbulance}" />
+                            <Label Style="{StaticResource ScreenTitle}" Text="119" />
+                        </VerticalStackLayout>
+                        <Button Grid.Column="1"
+                                Style="{StaticResource PrimaryButton}"
+                                VerticalOptions="Center"
+                                Text="{loc:Translate Action_Call}"
+                                Command="{Binding CallFireAmbulanceCommand}"
+                                SemanticProperties.Hint="{loc:Translate Emergency_FireAmbulance}" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <!-- The user own emergency contacts. -->
+            <Label Style="{StaticResource SectionTitle}"
+                   Text="{loc:Translate Emergency_YourContacts}"
+                   SemanticProperties.HeadingLevel="Level2" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Emergency_NoContacts}"
+                   IsVisible="{Binding HasContacts, Converter={StaticResource InvertBool}}" />
+
+            <VerticalStackLayout BindableLayout.ItemsSource="{Binding EmergencyContacts}" Spacing="10">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="models:Contact">
+                        <Border Style="{StaticResource Card}">
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                                <VerticalStackLayout Grid.Column="0">
+                                    <Label Style="{StaticResource ItemTitle}" Text="{Binding Name}" />
+                                    <Label Style="{StaticResource MutedText}" Text="{Binding Organization}" />
+                                </VerticalStackLayout>
+                                <Button Grid.Column="1"
+                                        Style="{StaticResource SecondaryButton}"
+                                        VerticalOptions="Center"
+                                        Text="{loc:Translate Action_Call}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:EmergencyViewModel}}, Path=CallContactCommand}"
+                                        CommandParameter="{Binding .}" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+            <!-- Phrases for the moment when Japanese is hard to find. -->
+            <Label Style="{StaticResource SectionTitle}"
+                   Text="{loc:Translate Emergency_Phrases}"
+                   SemanticProperties.HeadingLevel="Level2" />
+
+            <VerticalStackLayout BindableLayout.ItemsSource="{Binding EmergencyPhrases}" Spacing="10">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="models:PhraseEntry">
+                        <Border Style="{StaticResource Card}">
+                            <VerticalStackLayout Spacing="3">
+                                <Label Style="{StaticResource ItemTitle}" Text="{Binding Japanese}" />
+                                <Label Style="{StaticResource MutedText}" Text="{Binding Romaji}" />
+                                <Label Style="{StaticResource BodyText}" Text="{Binding English}" />
+                                <Label Style="{StaticResource BodyText}" Text="{Binding Burmese}" />
+                            </VerticalStackLayout>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

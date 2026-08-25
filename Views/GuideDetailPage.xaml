@@ -1,0 +1,69 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.GuideDetailPage"
+    x:DataType="vm:GuideDetailViewModel"
+    Title="{loc:Translate Nav_Guide}">
+
+    <ScrollView>
+        <VerticalStackLayout Style="{StaticResource PageLayout}">
+
+            <Label Style="{StaticResource MutedText}" Text="{Binding CategoryText}" />
+
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{Binding LocalizedTitle}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <Label Style="{StaticResource JapaneseTerm}" Text="{Binding JapaneseTitle}" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Border Style="{StaticResource Card}">
+                <Label Style="{StaticResource BodyText}" Text="{Binding Body}" />
+            </Border>
+
+            <Border Style="{StaticResource Card}">
+                <VerticalStackLayout Spacing="4">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Guide_AppliesTo}" />
+                    <Label Style="{StaticResource BodyText}" Text="{Binding AppliesTo}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- The publisher, and whether the bundled text has been re-checked. -->
+            <Border Style="{StaticResource Card}" IsVisible="{Binding HasSource}">
+                <VerticalStackLayout Spacing="6">
+                    <Label Style="{StaticResource SectionTitle}" Text="{loc:Translate Source_Official}" />
+                    <Label Style="{StaticResource BodyText}" Text="{Binding SourceOrganization}" />
+                    <Label Style="{StaticResource MutedText}" Text="{Binding SourceTitle}" />
+
+                    <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6">
+                        <Label Grid.Column="0" Style="{StaticResource MutedText}" Text="{loc:Translate Source_LastVerified}" />
+                        <Label Grid.Column="1" Style="{StaticResource MutedText}" Text="{Binding LastVerifiedText}" />
+                    </Grid>
+
+                    <Label Style="{StaticResource MutedText}"
+                           Text="{loc:Translate Source_NotVerified_Help}"
+                           IsVisible="{Binding SourceNeedsVerification}" />
+
+                    <Button Style="{StaticResource SecondaryButton}"
+                            Text="{loc:Translate Action_OpenSource}"
+                            Command="{Binding OpenSourceCommand}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Label Style="{StaticResource MutedText}" Text="{loc:Translate Disclaimer_Full}" />
+
+            <Button Style="{StaticResource SecondaryButton}"
+                    Text="{loc:Translate Action_Back}"
+                    Command="{Binding GoBackCommand}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</views:ContentPageBase>

@@ -1,0 +1,1519 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Action_Add" xml:space="preserve">
+    <value>ထည့်</value>
+  </data>
+  <data name="Action_Back" xml:space="preserve">
+    <value>ပြန်</value>
+  </data>
+  <data name="Action_Call" xml:space="preserve">
+    <value>ဖုန်းဆက်</value>
+  </data>
+  <data name="Action_Cancel" xml:space="preserve">
+    <value>ပယ်ဖျက်</value>
+  </data>
+  <data name="Action_Clear" xml:space="preserve">
+    <value>ရှင်းလင်း</value>
+  </data>
+  <data name="Action_Close" xml:space="preserve">
+    <value>ပိတ်</value>
+  </data>
+  <data name="Action_Delete" xml:space="preserve">
+    <value>ဖျက်</value>
+  </data>
+  <data name="Action_Edit" xml:space="preserve">
+    <value>တည်းဖြတ်</value>
+  </data>
+  <data name="Action_Email" xml:space="preserve">
+    <value>အီးမေးလ်</value>
+  </data>
+  <data name="Action_Finish" xml:space="preserve">
+    <value>ပြီးဆုံး</value>
+  </data>
+  <data name="Action_MarkComplete" xml:space="preserve">
+    <value>ပြီးဆုံးအဖြစ် မှတ်</value>
+  </data>
+  <data name="Action_MarkIncomplete" xml:space="preserve">
+    <value>မပြီးဆုံးအဖြစ် မှတ်</value>
+  </data>
+  <data name="Action_Next" xml:space="preserve">
+    <value>နောက်တစ်ဆင့်</value>
+  </data>
+  <data name="Action_OpenSource" xml:space="preserve">
+    <value>တရားဝင် အရင်းအမြစ် ဖွင့်</value>
+  </data>
+  <data name="Action_Refresh" xml:space="preserve">
+    <value>ပြန်လည် ရယူ</value>
+  </data>
+  <data name="Action_Regenerate" xml:space="preserve">
+    <value>စစ်ဆေးစာရင်း ပြန်ဖန်တီး</value>
+  </data>
+  <data name="Action_Retry" xml:space="preserve">
+    <value>ထပ်စမ်း</value>
+  </data>
+  <data name="Action_Save" xml:space="preserve">
+    <value>သိမ်းဆည်း</value>
+  </data>
+  <data name="Action_Search" xml:space="preserve">
+    <value>ရှာ</value>
+  </data>
+  <data name="AppLanguage_Burmese" xml:space="preserve">
+    <value>မြန်မာ</value>
+  </data>
+  <data name="AppLanguage_English" xml:space="preserve">
+    <value>အင်္ဂလိပ်</value>
+  </data>
+  <data name="AppLanguage_Japanese" xml:space="preserve">
+    <value>ဂျပန်</value>
+  </data>
+  <data name="App_Name" xml:space="preserve">
+    <value>JPN Path</value>
+  </data>
+  <data name="App_Tagline" xml:space="preserve">
+    <value>ဂျပန် ပြင်ဆင်မှုကို စနစ်တကျ</value>
+  </data>
+  <data name="AppointmentType_Bank" xml:space="preserve">
+    <value>ဘဏ်</value>
+  </data>
+  <data name="AppointmentType_CityHall" xml:space="preserve">
+    <value>မြို့တော်ခန်း</value>
+  </data>
+  <data name="AppointmentType_Company" xml:space="preserve">
+    <value>ကုမ္ပဏီ</value>
+  </data>
+  <data name="AppointmentType_Embassy" xml:space="preserve">
+    <value>သံရုံး</value>
+  </data>
+  <data name="AppointmentType_Immigration" xml:space="preserve">
+    <value>လူဝင်မှု ဌာန</value>
+  </data>
+  <data name="AppointmentType_Medical" xml:space="preserve">
+    <value>ဆေးခန်း</value>
+  </data>
+  <data name="AppointmentType_Other" xml:space="preserve">
+    <value>အခြား</value>
+  </data>
+  <data name="AppointmentType_School" xml:space="preserve">
+    <value>ကျောင်း</value>
+  </data>
+  <data name="Appointment_Reminder" xml:space="preserve">
+    <value>အသိပေးပါ</value>
+  </data>
+  <data name="Appointment_ReminderHours" xml:space="preserve">
+    <value>မည်မှ နာရီ ကြိုတင်</value>
+  </data>
+  <data name="Appointment_When" xml:space="preserve">
+    <value>ရက်နှင့် အချိန်</value>
+  </data>
+  <data name="Appointment_Where" xml:space="preserve">
+    <value>နေရာ</value>
+  </data>
+  <data name="Appointments_Empty" xml:space="preserve">
+    <value>ချိန်းဆိုမှု မရှိပါ။</value>
+  </data>
+  <data name="Appointments_Title" xml:space="preserve">
+    <value>ချိန်းဆိုမှု</value>
+  </data>
+  <data name="Checklist_Empty" xml:space="preserve">
+    <value>လုပ်ငန်း မရှိသေးပါ။ ပရိုဖိုင် ပြီးဆုံးပါက ဖန်တီးပါမည်။</value>
+  </data>
+  <data name="Checklist_FilterAll" xml:space="preserve">
+    <value>အားလုံး</value>
+  </data>
+  <data name="Checklist_FilterMandatory" xml:space="preserve">
+    <value>မရှိမဖြစ်သာ</value>
+  </data>
+  <data name="Checklist_FilterOutstanding" xml:space="preserve">
+    <value>မပြီးဆုံး</value>
+  </data>
+  <data name="Checklist_FilterStage" xml:space="preserve">
+    <value>အဆင့်အလိုက်</value>
+  </data>
+  <data name="Checklist_ItemsInStage" xml:space="preserve">
+    <value>{0} ခု</value>
+  </data>
+  <data name="Checklist_NoMatch" xml:space="preserve">
+    <value>ဤစစ်ထုတ်မှုနှင့် ကိုက်ညီသော လုပ်ငန်း မရှိပါ။</value>
+  </data>
+  <data name="Checklist_Regenerated" xml:space="preserve">
+    <value>သင်၏ အဖြေများအရ စစ်ဆေးစာရင်း မွမ်းမံပါပြီ။ ပြီးဆုံးသည်များ ကျန်ရှိပါသည်။</value>
+  </data>
+  <data name="Checklist_Title" xml:space="preserve">
+    <value>စစ်ဆေးစာရင်း</value>
+  </data>
+  <data name="Common_All" xml:space="preserve">
+    <value>အားလုံး</value>
+  </data>
+  <data name="Common_Loading" xml:space="preserve">
+    <value>ဖွင့်နေသည်</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>မဟုတ်ပါ</value>
+  </data>
+  <data name="Common_None" xml:space="preserve">
+    <value>မရှိပါ</value>
+  </data>
+  <data name="Common_NotSet" xml:space="preserve">
+    <value>မသတ်မှတ်ရသေး</value>
+  </data>
+  <data name="Common_Offline" xml:space="preserve">
+    <value>အင်တာနက် မလိုပါ</value>
+  </data>
+  <data name="Common_Optional" xml:space="preserve">
+    <value>ရွေးချယ်ခွင့်</value>
+  </data>
+  <data name="Common_Unknown" xml:space="preserve">
+    <value>မသိပါ</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>ဟုတ်ကဲ့</value>
+  </data>
+  <data name="Cond_Category1_Explain" xml:space="preserve">
+    <value>အလုပ်ရှင်သည် အမျိုးအစား ၁ ဖြစ်သဖြင့် စာရွက်စာတမ်း နည်းပါသည်။</value>
+  </data>
+  <data name="Cond_Category2Or3_Explain" xml:space="preserve">
+    <value>အလုပ်ရှင်သည် အမျိုးအစား ၂ သို့ ၃ ဖြစ်သဖြင့် အခွန် စာရင်း တင်ရပါသည်။</value>
+  </data>
+  <data name="Cond_Category3Or4_ConfirmExplain" xml:space="preserve">
+    <value>အလုပ်ရှင်သည် အမျိုးအစား ၃ သို့ ၄ ဖြစ်သည်။ ဤကြေညာစာ သက်ဆိုင်မှုကို အလုပ်ရှင် သို့မဟုတ် သက်ဆိုင်ရာတွင် အတည်ပြုပါ။</value>
+  </data>
+  <data name="Cond_Category3Or4_Explain" xml:space="preserve">
+    <value>အလုပ်ရှင်သည် အမျိုးအစား ၃ သို့ ၄ ဖြစ်သဖြင့် ကုမ္ပဏီ စာရွက်စာတမ်း ပိုမို လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Cond_DegreeExperienceOptional_Explain" xml:space="preserve">
+    <value>ဘွဲ့ရှိသဖြင့် အတွေ့အကြုံ အထောက်အထားသည် ပံ့ပိုးမှု အနေဖြင့်သာ ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Cond_Dispatch_Explain" xml:space="preserve">
+    <value>စေလွှတ်ခြင်းဖြင့် အလုပ်လုပ်သဖြင့် ဆိုင်ရာ စာရွက်စာတမ်း လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Cond_HasDegree_Explain" xml:space="preserve">
+    <value>တက္ကသိုလ် ဘွဲ့ရှိသည်ဟု ဖြေဆိုသဖြင့် ဘွဲ့လက်မှတ်သည် အထောက်အထား ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Cond_HasLanguageCert_Explain" xml:space="preserve">
+    <value>ဂျပန်စာ လက်မှတ် ရှိသဖြင့် ပါဝင်ပါက အထောက်အကူ ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Cond_HasQualification_Explain" xml:space="preserve">
+    <value>အသက်မွေးဝမ်း အရည်အချင်း ရှိသဖြင့် အထောက်အထား ပါဝင်ပါ။</value>
+  </data>
+  <data name="Cond_LanguageWork_Explain" xml:space="preserve">
+    <value>ဘာသာစကား လုပ်ငန်းဖြစ်သဖြင့် ဂျပန်စာ အရည်အချင်း အထောက်အထား လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Cond_NoDegreeUseExperience_Explain" xml:space="preserve">
+    <value>ဘွဲ့မရှိပါက အလုပ်အတွေ့အကြုံသည် အထောက်အထား ဖြစ်ပါသည်။ လိုအပ်သည့် နှစ်အရေအတွက်ကို သက်ဆိုင်ရာတွင် အတည်ပြုပါ။</value>
+  </data>
+  <data name="Cond_NoDegree_Explain" xml:space="preserve">
+    <value>ဘွဲ့မရှိဟု ဖြေဆိုသဖြင့် ဘွဲ့လက်မှတ်လမ်းကြောင်း သက်ဆိုင်မှု မရှိပါ။</value>
+  </data>
+  <data name="Cond_NoQualification_Explain" xml:space="preserve">
+    <value>အသက်မွေးဝမ်း အရည်အချင်း မရှိဟု ဖြေဆိုထားပါသည်။</value>
+  </data>
+  <data name="Cond_NotCategory1_Explain" xml:space="preserve">
+    <value>ဤစာရွက်စာတမ်းသည် အမျိုးအစား ၁ အလုပ်ရှင်များအတွက်သာ ဖြစ်သည်။</value>
+  </data>
+  <data name="Cond_NotCategory2Or3_Explain" xml:space="preserve">
+    <value>ဤစာရွက်စာတမ်းသည် အမျိုးအစား ၂ သို့ ၃ အလုပ်ရှင်များအတွက် ဖြစ်သည်။</value>
+  </data>
+  <data name="Cond_NotCategory3Or4_Explain" xml:space="preserve">
+    <value>ဤစာရွက်စာတမ်းသည် အမျိုးအစား ၃ သို့ ၄ အလုပ်ရှင်များအတွက် ဖြစ်သည်။</value>
+  </data>
+  <data name="Cond_NotDispatch_Explain" xml:space="preserve">
+    <value>စေလွှတ်ခြင်းဖြင့် အလုပ်လုပ်ခြင်း မဟုတ်ပါ။</value>
+  </data>
+  <data name="Cond_NotLanguageWork_Explain" xml:space="preserve">
+    <value>ဘာသာစကား လုပ်ငန်း မဟုတ်သဖြင့် ရွေးချယ်ခွင့် ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Cond_Summary_AcademicRoute" xml:space="preserve">
+    <value>ပညာအရည်အချင်းအပေါ် မူတည်သည်</value>
+  </data>
+  <data name="Cond_Summary_Category1" xml:space="preserve">
+    <value>အမျိုးအစား ၁ အလုပ်ရှင်များအတွက်</value>
+  </data>
+  <data name="Cond_Summary_Category2Or3" xml:space="preserve">
+    <value>အမျိုးအစား ၂ သို့မဟုတ် ၃ အလုပ်ရှင်များအတွက်</value>
+  </data>
+  <data name="Cond_Summary_Category3Or4" xml:space="preserve">
+    <value>အမျိုးအစား ၃ သို့မဟုတ် ၄ အလုပ်ရှင်များအတွက်</value>
+  </data>
+  <data name="Cond_Summary_Dispatch" xml:space="preserve">
+    <value>စေလွှတ်ခြင်း ဖြစ်မဖြစ်အပေါ် မူတည်သည်</value>
+  </data>
+  <data name="Cond_Summary_ExperienceRoute" xml:space="preserve">
+    <value>အလုပ်အတွေ့အကြုံအပေါ် မူတည်သည်</value>
+  </data>
+  <data name="Cond_Summary_LanguageWork" xml:space="preserve">
+    <value>ဘာသာစကား လုပ်ငန်းဖြစ်မဖြစ်အပေါ် မူတည်သည်</value>
+  </data>
+  <data name="ContactType_CompanyRepresentative" xml:space="preserve">
+    <value>ကုမ္ပဏီ ကိုယ်စားလှယ်</value>
+  </data>
+  <data name="ContactType_EmergencyContact" xml:space="preserve">
+    <value>အရေးပေါ် အဆက်အသွယ်</value>
+  </data>
+  <data name="ContactType_Employer" xml:space="preserve">
+    <value>အလုပ်ရှင်</value>
+  </data>
+  <data name="ContactType_Friend" xml:space="preserve">
+    <value>မိတ်ဆွေ</value>
+  </data>
+  <data name="ContactType_Landlord" xml:space="preserve">
+    <value>အိမ်ရှင်</value>
+  </data>
+  <data name="ContactType_Other" xml:space="preserve">
+    <value>အခြား</value>
+  </data>
+  <data name="ContactType_School" xml:space="preserve">
+    <value>ကျောင်း</value>
+  </data>
+  <data name="Contact_Email" xml:space="preserve">
+    <value>အီးမေးလ်</value>
+  </data>
+  <data name="Contact_IsEmergency" xml:space="preserve">
+    <value>အရေးပေါ် စာမျက်နှာတွင် ပြပါ</value>
+  </data>
+  <data name="Contact_Name" xml:space="preserve">
+    <value>နာမည်</value>
+  </data>
+  <data name="Contact_Organization" xml:space="preserve">
+    <value>အဖွဲ့အစည်း</value>
+  </data>
+  <data name="Contact_Phone" xml:space="preserve">
+    <value>ဖုန်း</value>
+  </data>
+  <data name="Contacts_Empty" xml:space="preserve">
+    <value>အဆက်အသွယ် မရှိပါ။</value>
+  </data>
+  <data name="Contacts_Title" xml:space="preserve">
+    <value>အဆက်အသွယ်</value>
+  </data>
+  <data name="DeadlineStatus_Cancelled" xml:space="preserve">
+    <value>ပယ်ဖျက်</value>
+  </data>
+  <data name="DeadlineStatus_Completed" xml:space="preserve">
+    <value>ပြီးဆုံး</value>
+  </data>
+  <data name="DeadlineStatus_DueToday" xml:space="preserve">
+    <value>ဒီနေ့ သတ်မှတ်ရက်</value>
+  </data>
+  <data name="DeadlineStatus_Overdue" xml:space="preserve">
+    <value>ရက်လွန်</value>
+  </data>
+  <data name="DeadlineStatus_Upcoming" xml:space="preserve">
+    <value>လာမည့်</value>
+  </data>
+  <data name="Deadline_DaysOverdue" xml:space="preserve">
+    <value>{0} ရက် လွန်</value>
+  </data>
+  <data name="Deadline_DaysRemaining" xml:space="preserve">
+    <value>{0} ရက် ကျန်</value>
+  </data>
+  <data name="Deadline_DueDate" xml:space="preserve">
+    <value>သတ်မှတ်ရက်</value>
+  </data>
+  <data name="Deadline_DueTodayLabel" xml:space="preserve">
+    <value>ဒီနေ့ သတ်မှတ်ရက်</value>
+  </data>
+  <data name="Deadline_ReminderDays" xml:space="preserve">
+    <value>မည်မှ ရက် ကြိုတင် အသိပေးမည်</value>
+  </data>
+  <data name="Deadline_Title_Field" xml:space="preserve">
+    <value>အကြောင်းအရာ</value>
+  </data>
+  <data name="Deadlines_Empty" xml:space="preserve">
+    <value>သတ်မှတ်ရက် မရှိပါ။</value>
+  </data>
+  <data name="Deadlines_Title" xml:space="preserve">
+    <value>သတ်မှတ်ရက်</value>
+  </data>
+  <data name="Disclaimer_Acknowledge" xml:space="preserve">
+    <value>နားလည်ပါသည်</value>
+  </data>
+  <data name="Disclaimer_Full" xml:space="preserve">
+    <value>JPN Path သည် အချက်အလက်နှင့် ပြင်ဆင်မှု ကိရိယာ ဖြစ်ပါသည်။ ဂျပန် အစိုးရ ဝန်ဆောင်မှု၊ လူဝင်မှု ဌာန၊ ဥပဒေအကျိုးဆောင် သို့မဟုတ် ဗီဇာ ဝန်ဆောင်မှု မဟုတ်ပါ။ သတ်မှတ်ချက်များ ပြောင်းလဲနိုင်ပါသည်။ သက်ဆိုင်ရာတွင် အတည်ပြုပါ။</value>
+  </data>
+  <data name="Disclaimer_Short" xml:space="preserve">
+    <value>အချက်အလက်နှင့် ပြင်ဆင်မှု ကိရိယာ ဖြစ်ပါသည်။ အစိုးရ ဝန်ဆောင်မှု မဟုတ်ပါ။</value>
+  </data>
+  <data name="Doc_CoeApplicationForm_Desc" xml:space="preserve">
+    <value>နေထိုင်ခွင့် အရည်အချင်း လက်မှတ် လျှောက်လွှာ။ နောက်ဆုံး တရားဝင် ဖောင်ကို အသုံးပြုပါ။</value>
+  </data>
+  <data name="Doc_CoeOriginal_Desc" xml:space="preserve">
+    <value>ဂျပန်တွင် ထုတ်ပေးသည့် လက်မှတ် မူရင်း။ သက်တမ်း ရှိသဖြင့် အချိန်ကို စီစဉ်ပါ။</value>
+  </data>
+  <data name="Doc_CoePhotograph_Desc" xml:space="preserve">
+    <value>သတ်မှတ်ချက်နှင့် ကိုက်ညီသော မကြာမီ ရိုက်ထားသည့် ဓာတ်ပုံ။</value>
+  </data>
+  <data name="Doc_CoeReturnEnvelope_Desc" xml:space="preserve">
+    <value>တင်သွင်းသည့် နည်းလမ်းအလိုက် တံဆိပ်ခေါင်း ကပ်ထားသော ပြန်ပို့စာအိတ် လိုနိုင်ပါသည်။</value>
+  </data>
+  <data name="Doc_CompanyBusinessOutline_Desc" xml:space="preserve">
+    <value>ကုမ္ပဏီ လက်ကမ်းစာစောင် သို့မဟုတ် လုပ်ငန်း ရှင်းလင်းချက်။</value>
+  </data>
+  <data name="Doc_CompanyFinancials_Desc" xml:space="preserve">
+    <value>နောက်ဆုံးနှစ် ဘဏ္ဍာရေး အစီရင်ခံစာ မိတ္တူ။</value>
+  </data>
+  <data name="Doc_CompanyListing_Desc" xml:space="preserve">
+    <value>စာရင်းဝင် ကုမ္ပဏီ သို့မဟုတ် အစိုးရ အဖွဲ့အစည်း အထောက်အထား။</value>
+  </data>
+  <data name="Doc_CompanyRegistration_Desc" xml:space="preserve">
+    <value>ကုမ္ပဏီ မှတ်ပုံတင် သက်သေခံစာ။ မကြာမီ ထုတ်ထားသည်ကို လိုပါသည်။</value>
+  </data>
+  <data name="Doc_DegreeCertificate_Desc" xml:space="preserve">
+    <value>လုပ်မည့် အလုပ်နှင့် ဆက်စပ်သော ပညာအရည်အချင်း အထောက်အထား။ ဂျပန်ဘာသာ ပြန်ဆိုချက် လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Doc_DispatchArrangement_Desc" xml:space="preserve">
+    <value>အခြားကုမ္ပဏီသို့ စေလွှတ်ပါက ဆိုင်ရာ စာရွက်စာတမ်း လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Doc_EmploymentContract_Desc" xml:space="preserve">
+    <value>အလုပ်တာဝန်၊ လစာ၊ အလုပ်ချိန်နှင့် စာချုပ်ကာလ ဖော်ပြသည့် အလုပ်ရှင် စာရွက်။</value>
+  </data>
+  <data name="Doc_JapaneseLanguage_Desc" xml:space="preserve">
+    <value>ဂျပန်စာ အရည်အချင်း လက်မှတ် ကဲ့သို့ အထောက်အထား။</value>
+  </data>
+  <data name="Doc_JobDescription_Desc" xml:space="preserve">
+    <value>အမှန်တကယ် လုပ်မည့် အလုပ်ကို ဖော်ပြသည့် အလုပ်ရှင် စာရွက်စာတမ်း။</value>
+  </data>
+  <data name="Doc_Passport_Desc" xml:space="preserve">
+    <value>လုပ်ငန်းစဉ်တစ်ခုလုံးအတွက် ပတ်စပို့ သက်တမ်း ရှိရမည်။ သက်တမ်းကို အစောပိုင်း စစ်ပါ။</value>
+  </data>
+  <data name="Doc_ProfessionalQualification_Desc" xml:space="preserve">
+    <value>IT သို့မဟုတ် အခြား အသက်မွေးဝမ်း အရည်အချင်း လက်မှတ်များ။</value>
+  </data>
+  <data name="Doc_RepresentativeDeclaration_Desc" xml:space="preserve">
+    <value>အဖွဲ့အစည်း ကိုယ်စားလှယ် လက်မှတ်ရေးထိုးသည့် ကြေညာစာ။ သက်ဆိုင်မှုကို အတည်ပြုပါ။</value>
+  </data>
+  <data name="Doc_ResidenceCard_Desc" xml:space="preserve">
+    <value>ဂျပန်ရောက်သည့်အခါ ထုတ်ပေးသည်။ အမြဲ သယ်ဆောင်ပါ။ သက်တမ်းကို မှတ်ပါ။</value>
+  </data>
+  <data name="Doc_ResidenceRegistration_Desc" xml:space="preserve">
+    <value>အိမ်ရာ သတ်မှတ်ပြီးနောက် မြို့တော်ခန်းတွင် အကြောင်းကြားပါ။</value>
+  </data>
+  <data name="Doc_VisaApplicationForm_Desc" xml:space="preserve">
+    <value>ဂျပန်သံရုံး ဗီဇာ လျှောက်လွှာ။</value>
+  </data>
+  <data name="Doc_VisaPhotograph_Desc" xml:space="preserve">
+    <value>သံရုံး သတ်မှတ်ချက်နှင့် ကိုက်ညီသော ဓာတ်ပုံ။</value>
+  </data>
+  <data name="Doc_WithholdingTaxSummary_Desc" xml:space="preserve">
+    <value>ယမန်နှစ် အခွန်ဖြတ်တောက်မှု စုစုပေါင်း စာရင်း။ အလုပ်ရှင် ပြင်ဆင်ပေးသည်။</value>
+  </data>
+  <data name="Doc_WorkExperience_Desc" xml:space="preserve">
+    <value>လုပ်ခဲ့သည့် အလုပ်နှင့် ကာလကို ဖော်ပြသည့် အလုပ်ရှင် သက်သေခံစာ။</value>
+  </data>
+  <data name="DocumentStatus_AdditionalInformationRequired" xml:space="preserve">
+    <value>အချက်အလက် ထပ်လို</value>
+  </data>
+  <data name="DocumentStatus_Approved" xml:space="preserve">
+    <value>အတည်ပြုပြီး</value>
+  </data>
+  <data name="DocumentStatus_Expired" xml:space="preserve">
+    <value>သက်တမ်း ကုန်</value>
+  </data>
+  <data name="DocumentStatus_NotApplicable" xml:space="preserve">
+    <value>သက်ဆိုင်မှု မရှိ</value>
+  </data>
+  <data name="DocumentStatus_NotStarted" xml:space="preserve">
+    <value>မစတင်ရသေး</value>
+  </data>
+  <data name="DocumentStatus_Preparing" xml:space="preserve">
+    <value>ပြင်ဆင်နေသည်</value>
+  </data>
+  <data name="DocumentStatus_Processing" xml:space="preserve">
+    <value>စစ်ဆေးနေသည်</value>
+  </data>
+  <data name="DocumentStatus_Ready" xml:space="preserve">
+    <value>အသင့်</value>
+  </data>
+  <data name="DocumentStatus_Rejected" xml:space="preserve">
+    <value>လက်မခံ</value>
+  </data>
+  <data name="DocumentStatus_Resubmitted" xml:space="preserve">
+    <value>ပြန်တင်ပြီး</value>
+  </data>
+  <data name="DocumentStatus_Submitted" xml:space="preserve">
+    <value>တင်သွင်းပြီး</value>
+  </data>
+  <data name="Document_Attachment" xml:space="preserve">
+    <value>တွဲဖက် ဖိုင်</value>
+  </data>
+  <data name="Document_AttachmentLocalOnly" xml:space="preserve">
+    <value>တွဲဖက် ဖိုင်များ ဤစက်တွင်သာ ရှိပါမည်။ မတင်ပါ။</value>
+  </data>
+  <data name="Document_Copy" xml:space="preserve">
+    <value>မိတ္တူ</value>
+  </data>
+  <data name="Document_ExpiryDate" xml:space="preserve">
+    <value>သက်တမ်း ကုန်ရက်</value>
+  </data>
+  <data name="Document_Freshness_NoIssueDate" xml:space="preserve">
+    <value>စစ်ဆေးရန် ထုတ်ပေးသည့် ရက်စွဲ ထည့်ပါ။</value>
+  </data>
+  <data name="Document_Freshness_Ok" xml:space="preserve">
+    <value>ထုတ်ပေးသည့် ရက်စွဲ သတ်မှတ်ချက်အတွင်း ရှိပါသည်။</value>
+  </data>
+  <data name="Document_Freshness_TooOld" xml:space="preserve">
+    <value>{0} ရက် ကြာပါပြီ။ သတ်မှတ် {1} ရက် ကို ကျော်လွန်ပါသည်။</value>
+  </data>
+  <data name="Document_IssueDate" xml:space="preserve">
+    <value>ထုတ်ပေးသည့် ရက်</value>
+  </data>
+  <data name="Document_JapaneseName" xml:space="preserve">
+    <value>ဂျပန် အမည်</value>
+  </data>
+  <data name="Document_MaximumAge" xml:space="preserve">
+    <value>{0} ရက်အတွင်း ထုတ်ထားရမည်</value>
+  </data>
+  <data name="Document_Notes" xml:space="preserve">
+    <value>မှတ်စု</value>
+  </data>
+  <data name="Document_Original" xml:space="preserve">
+    <value>မူရင်း</value>
+  </data>
+  <data name="Document_ProvidedBy" xml:space="preserve">
+    <value>ပြင်ဆင်ပေးမည်သူ</value>
+  </data>
+  <data name="Document_Status" xml:space="preserve">
+    <value>အခြေအနေ</value>
+  </data>
+  <data name="Document_Translation" xml:space="preserve">
+    <value>ဂျပန်ဘာသာ ပြန်ဆိုချက်</value>
+  </data>
+  <data name="Document_TranslationChecked" xml:space="preserve">
+    <value>ပြန်ဆိုချက် စစ်ပြီး</value>
+  </data>
+  <data name="Document_WhyNeeded" xml:space="preserve">
+    <value>အဘယ်ကြောင့် ပါဝင်သနည်း</value>
+  </data>
+  <data name="Documents_Empty" xml:space="preserve">
+    <value>ပြသရန် စာရွက်စာတမ်း မရှိပါ။</value>
+  </data>
+  <data name="Documents_Required" xml:space="preserve">
+    <value>လိုအပ်သည်</value>
+  </data>
+  <data name="Documents_Title" xml:space="preserve">
+    <value>စာရွက်စာတမ်း</value>
+  </data>
+  <data name="Documents_Yours" xml:space="preserve">
+    <value>သင်၏ စာရွက်စာတမ်း</value>
+  </data>
+  <data name="Emergency_FireAmbulance" xml:space="preserve">
+    <value>မီးသတ်နှင့် လူနာတင်ကား</value>
+  </data>
+  <data name="Emergency_FireAmbulanceNumber" xml:space="preserve">
+    <value>၁၁၉</value>
+  </data>
+  <data name="Emergency_Intro" xml:space="preserve">
+    <value>ဂျပန်တွင် ရဲ ၁၁၀၊ မီးသတ်နှင့် လူနာတင်ကား ၁၁၉ ဖြစ်ပါသည်။ အခမဲ့ ဖြစ်ပါသည်။ ဦးစွာ နေရာ ပြောပါ။</value>
+  </data>
+  <data name="Emergency_NoContacts" xml:space="preserve">
+    <value>အရေးပေါ် အဆက်အသွယ် မသိမ်းရသေးပါ။</value>
+  </data>
+  <data name="Emergency_Phrases" xml:space="preserve">
+    <value>အရေးပေါ် စကားစုများ</value>
+  </data>
+  <data name="Emergency_Police" xml:space="preserve">
+    <value>ရဲ</value>
+  </data>
+  <data name="Emergency_PoliceNumber" xml:space="preserve">
+    <value>၁၁၀</value>
+  </data>
+  <data name="Emergency_Title" xml:space="preserve">
+    <value>အရေးပေါ်</value>
+  </data>
+  <data name="Emergency_YourContacts" xml:space="preserve">
+    <value>သင်၏ အရေးပေါ် အဆက်အသွယ်</value>
+  </data>
+  <data name="EmployerCategory_AskEmployer" xml:space="preserve">
+    <value>အလုပ်ရှင်ကို မေးပါ</value>
+  </data>
+  <data name="EmployerCategory_Category1" xml:space="preserve">
+    <value>အမျိုးအစား ၁</value>
+  </data>
+  <data name="EmployerCategory_Category2" xml:space="preserve">
+    <value>အမျိုးအစား ၂</value>
+  </data>
+  <data name="EmployerCategory_Category3" xml:space="preserve">
+    <value>အမျိုးအစား ၃</value>
+  </data>
+  <data name="EmployerCategory_Category4" xml:space="preserve">
+    <value>အမျိုးအစား ၄</value>
+  </data>
+  <data name="EmployerCategory_Help" xml:space="preserve">
+    <value>အလုပ်ရှင် အမျိုးအစားအလိုက် လိုအပ်သည့် စာရွက်စာတမ်း ကွာပါသည်။ မသိပါက မသိပါ ကို ရွေးပြီး အလုပ်ရှင်ကို မေးပါ။</value>
+  </data>
+  <data name="EmployerCategory_Unknown" xml:space="preserve">
+    <value>မသိပါ</value>
+  </data>
+  <data name="EmployerCategory_WhatDoesThisMean" xml:space="preserve">
+    <value>ဒါက ဘာကို ဆိုလိုသလဲ။</value>
+  </data>
+  <data name="EmploymentType_Contract" xml:space="preserve">
+    <value>စာချုပ် အလုပ်</value>
+  </data>
+  <data name="EmploymentType_DirectEmployment" xml:space="preserve">
+    <value>တိုက်ရိုက် အလုပ်ခံ</value>
+  </data>
+  <data name="EmploymentType_Dispatch" xml:space="preserve">
+    <value>အခြားကုမ္ပဏီသို့ စေလွှတ်</value>
+  </data>
+  <data name="EmploymentType_NotEmployed" xml:space="preserve">
+    <value>အလုပ် မရသေး</value>
+  </data>
+  <data name="EmploymentType_Unknown" xml:space="preserve">
+    <value>မသိပါ</value>
+  </data>
+  <data name="Error_ExportFailed" xml:space="preserve">
+    <value>ထုတ်ယူမှု မပြီးဆုံးပါ။ မဖျက်ပါ။</value>
+  </data>
+  <data name="Error_GenerateChecklist" xml:space="preserve">
+    <value>စစ်ဆေးစာရင်း မွမ်းမံမရပါ။ ပြီးဆုံးသည်များ လုံခြုံပါသည်။</value>
+  </data>
+  <data name="Error_Generic" xml:space="preserve">
+    <value>အမှား ဖြစ်ပါသည်။ ရှိရင်းစွဲ အချက်အလက် မပြောင်းလဲပါ။</value>
+  </data>
+  <data name="Error_ImportFailed" xml:space="preserve">
+    <value>ဤဖိုင်ကို JPN Path မိတ္တူအဖြစ် ဖတ်မရပါ။</value>
+  </data>
+  <data name="Error_LoadData" xml:space="preserve">
+    <value>အချက်အလက် ဖွင့်မရပါ။ အက်ပ်ကို ပြန်ဖွင့်ပါ။</value>
+  </data>
+  <data name="Error_OpenSourceFailed" xml:space="preserve">
+    <value>အရင်းအမြစ် ဖွင့်မရပါ။</value>
+  </data>
+  <data name="Error_SaveDocument" xml:space="preserve">
+    <value>ဤစာရွက်စာတမ်း သိမ်းဆည်းမရပါ။ ရှိရင်းစွဲ အချက်အလက် မပြောင်းလဲပါ။</value>
+  </data>
+  <data name="Error_SaveProfile" xml:space="preserve">
+    <value>ပရိုဖိုင် သိမ်းဆည်းမရပါ။ ထပ်စမ်းပါ။</value>
+  </data>
+  <data name="ExpenseCategory_Food" xml:space="preserve">
+    <value>အစားအစာ</value>
+  </data>
+  <data name="ExpenseCategory_Healthcare" xml:space="preserve">
+    <value>ကျန်းမာရေး</value>
+  </data>
+  <data name="ExpenseCategory_Housing" xml:space="preserve">
+    <value>အိမ်ရာ</value>
+  </data>
+  <data name="ExpenseCategory_Other" xml:space="preserve">
+    <value>အခြား</value>
+  </data>
+  <data name="ExpenseCategory_Phone" xml:space="preserve">
+    <value>ဖုန်း</value>
+  </data>
+  <data name="ExpenseCategory_Transport" xml:space="preserve">
+    <value>သယ်ယူပို့ဆောင်</value>
+  </data>
+  <data name="ExpenseCategory_Utilities" xml:space="preserve">
+    <value>မီး၊ ရေ</value>
+  </data>
+  <data name="Field_CurrentCountry" xml:space="preserve">
+    <value>လက်ရှိ နေထိုင်ရာ</value>
+  </data>
+  <data name="Field_CurrentLocation" xml:space="preserve">
+    <value>မြို့</value>
+  </data>
+  <data name="Field_CurrentPhase" xml:space="preserve">
+    <value>လက်ရှိ အဆင့်</value>
+  </data>
+  <data name="Field_Destination" xml:space="preserve">
+    <value>ဂျပန်တွင် နေရာ</value>
+  </data>
+  <data name="Field_DisplayName" xml:space="preserve">
+    <value>သင့်နာမည်</value>
+  </data>
+  <data name="Field_DisplayName_Placeholder" xml:space="preserve">
+    <value>ရွေးချယ်ခွင့်</value>
+  </data>
+  <data name="Field_EmployerCategory" xml:space="preserve">
+    <value>အလုပ်ရှင် အမျိုးအစား</value>
+  </data>
+  <data name="Field_EmploymentType" xml:space="preserve">
+    <value>အလုပ် ပုံစံ</value>
+  </data>
+  <data name="Field_HasDegree" xml:space="preserve">
+    <value>တက္ကသိုလ် ဘွဲ့ ရှိပါသလား။</value>
+  </data>
+  <data name="Field_HasLanguageCertificate" xml:space="preserve">
+    <value>ဂျပန်စာ လက်မှတ် ရှိပါသလား။</value>
+  </data>
+  <data name="Field_HasQualification" xml:space="preserve">
+    <value>အသက်မွေးဝမ်း အရည်အချင်း ရှိပါသလား။</value>
+  </data>
+  <data name="Field_IsLanguageWork" xml:space="preserve">
+    <value>အလုပ်တွင် ဘာသာပြန် သို့မဟုတ် စကားပြန် ပါဝင်ပါသလား။</value>
+  </data>
+  <data name="Field_Nationality" xml:space="preserve">
+    <value>နိုင်ငံသား</value>
+  </data>
+  <data name="Field_Pathway" xml:space="preserve">
+    <value>နေထိုင်ခွင့်</value>
+  </data>
+  <data name="Field_PreferredLanguage" xml:space="preserve">
+    <value>အက်ပ် ဘာသာစကား</value>
+  </data>
+  <data name="Field_TargetArrivalDate" xml:space="preserve">
+    <value>ရောက်ရှိမည့် ရက်စွဲ</value>
+  </data>
+  <data name="Field_WorkExperienceYears" xml:space="preserve">
+    <value>ဆက်စပ် အလုပ်အတွေ့အကြုံ နှစ်</value>
+  </data>
+  <data name="GuideCategory_Banking" xml:space="preserve">
+    <value>ဘဏ်</value>
+  </data>
+  <data name="GuideCategory_CityHall" xml:space="preserve">
+    <value>မြို့တော်ခန်း</value>
+  </data>
+  <data name="GuideCategory_DailyLife" xml:space="preserve">
+    <value>နေ့စဉ် ဘဝ</value>
+  </data>
+  <data name="GuideCategory_Emergency" xml:space="preserve">
+    <value>အရေးပေါ်</value>
+  </data>
+  <data name="GuideCategory_Employment" xml:space="preserve">
+    <value>အလုပ်အကိုင်</value>
+  </data>
+  <data name="GuideCategory_Healthcare" xml:space="preserve">
+    <value>ကျန်းမာရေး</value>
+  </data>
+  <data name="GuideCategory_Housing" xml:space="preserve">
+    <value>အိမ်ရာ</value>
+  </data>
+  <data name="GuideCategory_Immigration" xml:space="preserve">
+    <value>လူဝင်မှု</value>
+  </data>
+  <data name="GuideCategory_MyNumber" xml:space="preserve">
+    <value>မိုင်နံပါတ်</value>
+  </data>
+  <data name="GuideCategory_Pension" xml:space="preserve">
+    <value>ပင်စင်</value>
+  </data>
+  <data name="GuideCategory_ResidenceRegistration" xml:space="preserve">
+    <value>နေထိုင်သူ မှတ်ပုံတင်</value>
+  </data>
+  <data name="GuideCategory_ResidenceStatus" xml:space="preserve">
+    <value>နေထိုင်ခွင့်</value>
+  </data>
+  <data name="GuideCategory_Transportation" xml:space="preserve">
+    <value>သယ်ယူပို့ဆောင်</value>
+  </data>
+  <data name="GuideCategory_Visa" xml:space="preserve">
+    <value>ဗီဇာ</value>
+  </data>
+  <data name="Guide_AppliesTo" xml:space="preserve">
+    <value>သက်ဆိုင်သူ</value>
+  </data>
+  <data name="Guide_Empty" xml:space="preserve">
+    <value>ရှာသည်နှင့် ကိုက်ညီသည် မရှိပါ။</value>
+  </data>
+  <data name="Guide_RelatedTasks" xml:space="preserve">
+    <value>ဆက်စပ် လုပ်ငန်း</value>
+  </data>
+  <data name="Guide_SearchPlaceholder" xml:space="preserve">
+    <value>လမ်းညွှန် ရှာပါ</value>
+  </data>
+  <data name="Guide_Title" xml:space="preserve">
+    <value>လမ်းညွှန်</value>
+  </data>
+  <data name="Guide_bank_account_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် အလုပ်လုပ်၍ လစာ ရသူများ။</value>
+  </data>
+  <data name="Guide_bank_account_Body" xml:space="preserve">
+    <value>လစာအတွက် ဂျပန် ဘဏ်အကောင့် လိုအပ်ပါသည်။ နေထိုင်ခွင့်ကတ်၊ လိပ်စာ အထောက်အထားနှင့် ဂျပန် ဖုန်းနံပါတ် လိုပါသည်။ ဘဏ်အလိုက် ကွာပါသည်။</value>
+  </data>
+  <data name="Guide_city_hall_first_visit_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် အသစ် ရောက်ရှိသူအားလုံး။</value>
+  </data>
+  <data name="Guide_city_hall_first_visit_Body" xml:space="preserve">
+    <value>မြို့တော်ခန်းသည် နေထိုင်မှု ဆိုင်ရာ အထွေထွေ လုပ်ငန်းများကို ဆောင်ရွက်ပါသည်။ ပတ်စပို့၊ နေထိုင်ခွင့်ကတ်နှင့် လိပ်စာ ယူသွားပါ။ လိုအပ်ချက်များကို စာဖြင့် ရေးထားပါက အထောက်အကူ ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Guide_coe_overview_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်ပြင်ပမှ အလုပ်အတွက် နေထိုင်ခွင့် လျှောက်သူအားလုံး။</value>
+  </data>
+  <data name="Guide_coe_overview_Body" xml:space="preserve">
+    <value>နေထိုင်ခွင့် အရည်အချင်း လက်မှတ်ကို ဂျပန်ရှိ ဒေသဆိုင်ရာ လူဝင်မှုကြီးကြပ်ရေး ဌာနမှ ထုတ်ပေးပါသည်။ ၎င်းသည် ဗီဇာ မဟုတ်ပါ။ များသောအားဖြင့် အလုပ်ရှင်မှ ဂျပန်တွင် တင်သွင်းပြီး လက်မှတ်ကို သင့်ထံ ပေးပို့ပါသည်။ ထို့နောက် ဂျပန်သံရုံးတွင် ဗီဇာ လျှောက်ပါ။ လက်မှတ်တွင် သက်တမ်း ရှိပါသည်။</value>
+  </data>
+  <data name="Guide_disaster_preparedness_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေထိုင်သူအားလုံး။</value>
+  </data>
+  <data name="Guide_disaster_preparedness_Body" xml:space="preserve">
+    <value>ဂျပန်တွင် ငလျင်၊ တိုင်ဖွန်းနှင့် မိုးသည်းထန်မှု ရှိပါသည်။ အနီးဆုံး ဘေးလွတ်ရာ နေရာ သိထားပါ။ ရေနှင့် အစားအစာ သိမ်းထားပါ။ ငလျင်လှုပ်ချိန် ဦးခေါင်း အကာအကွယ် ပေးပါ။</value>
+  </data>
+  <data name="Guide_emergency_numbers_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် ရှိသူအားလုံး။</value>
+  </data>
+  <data name="Guide_emergency_numbers_Body" xml:space="preserve">
+    <value>ဂျပန်တွင် ရဲ ၁၁၀၊ မီးသတ်နှင့် လူနာတင်ကား ၁၁၉ ဖြစ်ပါသည်။ အခမဲ့ ဖုန်းဆက်နိုင်ပါသည်။ ဦးစွာ နေရာကို ပြောပါ။ ဂျပန်စာ မတတ်ပါက မတတ်ဟု ပြောပြီး ဖုန်း မချပါနှင့်။ သင်၏ လိပ်စာကို ဂျပန်ဘာသာဖြင့် ဖုန်းတွင် သိမ်းထားပါ။</value>
+  </data>
+  <data name="Guide_employer_categories_AppliesTo" xml:space="preserve">
+    <value>အလုပ်ရှင်မှ စာရွက်စာတမ်း တင်သွင်းရသူအားလုံး။</value>
+  </data>
+  <data name="Guide_employer_categories_Body" xml:space="preserve">
+    <value>လူဝင်မှုကြီးကြပ်ရေး ဌာနသည် အလုပ်ရှင် အဖွဲ့အစည်းများကို အမျိုးအစားများ ခွဲထားပါသည်။ အမျိုးအစားအလိုက် လိုအပ်သည့် ကုမ္ပဏီ စာရွက်စာတမ်း ကွာပါသည်။ ကိုယ်တိုင် စဉ်းစားရန် မလိုပါ။ အလုပ်ရှင်ကို မေးပါ။ မသိပါက ဤအက်ပ်တွင် မသိပါ ကို ရွေးနိုင်ပါသည်။</value>
+  </data>
+  <data name="Guide_garbage_rules_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေထိုင်သူအားလုံး။</value>
+  </data>
+  <data name="Guide_garbage_rules_Body" xml:space="preserve">
+    <value>အမှိုက်ကို ခွဲခြားရပါသည်။ အမျိုးအစားနှင့် သိမ်းဆည်းရက်ကို မြို့အလိုက် သတ်မှတ်ပါသည်။ ပထမအပတ်တွင် မြို့တော်ခန်း သို့မဟုတ် အိမ်ရာ စီမံသူမှ ပြက္ခဒိန် ယူပါ။</value>
+  </data>
+  <data name="Guide_health_insurance_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေထိုင်သူများ။ စနစ်သည် အလုပ်အကိုင်အပေါ် မူတည်သည်။</value>
+  </data>
+  <data name="Guide_health_insurance_Body" xml:space="preserve">
+    <value>ဂျပန်တွင် အများပိုင် ကျန်းမာရေး အာမခံ စနစ် ရှိပါသည်။ သက်ဆိုင်သည့် စနစ်သည် အလုပ်အကိုင်အပေါ် မူတည်ပါသည်။ အလုပ်ရှင်နှင့် မြို့တော်ခန်းတွင် မေးပါ။</value>
+  </data>
+  <data name="Guide_housing_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေရာထိုင်ခင်း စီစဉ်သူများ။</value>
+  </data>
+  <data name="Guide_housing_Body" xml:space="preserve">
+    <value>ဂျပန်တွင် အခန်းငှားရန် ကနဦး ကုန်ကျစရိတ် များပါသည်။ အလုပ်ရှင်မှ နေရာ စီစဉ်ပေးမည်လား မေးပါ။ လိပ်စာကို ကြိုတင် စာဖြင့် ရယူပါ။</value>
+  </data>
+  <data name="Guide_my_number_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေထိုင်သူ မှတ်တမ်း ရှိသူအားလုံး။</value>
+  </data>
+  <data name="Guide_my_number_Body" xml:space="preserve">
+    <value>မိုင်နံပါတ်သည် နေထိုင်သူများအား ထုတ်ပေးသည့် ၁၂ လုံး နံပါတ် ဖြစ်ပါသည်။ လူမှုဖူလုံရေးနှင့် အခွန်အတွက် အသုံးပြုသည်။ နံပါတ်ကို မထုတ်ပြပါနှင့်။ ဖုန်းဖြင့် မေးသူများကို မပြောပါနှင့်။</value>
+  </data>
+  <data name="Guide_pension_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေထိုင်သူများ။</value>
+  </data>
+  <data name="Guide_pension_Body" xml:space="preserve">
+    <value>ဂျပန်တွင် အများပိုင် ပင်စင် စနစ် ရှိပါသည်။ ဂျပန်မှ ထွက်ခွာပါက အချို့ အခြေအနေများတွင် ပြန်ထုတ်ယူနိုင်ပါသည်။ လစာမှ ဖြတ်တောက်မှုကို အလုပ်ရှင်တွင် မေးပါ။</value>
+  </data>
+  <data name="Guide_residence_card_AppliesTo" xml:space="preserve">
+    <value>နေထိုင်ခွင့်ကတ် ရရှိသူအားလုံး။</value>
+  </data>
+  <data name="Guide_residence_card_Body" xml:space="preserve">
+    <value>နေထိုင်ခွင့်ကတ်သည် ဂျပန်တွင် သင်၏ အထောက်အထား ဖြစ်ပါသည်။ အမြဲ သယ်ဆောင်ရပါမည်။ လိပ်စာ ပြောင်းပါက မြို့တော်ခန်းတွင် အကြောင်းကြားပါ။ ပျောက်ဆုံးပါက အမြန် အကြောင်းကြားပါ။</value>
+  </data>
+  <data name="Guide_residence_registration_AppliesTo" xml:space="preserve">
+    <value>ဂျပန် မြို့တွင် အသစ် ရောက်ရှိသူအားလုံး။</value>
+  </data>
+  <data name="Guide_residence_registration_Body" xml:space="preserve">
+    <value>နေထိုင်မည့် လိပ်စာ သတ်မှတ်ပြီးနောက် မြို့တော်ခန်းတွင် အကြောင်းကြားပါ။ ပတ်စပို့နှင့် နေထိုင်ခွင့်ကတ် ယူသွားပါ။ လုပ်ငန်းစဉ်နှင့် ကာလကို သက်ဆိုင်ရာ မြို့တွင် စစ်ပါ။</value>
+  </data>
+  <data name="Guide_residence_status_AppliesTo" xml:space="preserve">
+    <value>နေထိုင်ခွင့်ဖြင့် ဂျပန်တွင် နေထိုင်သူအားလုံး။</value>
+  </data>
+  <data name="Guide_residence_status_Body" xml:space="preserve">
+    <value>နေထိုင်ခွင့် အခြေအနေသည် ဂျပန်တွင် လုပ်ဆောင်နိုင်သည့် အရာနှင့် ကာလကို သတ်မှတ်ပါသည်။ အလုပ် ပြောင်းလဲပါက အကြောင်းကြားရန် လိုအပ်ပါသည်။ သက်တမ်း မကုန်မီ သက်တမ်းတိုး လျှောက်ပါ။</value>
+  </data>
+  <data name="Guide_taxes_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် ဝင်ငွေ ရသူအားလုံး။</value>
+  </data>
+  <data name="Guide_taxes_Body" xml:space="preserve">
+    <value>လက်ထဲ ရသည့် လစာအပေါ် အခွန် ၂ မျိုး သက်ရောက်ပါသည်။ ဝင်ငွေခွန်ကို လစာမှ ဖြတ်ပါသည်။ နေထိုင်မှုခွန်ကို ယမန်နှစ် ဝင်ငွေအပေါ် တွက်ပါသည်။ အလုပ်ရှင်တွင် မေးပါ။</value>
+  </data>
+  <data name="Guide_transportation_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် နေ့စဉ် သွားလာသူများ။</value>
+  </data>
+  <data name="Guide_transportation_Body" xml:space="preserve">
+    <value>နေ့စဉ် သွားလာမှုအတွက် ရထားနှင့် ဘတ်စ်ကား အသုံးပြုပါသည်။ IC ကတ် အသုံးပြုပါ။ အလုပ်သွားလမ်းအတွက် လက်မှတ်အထူး သက်သာပါသည်။ နောက်ဆုံး ရထား အချိန် စစ်ပါ။</value>
+  </data>
+  <data name="Guide_visa_application_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်ပြင်ပမှ ဗီဇာ လျှောက်သူအားလုံး။</value>
+  </data>
+  <data name="Guide_visa_application_Body" xml:space="preserve">
+    <value>ဗီဇာကို ဂျပန်သံရုံး သို့မဟုတ် ကောင်စစ်ဝန်ရုံးမှ ထုတ်ပေးပါသည်။ လက်မှတ် ရရှိပြီးနောက် ပတ်စပို့၊ လျှောက်လွှာ၊ ဓာတ်ပုံနှင့် လက်မှတ်ဖြင့် လျှောက်ပါ။ လိုအပ်ချက်များကို သက်ဆိုင်ရာ သံရုံးတွင် စစ်ပါ။</value>
+  </data>
+  <data name="Guide_workplace_basics_AppliesTo" xml:space="preserve">
+    <value>ဂျပန်တွင် အလုပ်လုပ်သူအားလုံး။</value>
+  </data>
+  <data name="Guide_workplace_basics_Body" xml:space="preserve">
+    <value>ဂျပန်တွင် အလုပ်ခွင် အခြေအနေများကို အလုပ်သမား ဥပဒေဖြင့် သတ်မှတ်ပါသည်။ စာချုပ်ကို သိမ်းထားပါ။ အချိန်ပို၊ ခွင့်နှင့် အကြောင်းကြားမှု အကြောင်း မေးပါ။</value>
+  </data>
+  <data name="Home_CurrentPhase" xml:space="preserve">
+    <value>လက်ရှိ အဆင့်</value>
+  </data>
+  <data name="Home_Greeting" xml:space="preserve">
+    <value>ပြန်လာခြင်း ကြိုဆိုပါသည်</value>
+  </data>
+  <data name="Home_NextSteps" xml:space="preserve">
+    <value>နောက်တစ်ဆင့်</value>
+  </data>
+  <data name="Home_NoNextSteps" xml:space="preserve">
+    <value>ဤအဆင့်တွင် ကျန်ရှိသည် မရှိပါ။</value>
+  </data>
+  <data name="Home_NoUpcoming" xml:space="preserve">
+    <value>လာမည့် သတ်မှတ်ရက် မရှိပါ။</value>
+  </data>
+  <data name="Home_NoWarnings" xml:space="preserve">
+    <value>ယခုအချိန်တွင် အာရုံစိုက်ရန် မရှိပါ။</value>
+  </data>
+  <data name="Home_OverallProgress" xml:space="preserve">
+    <value>စုစုပေါင်း တိုးတက်မှု</value>
+  </data>
+  <data name="Home_SetUpProfile" xml:space="preserve">
+    <value>ပရိုဖိုင် သတ်မှတ်ပါ</value>
+  </data>
+  <data name="Home_TasksDone" xml:space="preserve">
+    <value>{1} အနက် {0} ပြီးဆုံး</value>
+  </data>
+  <data name="Home_Title" xml:space="preserve">
+    <value>သင်၏ ခရီးစဉ်</value>
+  </data>
+  <data name="Home_Upcoming" xml:space="preserve">
+    <value>လာမည့်</value>
+  </data>
+  <data name="Home_Warnings" xml:space="preserve">
+    <value>အာရုံစိုက်ရန်</value>
+  </data>
+  <data name="Language_Burmese" xml:space="preserve">
+    <value>မြန်မာ</value>
+  </data>
+  <data name="Language_English" xml:space="preserve">
+    <value>အင်္ဂလိပ်</value>
+  </data>
+  <data name="Language_Japanese" xml:space="preserve">
+    <value>ဂျပန်</value>
+  </data>
+  <data name="Nav_Appointments" xml:space="preserve">
+    <value>ချိန်းဆိုမှု</value>
+  </data>
+  <data name="Nav_Checklist" xml:space="preserve">
+    <value>စစ်ဆေးစာရင်း</value>
+  </data>
+  <data name="Nav_Contacts" xml:space="preserve">
+    <value>အဆက်အသွယ်</value>
+  </data>
+  <data name="Nav_Deadlines" xml:space="preserve">
+    <value>သတ်မှတ်ရက်</value>
+  </data>
+  <data name="Nav_Documents" xml:space="preserve">
+    <value>စာရွက်စာတမ်း</value>
+  </data>
+  <data name="Nav_Emergency" xml:space="preserve">
+    <value>အရေးပေါ်</value>
+  </data>
+  <data name="Nav_Guide" xml:space="preserve">
+    <value>လမ်းညွှန်</value>
+  </data>
+  <data name="Nav_Home" xml:space="preserve">
+    <value>မူလ</value>
+  </data>
+  <data name="Nav_More" xml:space="preserve">
+    <value>အခြား</value>
+  </data>
+  <data name="Nav_Phrases" xml:space="preserve">
+    <value>အသုံးဝင် စကားစု</value>
+  </data>
+  <data name="Nav_Settings" xml:space="preserve">
+    <value>ဆက်တင်</value>
+  </data>
+  <data name="Nav_Sources" xml:space="preserve">
+    <value>တရားဝင် အရင်းအမြစ်</value>
+  </data>
+  <data name="Notification_AppointmentBody" xml:space="preserve">
+    <value>{1} တွင် {0}။</value>
+  </data>
+  <data name="Notification_AppointmentTitle" xml:space="preserve">
+    <value>ချိန်းဆိုမှု သတိပေးချက်</value>
+  </data>
+  <data name="Notification_ChecklistBody" xml:space="preserve">
+    <value>လက်ရှိ အဆင့်တွင် မပြီးဆုံးသော လုပ်ငန်း {0} ခု ရှိပါသည်။</value>
+  </data>
+  <data name="Notification_ChecklistTitle" xml:space="preserve">
+    <value>ကျန်ရှိသော လုပ်ငန်း</value>
+  </data>
+  <data name="Notification_DeadlineBody" xml:space="preserve">
+    <value>{0} သည် {1} ရက်အတွင်း ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Notification_DeadlineDueToday" xml:space="preserve">
+    <value>{0} သည် ဒီနေ့ ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Notification_DeadlineTitle" xml:space="preserve">
+    <value>သတ်မှတ်ရက် နီးလာပါပြီ</value>
+  </data>
+  <data name="Notification_DocumentExpiryBody" xml:space="preserve">
+    <value>{0} သက်တမ်း {1} ရက် ကျန်ပါသည်။</value>
+  </data>
+  <data name="Notification_DocumentExpiryTitle" xml:space="preserve">
+    <value>စာရွက်စာတမ်း သက်တမ်း</value>
+  </data>
+  <data name="Onboarding_Finish_Body" xml:space="preserve">
+    <value>သက်ဆိုင်ရာတွင် အတည်ပြုပါ ဟု ဖော်ပြသည့် အရာများကို ဤအက်ပ်မှ မဆုံးဖြတ်ပါ။</value>
+  </data>
+  <data name="Onboarding_Finish_Title" xml:space="preserve">
+    <value>သင်၏ စစ်ဆေးစာရင်း အသင့် ဖြစ်ပါပြီ</value>
+  </data>
+  <data name="Onboarding_Step_Background" xml:space="preserve">
+    <value>ပညာနှင့် အတွေ့အကြုံ</value>
+  </data>
+  <data name="Onboarding_Step_Employer" xml:space="preserve">
+    <value>အလုပ်ရှင်</value>
+  </data>
+  <data name="Onboarding_Step_Pathway" xml:space="preserve">
+    <value>ဂျပန်သို့ လမ်းကြောင်း</value>
+  </data>
+  <data name="Onboarding_Step_Phase" xml:space="preserve">
+    <value>လက်ရှိ အဆင့်</value>
+  </data>
+  <data name="Onboarding_Step_Profile" xml:space="preserve">
+    <value>သင့်အကြောင်း</value>
+  </data>
+  <data name="Onboarding_Step_Review" xml:space="preserve">
+    <value>ပြန်လည် စစ်ဆေး</value>
+  </data>
+  <data name="Onboarding_Welcome_Body" xml:space="preserve">
+    <value>အမေးအဖြေ အနည်းငယ်ဖြင့် သင်၏ စစ်ဆေးစာရင်း ဖန်တီးပါမည်။ အချက်အလက်များ ဤစက်တွင်သာ ရှိပါမည်။</value>
+  </data>
+  <data name="Onboarding_Welcome_Title" xml:space="preserve">
+    <value>JPN Path မှ ကြိုဆိုပါသည်</value>
+  </data>
+  <data name="Pathway_Gijinkoku_Desc" xml:space="preserve">
+    <value>ဂျပန်တွင် အင်ဂျင်နီယာ၊ IT၊ လူမှုသိပ္ပံ သို့မဟုတ် အပြည်ပြည်ဆိုင်ရာ လုပ်ငန်းများ လုပ်ကိုင်သူများအတွက် ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="PhraseCategory_Apartment" xml:space="preserve">
+    <value>အိမ်ခန်း</value>
+  </data>
+  <data name="PhraseCategory_Bank" xml:space="preserve">
+    <value>ဘဏ်</value>
+  </data>
+  <data name="PhraseCategory_CityHall" xml:space="preserve">
+    <value>မြို့တော်ခန်း</value>
+  </data>
+  <data name="PhraseCategory_Emergency" xml:space="preserve">
+    <value>အရေးပေါ်</value>
+  </data>
+  <data name="PhraseCategory_Hospital" xml:space="preserve">
+    <value>ဆေးရုံ</value>
+  </data>
+  <data name="PhraseCategory_Immigration" xml:space="preserve">
+    <value>လူဝင်မှု ဌာန</value>
+  </data>
+  <data name="PhraseCategory_TrainStation" xml:space="preserve">
+    <value>ရထားဘူတာ</value>
+  </data>
+  <data name="PhraseCategory_Workplace" xml:space="preserve">
+    <value>အလုပ်ခွင်</value>
+  </data>
+  <data name="Phrase_Romaji" xml:space="preserve">
+    <value>ရိုမာဂျိ</value>
+  </data>
+  <data name="Phrases_SearchPlaceholder" xml:space="preserve">
+    <value>စကားစု ရှာပါ</value>
+  </data>
+  <data name="Phrases_Title" xml:space="preserve">
+    <value>အသုံးဝင် စကားစုများ</value>
+  </data>
+  <data name="PreparationPhase_Arrival" xml:space="preserve">
+    <value>ရောက်ရှိမှု</value>
+  </data>
+  <data name="PreparationPhase_CertificateOfEligibility" xml:space="preserve">
+    <value>အရည်အချင်း လက်မှတ်</value>
+  </data>
+  <data name="PreparationPhase_Departure" xml:space="preserve">
+    <value>ထွက်ခွာမှု</value>
+  </data>
+  <data name="PreparationPhase_EmploymentOrSchool" xml:space="preserve">
+    <value>အလုပ်အကိုင်</value>
+  </data>
+  <data name="PreparationPhase_First30Days" xml:space="preserve">
+    <value>ပထမ ၃၀ ရက်</value>
+  </data>
+  <data name="PreparationPhase_First90Days" xml:space="preserve">
+    <value>ပထမ ၉၀ ရက်</value>
+  </data>
+  <data name="PreparationPhase_Preparation" xml:space="preserve">
+    <value>ကြိုတင်ပြင်ဆင်မှု</value>
+  </data>
+  <data name="PreparationPhase_Unknown" xml:space="preserve">
+    <value>မရွေးရသေး</value>
+  </data>
+  <data name="PreparationPhase_Visa" xml:space="preserve">
+    <value>ဗီဇာ</value>
+  </data>
+  <data name="Privacy_Summary" xml:space="preserve">
+    <value>အကောင့် မလိုပါ။ Cloud မရှိပါ။ ခွဲခြမ်းစိတ်ဖြာမှု မရှိပါ။ အချက်အလက်များ ဤစက်တွင်သာ ရှိပါသည်။</value>
+  </data>
+  <data name="ProvidedBy_Applicant" xml:space="preserve">
+    <value>သင် ပြင်ဆင်ရမည်</value>
+  </data>
+  <data name="ProvidedBy_Authority" xml:space="preserve">
+    <value>အစိုးရ ဌာနမှ ထုတ်ပေးမည်</value>
+  </data>
+  <data name="ProvidedBy_Employer" xml:space="preserve">
+    <value>အလုပ်ရှင် ပြင်ဆင်ပေးမည်</value>
+  </data>
+  <data name="ProvidedBy_School" xml:space="preserve">
+    <value>ကျောင်းမှ ထုတ်ပေးမည်</value>
+  </data>
+  <data name="ProvidedBy_Translator" xml:space="preserve">
+    <value>ဘာသာပြန်သူ ပြင်ဆင်မည်</value>
+  </data>
+  <data name="ProvidedBy_Unknown" xml:space="preserve">
+    <value>မဖော်ပြ</value>
+  </data>
+  <data name="Reason_AlwaysRequiredForPathway" xml:space="preserve">
+    <value>ဤလမ်းကြောင်း အသုံးပြုသူအားလုံးအတွက် သက်ဆိုင်ပါသည်။</value>
+  </data>
+  <data name="Reason_ConditionMatched" xml:space="preserve">
+    <value>သင်၏ အခြေအနေအရ သက်ဆိုင်ပါသည်။</value>
+  </data>
+  <data name="Reason_InformationMissing" xml:space="preserve">
+    <value>ယခုအချိန်တွင် မဆုံးဖြတ်နိုင်ပါ။ ကျန်ရှိသော အချက်အလက် ဖြည့်ပါ သို့မဟုတ် သက်ဆိုင်ရာကို အတည်ပြုပါ။</value>
+  </data>
+  <data name="Reason_NoConditionMatched" xml:space="preserve">
+    <value>သင်၏ အဖြေများအရ ဤအရာ သက်ဆိုင်မှု မရှိပါ။</value>
+  </data>
+  <data name="Reason_NoVerifiedSource" xml:space="preserve">
+    <value>အတည်ပြုထားသော တရားဝင် အရင်းအမြစ် မပါသဖြင့် မလိုအပ်ဟု မဖော်ပြပါ။ သက်ဆိုင်ရာကို အတည်ပြုပါ။</value>
+  </data>
+  <data name="Reason_OutsideEffectivePeriod" xml:space="preserve">
+    <value>သင်၏ လျှောက်ထားမည့် ရက်စွဲအတွက် ဤသတ်မှတ်ချက် အသက်ဝင်မှု မရှိပါ။</value>
+  </data>
+  <data name="Reason_UnsupportedCondition" xml:space="preserve">
+    <value>ဤစည်းမျဉ်းကို စိတ်ချလက်ချ တွက်ချက်နိုင်ခြင်း မရှိပါ။ သက်ဆိုင်ရာကို အတည်ပြုပါ။</value>
+  </data>
+  <data name="RequirementLevel_Conditional" xml:space="preserve">
+    <value>အခြေအနေအလိုက်</value>
+  </data>
+  <data name="RequirementLevel_Conditional_Help" xml:space="preserve">
+    <value>အခြေအနေအလိုက် လိုအပ်နိုင်ပါသည်။</value>
+  </data>
+  <data name="RequirementLevel_ConfirmWithAuthority" xml:space="preserve">
+    <value>သက်ဆိုင်ရာတွင် အတည်ပြုပါ</value>
+  </data>
+  <data name="RequirementLevel_ConfirmWithAuthority_Help" xml:space="preserve">
+    <value>သက်ဆိုင်ရာတွင် အတည်ပြုပါ။ ဤအက်ပ်မှ မဆုံးဖြတ်ပါ။</value>
+  </data>
+  <data name="RequirementLevel_NotApplicable" xml:space="preserve">
+    <value>သက်ဆိုင်မှု မရှိ</value>
+  </data>
+  <data name="RequirementLevel_Optional" xml:space="preserve">
+    <value>ရွေးချယ်ခွင့်</value>
+  </data>
+  <data name="RequirementLevel_Recommended" xml:space="preserve">
+    <value>အကြံပြု</value>
+  </data>
+  <data name="RequirementLevel_Required" xml:space="preserve">
+    <value>မရှိမဖြစ်</value>
+  </data>
+  <data name="RequirementLevel_Required_Help" xml:space="preserve">
+    <value>ရွေးချယ်ထားသော အမျိုးအစားအတွက် မရှိမဖြစ် ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Settings_About" xml:space="preserve">
+    <value>အက်ပ် အကြောင်း</value>
+  </data>
+  <data name="Settings_BackupSensitiveWarning" xml:space="preserve">
+    <value>ထုတ်ယူသည့် ဖိုင်တွင် ကိုယ်ရေး အချက်အလက် ပါဝင်ပါသည်။ လုံခြုံစွာ သိမ်းပါ။</value>
+  </data>
+  <data name="Settings_Data" xml:space="preserve">
+    <value>အချက်အလက်</value>
+  </data>
+  <data name="Settings_DataDeleted" xml:space="preserve">
+    <value>ဤစက်မှ အချက်အလက်များ ဖျက်ပါပြီ။</value>
+  </data>
+  <data name="Settings_DeleteAllData" xml:space="preserve">
+    <value>အချက်အလက်အားလုံး ဖျက်</value>
+  </data>
+  <data name="Settings_DeleteConfirm" xml:space="preserve">
+    <value>ဤစက်ပေါ်မှ သင်၏ အချက်အလက်များ အပြီးအပိုင် ဖျက်ပါမည်။ ပြန်ယူနိုင်မည် မဟုတ်ပါ။</value>
+  </data>
+  <data name="Settings_ExportData" xml:space="preserve">
+    <value>အချက်အလက် ထုတ်ယူ</value>
+  </data>
+  <data name="Settings_ExportSucceeded" xml:space="preserve">
+    <value>အချက်အလက်များကို {0} သို့ ထုတ်ယူပါပြီ။</value>
+  </data>
+  <data name="Settings_ImportData" xml:space="preserve">
+    <value>အချက်အလက် ထည့်သွင်း</value>
+  </data>
+  <data name="Settings_ImportSucceeded" xml:space="preserve">
+    <value>အချက်အလက်များ ထည့်သွင်းပါပြီ။</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>ဘာသာစကား</value>
+  </data>
+  <data name="Settings_Notifications" xml:space="preserve">
+    <value>သတိပေးချက်</value>
+  </data>
+  <data name="Settings_NotificationsEnabled" xml:space="preserve">
+    <value>သတိပေးချက် ဖွင့်ပါ</value>
+  </data>
+  <data name="Settings_Privacy" xml:space="preserve">
+    <value>ကိုယ်ရေးလုံခြုံမှု</value>
+  </data>
+  <data name="Settings_Profile" xml:space="preserve">
+    <value>ပရိုဖိုင်</value>
+  </data>
+  <data name="Settings_Title" xml:space="preserve">
+    <value>ဆက်တင်</value>
+  </data>
+  <data name="Source_LastVerified" xml:space="preserve">
+    <value>နောက်ဆုံး အတည်ပြုသည့် ရက်</value>
+  </data>
+  <data name="Source_NotVerified" xml:space="preserve">
+    <value>ဤအက်ပ်တွင် မအတည်ပြုရသေး</value>
+  </data>
+  <data name="Source_NotVerified_Help" xml:space="preserve">
+    <value>ပါဝင်သည့် အချက်အလက်ကို ဤအဖွဲ့အစည်းမှ စုစည်းထားသော်လည်း လက်ရှိ စာမျက်နှာနှင့် ပြန်မစစ်ရသေးပါ။</value>
+  </data>
+  <data name="Source_Official" xml:space="preserve">
+    <value>တရားဝင် အရင်းအမြစ်</value>
+  </data>
+  <data name="Source_Organization" xml:space="preserve">
+    <value>အဖွဲ့အစည်း</value>
+  </data>
+  <data name="Sources_Intro" xml:space="preserve">
+    <value>ဤအက်ပ်ရှိ သတ်မှတ်ချက်တိုင်းတွင် ထုတ်ပြန်သည့် အဖွဲ့အစည်း ဖော်ပြထားပါသည်။ နောက်ဆုံး အခြေအနေ စစ်ပါ။</value>
+  </data>
+  <data name="Sources_Title" xml:space="preserve">
+    <value>တရားဝင် အရင်းအမြစ်</value>
+  </data>
+  <data name="Stage_Arrival_Desc" xml:space="preserve">
+    <value>နေထိုင်ခွင့်ကတ်၊ နေထိုင်သူမှတ်ပုံတင်၊ အာမခံ၊ ဘဏ်နှင့် ဖုန်း။</value>
+  </data>
+  <data name="Stage_Arrival_Title" xml:space="preserve">
+    <value>ဂျပန်သို့ ရောက်ရှိမှု</value>
+  </data>
+  <data name="Stage_CertificateOfEligibility_Desc" xml:space="preserve">
+    <value>ဗီဇာ လျှောက်ထားခြင်းမတိုင်မီ ဂျပန်တွင် တင်သွင်းသည့် လျှောက်လွှာ ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Stage_CertificateOfEligibility_Title" xml:space="preserve">
+    <value>နေထိုင်ခွင့် အရည်အချင်း လက်မှတ်</value>
+  </data>
+  <data name="Stage_Departure_Desc" xml:space="preserve">
+    <value>လေယာဉ်လက်မှတ်၊ နေရာထိုင်ခင်း၊ ပထမအပတ်များအတွက် ကုန်ကျစရိတ်နှင့် အဆက်အသွယ်များ။</value>
+  </data>
+  <data name="Stage_Departure_Title" xml:space="preserve">
+    <value>ထွက်ခွာမှု ပြင်ဆင်မှု</value>
+  </data>
+  <data name="Stage_EmploymentOrSchool_Desc" xml:space="preserve">
+    <value>အလုပ်ကမ်းလှမ်းမှု၊ အလုပ်ခွင် အခြေအနေနှင့် အလုပ်ရှင် အမျိုးအစားကို အတည်ပြုပါ။</value>
+  </data>
+  <data name="Stage_EmploymentOrSchool_Title" xml:space="preserve">
+    <value>အလုပ်အကိုင်နှင့် စာချုပ်</value>
+  </data>
+  <data name="Stage_First30Days_Desc" xml:space="preserve">
+    <value>မိုင်နံပါတ်၊ ဒေသဆိုင်ရာ စည်းမျဉ်းများ၊ အလုပ်သွားလမ်းနှင့် အကူအညီ ရရှိနိုင်မည့် နေရာများ။</value>
+  </data>
+  <data name="Stage_First30Days_Title" xml:space="preserve">
+    <value>ပထမ ၃၀ ရက်</value>
+  </data>
+  <data name="Stage_First90Days_Desc" xml:space="preserve">
+    <value>စာရွက်စာတမ်းများ ပြန်လည်စစ်ဆေးခြင်း၊ နေထိုင်ခွင့် အခြေအနေ စောင့်ကြည့်ခြင်း။</value>
+  </data>
+  <data name="Stage_First90Days_Title" xml:space="preserve">
+    <value>ပထမ ၉၀ ရက်</value>
+  </data>
+  <data name="Stage_Preparation_Desc" xml:space="preserve">
+    <value>လိုအပ်သော ကိုယ်ရေးစာရွက်စာတမ်းများ ကြိုတင် စုစည်းပါ။</value>
+  </data>
+  <data name="Stage_Preparation_Title" xml:space="preserve">
+    <value>ကြိုတင်ပြင်ဆင်မှု</value>
+  </data>
+  <data name="Stage_Visa_Desc" xml:space="preserve">
+    <value>လက်မှတ် ရရှိပြီးနောက် ဂျပန်သံရုံးတွင် လျှောက်ထားရမည်။</value>
+  </data>
+  <data name="Stage_Visa_Title" xml:space="preserve">
+    <value>ဗီဇာ လျှောက်ထားမှု</value>
+  </data>
+  <data name="Task_AskEmployerCategory_Desc" xml:space="preserve">
+    <value>အမျိုးအစားအလိုက် လိုအပ်သည့် စာရွက်စာတမ်း ကွာပါသည်။</value>
+  </data>
+  <data name="Task_AskEmployerCategory_Title" xml:space="preserve">
+    <value>အလုပ်ရှင်၏ အမျိုးအစား မေးပါ</value>
+  </data>
+  <data name="Task_BookEmbassyAppointment_Desc" xml:space="preserve">
+    <value>သက်ဆိုင်ရာ ဂျပန်သံရုံးတွင် လုပ်ငန်းစဉ် စစ်ပါ။</value>
+  </data>
+  <data name="Task_BookEmbassyAppointment_Title" xml:space="preserve">
+    <value>သံရုံး ချိန်းဆိုမှု ယူပါ</value>
+  </data>
+  <data name="Task_BookFlight_Desc" xml:space="preserve">
+    <value>အလုပ်ရှင်နှင့် နေရာထိုင်ခင်းနှင့် ချိန်ကိုက်ပါ။</value>
+  </data>
+  <data name="Task_BookFlight_Title" xml:space="preserve">
+    <value>လေယာဉ် လက်မှတ် ယူပါ</value>
+  </data>
+  <data name="Task_CheckCoeValidity_Desc" xml:space="preserve">
+    <value>သက်တမ်းအတွင်း ဗီဇာနှင့် သွားလာမှု စီစဉ်ပါ။</value>
+  </data>
+  <data name="Task_CheckCoeValidity_Title" xml:space="preserve">
+    <value>လက်မှတ် သက်တမ်း စစ်ပါ</value>
+  </data>
+  <data name="Task_CheckPassportValidity_Desc" xml:space="preserve">
+    <value>လုပ်ငန်းစဉ်နှင့် နေထိုင်မည့် ကာလကို လုံလောက်စွာ ဖုံးလွှမ်းမှု စစ်ပါ။</value>
+  </data>
+  <data name="Task_CheckPassportValidity_Title" xml:space="preserve">
+    <value>ပတ်စပို့ သက်တမ်း စစ်ပါ</value>
+  </data>
+  <data name="Task_CollectDegreeCertificate_Desc" xml:space="preserve">
+    <value>တက္ကသိုလ်မှ တရားဝင် မိတ္တူ တောင်းခံပါ။</value>
+  </data>
+  <data name="Task_CollectDegreeCertificate_Title" xml:space="preserve">
+    <value>ဘွဲ့လက်မှတ် ရယူပါ</value>
+  </data>
+  <data name="Task_CollectEmployerDocuments_Desc" xml:space="preserve">
+    <value>လိုအပ်သည့် စာရွက်စာတမ်းသည် အမျိုးအစားအလိုက် ကွာပါသည်။</value>
+  </data>
+  <data name="Task_CollectEmployerDocuments_Title" xml:space="preserve">
+    <value>အလုပ်ရှင် စာရွက်စာတမ်းများ စုပါ</value>
+  </data>
+  <data name="Task_CollectWorkExperience_Desc" xml:space="preserve">
+    <value>ယခင် အလုပ်ရှင်များမှ သက်သေခံစာ တောင်းပါ။</value>
+  </data>
+  <data name="Task_CollectWorkExperience_Title" xml:space="preserve">
+    <value>အလုပ်အတွေ့အကြုံ သက်သေခံစာ စုပါ</value>
+  </data>
+  <data name="Task_CompleteCoeForm_Desc" xml:space="preserve">
+    <value>နောက်ဆုံး ဖောင်ကို အသုံးပြုပါ။</value>
+  </data>
+  <data name="Task_CompleteCoeForm_Title" xml:space="preserve">
+    <value>လက်မှတ် လျှောက်လွှာ ပြည့်စွက်ပါ</value>
+  </data>
+  <data name="Task_CompleteVisaForm_Desc" xml:space="preserve">
+    <value>လျှောက်ထားမည့် သံရုံး၏ ဖောင်ကို ပြည့်စွက်ပါ။</value>
+  </data>
+  <data name="Task_CompleteVisaForm_Title" xml:space="preserve">
+    <value>ဗီဇာ လျှောက်လွှာ ပြည့်စွက်ပါ</value>
+  </data>
+  <data name="Task_ConfirmAccommodation_Desc" xml:space="preserve">
+    <value>မှတ်ပုံတင်အတွက် လိပ်စာ ကြိုတင် သိထားပါ။</value>
+  </data>
+  <data name="Task_ConfirmAccommodation_Title" xml:space="preserve">
+    <value>ပထမ နေရာထိုင်ခင်း အတည်ပြုပါ</value>
+  </data>
+  <data name="Task_ConfirmJobDescription_Desc" xml:space="preserve">
+    <value>ဖော်ပြသည့် အလုပ်သည် နေထိုင်ခွင့်နှင့် ကိုက်ညီရမည်။</value>
+  </data>
+  <data name="Task_ConfirmJobDescription_Title" xml:space="preserve">
+    <value>လုပ်ငန်းတာဝန် အတည်ပြုပါ</value>
+  </data>
+  <data name="Task_EnrolInsurancePension_Desc" xml:space="preserve">
+    <value>သက်ဆိုင်သည့် စနစ်ကို အလုပ်ရှင်နှင့် မြို့တော်ခန်းတွင် မေးပါ။</value>
+  </data>
+  <data name="Task_EnrolInsurancePension_Title" xml:space="preserve">
+    <value>အာမခံနှင့် ပင်စင် အကြောင်း စုံစမ်းပါ</value>
+  </data>
+  <data name="Task_GetMobilePhone_Desc" xml:space="preserve">
+    <value>အခြား လုပ်ငန်းစဉ်များအတွက် ဂျပန် ဖုန်းနံပါတ် လိုပါသည်။</value>
+  </data>
+  <data name="Task_GetMobilePhone_Title" xml:space="preserve">
+    <value>မိုဘိုင်းဖုန်း ရယူပါ</value>
+  </data>
+  <data name="Task_LearnCommuteRoute_Desc" xml:space="preserve">
+    <value>လမ်းကြောင်း၊ အချိန်နှင့် လက်မှတ် အထူး လိုမလို စစ်ပါ။</value>
+  </data>
+  <data name="Task_LearnCommuteRoute_Title" xml:space="preserve">
+    <value>အလုပ်သွားလမ်း စစ်ပါ</value>
+  </data>
+  <data name="Task_LearnGarbageRules_Desc" xml:space="preserve">
+    <value>အမှိုက် ခွဲခြားမှုနှင့် သိမ်းဆည်းရက် ဒေသအလိုက် ကွာသည်။</value>
+  </data>
+  <data name="Task_LearnGarbageRules_Title" xml:space="preserve">
+    <value>အမှိုက် စည်းမျဉ်း လေ့လာပါ</value>
+  </data>
+  <data name="Task_NoteResidenceCardExpiry_Desc" xml:space="preserve">
+    <value>သက်တမ်း မကုန်မီ ကြိုတင် သတိပေးချက် သတ်မှတ်ပါ။</value>
+  </data>
+  <data name="Task_NoteResidenceCardExpiry_Title" xml:space="preserve">
+    <value>နေထိုင်ခွင့်ကတ် သက်တမ်း မှတ်ပါ</value>
+  </data>
+  <data name="Task_OpenBankAccount_Desc" xml:space="preserve">
+    <value>လစာအတွက် လိုအပ်သည်။ ဘဏ်အလိုက် လိုအပ်ချက် ကွာသည်။</value>
+  </data>
+  <data name="Task_OpenBankAccount_Title" xml:space="preserve">
+    <value>ဘဏ်အကောင့် ဖွင့်ပါ</value>
+  </data>
+  <data name="Task_PrepareCoePhotograph_Desc" xml:space="preserve">
+    <value>အရွယ်အစားနှင့် ရိုက်ထားသည့် အချိန် သတ်မှတ်ချက် စစ်ပါ။</value>
+  </data>
+  <data name="Task_PrepareCoePhotograph_Title" xml:space="preserve">
+    <value>ဓာတ်ပုံ ပြင်ဆင်ပါ</value>
+  </data>
+  <data name="Task_PrepareInitialMoney_Desc" xml:space="preserve">
+    <value>ပထမလစာ နှောင်းနိုင်သဖြင့် ကြိုတင် စီစဉ်ပါ။</value>
+  </data>
+  <data name="Task_PrepareInitialMoney_Title" xml:space="preserve">
+    <value>ပထမအပတ်များအတွက် ကုန်ကျစရိတ် ပြင်ဆင်ပါ</value>
+  </data>
+  <data name="Task_PrepareJapaneseStudy_Desc" xml:space="preserve">
+    <value>တရားဝင် သတ်မှတ်ချက် မဟုတ်သော်လည်း အလွန် အထောက်အကူ ဖြစ်ပါသည်။</value>
+  </data>
+  <data name="Task_PrepareJapaneseStudy_Title" xml:space="preserve">
+    <value>ဂျပန်စာ ဆက်လက် လေ့လာပါ</value>
+  </data>
+  <data name="Task_ReceiveEmploymentContract_Desc" xml:space="preserve">
+    <value>လက်မှတ်ရေးထိုးမီ တာဝန်၊ လစာ၊ အလုပ်ချိန် ကို ဖတ်ပါ။</value>
+  </data>
+  <data name="Task_ReceiveEmploymentContract_Title" xml:space="preserve">
+    <value>အလုပ်ခွင် အခြေအနေ စာချုပ် လက်ခံပါ</value>
+  </data>
+  <data name="Task_ReceiveMyNumber_Desc" xml:space="preserve">
+    <value>နေထိုင်သူများအား ထုတ်ပေးသည့် နံပါတ် ဖြစ်သည်။</value>
+  </data>
+  <data name="Task_ReceiveMyNumber_Title" xml:space="preserve">
+    <value>မိုင်နံပါတ် အကြောင်း စုံစမ်းပါ</value>
+  </data>
+  <data name="Task_ReceiveResidenceCard_Desc" xml:space="preserve">
+    <value>လေဆိပ်တွင် ရနိုင်သည် သို့မဟုတ် လိပ်စာသို့ ပို့သည်။</value>
+  </data>
+  <data name="Task_ReceiveResidenceCard_Title" xml:space="preserve">
+    <value>နေထိုင်ခွင့်ကတ် လက်ခံပါ</value>
+  </data>
+  <data name="Task_RegisterResidence_Desc" xml:space="preserve">
+    <value>အိမ်ရာ ရောက်ပြီးနောက် မြို့တော်ခန်း သွားပါ။</value>
+  </data>
+  <data name="Task_RegisterResidence_Title" xml:space="preserve">
+    <value>မြို့တော်ခန်းတွင် မှတ်ပုံတင်ပါ</value>
+  </data>
+  <data name="Task_ReviewDocuments_Desc" xml:space="preserve">
+    <value>သက်တမ်း ကုန်မကုန်နှင့် မိတ္တူ၊ ပြန်ဆိုချက် ပြည့်စုံမှု စစ်ပါ။</value>
+  </data>
+  <data name="Task_ReviewDocuments_Title" xml:space="preserve">
+    <value>စာရွက်စာတမ်းအားလုံး ပြန်စစ်ပါ</value>
+  </data>
+  <data name="Task_SaveEmergencyContacts_Desc" xml:space="preserve">
+    <value>အလုပ်ရှင်၊ မိသားစုနှင့် သံရုံး ဖုန်းနံပါတ်များ သိမ်းပါ။</value>
+  </data>
+  <data name="Task_SaveEmergencyContacts_Title" xml:space="preserve">
+    <value>အရေးပေါ် အဆက်အသွယ် သိမ်းပါ</value>
+  </data>
+  <data name="Task_SaveLocalEmergencyInfo_Desc" xml:space="preserve">
+    <value>အနီးဆုံး ဆေးရုံ၊ ဘေးလွတ်ရာ နေရာနှင့် ဖုန်းနံပါတ်များ။</value>
+  </data>
+  <data name="Task_SaveLocalEmergencyInfo_Title" xml:space="preserve">
+    <value>ဒေသ အရေးပေါ် အချက်အလက် မှတ်ပါ</value>
+  </data>
+  <data name="Task_TrackCoeProgress_Desc" xml:space="preserve">
+    <value>တင်သည့် ရက်စွဲနှင့် အကြောင်းပြန်ချက် မှတ်ထားပါ။</value>
+  </data>
+  <data name="Task_TrackCoeProgress_Title" xml:space="preserve">
+    <value>လျှောက်လွှာ အခြေအနေ စောင့်ကြည့်ပါ</value>
+  </data>
+  <data name="Task_TranslateDegreeCertificate_Desc" xml:space="preserve">
+    <value>အခြားဘာသာ စာရွက်များအတွက် ဂျပန်ဘာသာ ပြန်ဆိုချက် လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Task_TranslateDegreeCertificate_Title" xml:space="preserve">
+    <value>ဂျပန်ဘာသာ ပြန်ဆိုပါ</value>
+  </data>
+  <data name="Task_UnderstandTaxBasics_Desc" xml:space="preserve">
+    <value>အခွန်များသည် လက်ထဲရသည့် လစာအပေါ် အကျိုးသက်ရောက်သည်။</value>
+  </data>
+  <data name="Task_UnderstandTaxBasics_Title" xml:space="preserve">
+    <value>အခွန် အခြေခံ နားလည်ပါ</value>
+  </data>
+  <data name="TriState_No" xml:space="preserve">
+    <value>မဟုတ်ပါ</value>
+  </data>
+  <data name="TriState_Unknown" xml:space="preserve">
+    <value>မသိပါ</value>
+  </data>
+  <data name="TriState_Yes" xml:space="preserve">
+    <value>ဟုတ်ကဲ့</value>
+  </data>
+  <data name="Validation_AmountPositive" xml:space="preserve">
+    <value>သုညထက် ကြီးသော ပမာဏ ထည့်ပါ။</value>
+  </data>
+  <data name="Validation_DateRequired" xml:space="preserve">
+    <value>ရက်စွဲ ရွေးပါ။</value>
+  </data>
+  <data name="Validation_DeadlineInPast" xml:space="preserve">
+    <value>ထိုရက်စွဲ လွန်ပါပြီ။</value>
+  </data>
+  <data name="Validation_ExpiryBeforeIssue" xml:space="preserve">
+    <value>သက်တမ်း ကုန်ရက်သည် ထုတ်ပေးရက်ထက် အလျင် မဖြစ်နိုင်ပါ။</value>
+  </data>
+  <data name="Validation_FileTooLarge" xml:space="preserve">
+    <value>ဖိုင်သည် {0} MB ထက် ကြီးပါသည်။</value>
+  </data>
+  <data name="Validation_FileTypeNotAllowed" xml:space="preserve">
+    <value>PDF၊ JPG နှင့် PNG ဖိုင်များသာ တွဲနိုင်ပါသည်။</value>
+  </data>
+  <data name="Validation_IssueDateInFuture" xml:space="preserve">
+    <value>ထုတ်ပေးရက်သည် အနာဂတ် မဖြစ်နိုင်ပါ။</value>
+  </data>
+  <data name="Validation_NameRequired" xml:space="preserve">
+    <value>နာမည် ထည့်ပါ။</value>
+  </data>
+  <data name="Validation_ReminderDaysRange" xml:space="preserve">
+    <value>၀ မှ ၃၆၅ ရက် အတွင်း ရွေးပါ။</value>
+  </data>
+  <data name="Validation_TitleRequired" xml:space="preserve">
+    <value>အကြောင်းအရာ ထည့်ပါ။</value>
+  </data>
+  <data name="Warning_DeadlineOverdue" xml:space="preserve">
+    <value>{0} ရက်လွန်ပါပြီ။</value>
+  </data>
+  <data name="Warning_DocumentExpired" xml:space="preserve">
+    <value>{0} သက်တမ်း ကုန်ပါပြီ။</value>
+  </data>
+  <data name="Warning_DocumentExpiring" xml:space="preserve">
+    <value>{0} သက်တမ်း {1} ရက် ကျန်ပါသည်။</value>
+  </data>
+  <data name="Warning_DocumentTooOld" xml:space="preserve">
+    <value>{0} ထုတ်ပေးသည့် ရက်စွဲ ရှေးလွန်းနိုင်ပါသည်။</value>
+  </data>
+  <data name="Warning_MissingRequiredDocument" xml:space="preserve">
+    <value>{0} မရှိသေးပါ။</value>
+  </data>
+  <data name="Warning_PassportExpiring" xml:space="preserve">
+    <value>ပတ်စပို့ သက်တမ်း {0} ရက် ကျန်ပါသည်။</value>
+  </data>
+  <data name="Warning_TranslationMissing" xml:space="preserve">
+    <value>{0} အတွက် ဂျပန်ဘာသာ ပြန်ဆိုချက် လိုအပ်ပါသည်။</value>
+  </data>
+  <data name="Warning_UnansweredQuestions" xml:space="preserve">
+    <value>မဖြေဆိုသေးသော အချက်များအတွက် {0} ခု မဆုံးဖြတ်နိုင်ပါ။</value>
+  </data>
+</root>

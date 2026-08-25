@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="JPN_Path.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    Title="JPN Path"
+    FlyoutBehavior="Disabled">
+
+    <!--
+        Tab titles are deliberately not bound here. The Windows shell renderer
+        caches the title of a tab that is not selected, so a binding that re-reads
+        on a language change never reaches it. The code-behind assigns the titles
+        instead, and reassigns them whenever the language changes.
+    -->
+    <TabBar>
+        <ShellContent
+            x:Name="HomeTab"
+            ContentTemplate="{DataTemplate views:HomePage}"
+            Route="home" />
+
+        <ShellContent
+            x:Name="ChecklistTab"
+            ContentTemplate="{DataTemplate views:ChecklistPage}"
+            Route="checklist" />
+
+        <ShellContent
+            x:Name="DocumentsTab"
+            ContentTemplate="{DataTemplate views:DocumentsPage}"
+            Route="documents" />
+
+        <ShellContent
+            x:Name="DeadlinesTab"
+            ContentTemplate="{DataTemplate views:DeadlinesPage}"
+            Route="deadlines" />
+
+        <ShellContent
+            x:Name="GuideTab"
+            ContentTemplate="{DataTemplate views:GuidePage}"
+            Route="guide" />
+
+        <ShellContent
+            x:Name="MoreTab"
+            ContentTemplate="{DataTemplate views:MorePage}"
+            Route="more" />
+    </TabBar>
+
+</Shell>

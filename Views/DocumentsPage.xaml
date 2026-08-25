@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<views:ContentPageBase
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:views="clr-namespace:JPN_Path.Views"
+    xmlns:vm="clr-namespace:JPN_Path.ViewModels"
+    xmlns:items="clr-namespace:JPN_Path.ViewModels.Items"
+    xmlns:loc="clr-namespace:JPN_Path.Localization"
+    x:Class="JPN_Path.Views.DocumentsPage"
+    x:DataType="vm:DocumentsViewModel"
+    Title="{loc:Translate Nav_Documents}">
+
+    <Grid RowDefinitions="Auto,Auto,*">
+
+        <VerticalStackLayout Grid.Row="0" Padding="16,16,16,8" Spacing="10">
+            <Label Style="{StaticResource ScreenTitle}"
+                   Text="{loc:Translate Documents_Title}"
+                   SemanticProperties.HeadingLevel="Level1" />
+
+            <SearchBar Text="{Binding SearchText}"
+                       Placeholder="{loc:Translate Action_Search}"
+                       MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+
+            <FlexLayout Wrap="Wrap" AlignItems="Center">
+                <HorizontalStackLayout Margin="0,0,16,4" Spacing="6">
+                    <CheckBox IsChecked="{Binding ShowOnlyMandatory}"
+                              MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                    <Label Style="{StaticResource BodyText}"
+                           VerticalOptions="Center"
+                           Text="{loc:Translate Checklist_FilterMandatory}" />
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Margin="0,0,16,4" Spacing="6">
+                    <CheckBox IsChecked="{Binding ShowNeedingAttention}"
+                              MinimumHeightRequest="{StaticResource MinimumTouchTarget}" />
+                    <Label Style="{StaticResource BodyText}"
+                           VerticalOptions="Center"
+                           Text="{loc:Translate Home_Warnings}" />
+                </HorizontalStackLayout>
+            </FlexLayout>
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="1" Padding="16,0" Spacing="6">
+            <ActivityIndicator IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}" HorizontalOptions="Center" />
+
+            <Label Style="{StaticResource ErrorText}"
+                   Text="{Binding ErrorMessage}"
+                   IsVisible="{Binding HasError}" />
+
+            <Label Style="{StaticResource MutedText}"
+                   Text="{loc:Translate Documents_Empty}"
+                   IsVisible="{Binding IsEmpty}" />
+        </VerticalStackLayout>
+
+        <CollectionView Grid.Row="2" Margin="16,8,16,16" ItemsSource="{Binding Items}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="items:RequirementItemViewModel">
+                    <Border Style="{StaticResource Card}" Margin="0,0,0,10">
+                        <VerticalStackLayout Spacing="6">
+
+                            <Label Style="{StaticResource ItemTitle}" Text="{Binding LocalizedName}" />
+
+                            <!-- The official Japanese term stays visible alongside the translation. -->
+                            <Label Style="{StaticResource JapaneseTerm}" Text="{Binding SecondaryName}" />
+
+                            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="6">
+                                <Label Grid.Column="0" Style="{StaticResource StatusGlyph}" Text="{Binding LevelGlyph}" />
+                                <Label Grid.Column="1"
+                                       Style="{StaticResource StatusText}"
+                                       Text="{Binding LevelText}"
+                                       TextColor="{Binding Level, Converter={StaticResource StatusColor}}" />
+                            </Grid>
+
+                            <Label Style="{StaticResource MutedText}" Text="{Binding Reason}" />
+
+                            <Label Style="{StaticResource MutedText}"
+                                   Text="{Binding ConditionSummary}"
+                                   IsVisible="{Binding HasConditionSummary}" />
+
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                                <Label Grid.Column="0" Style="{StaticResource MutedText}" Text="{Binding ProvidedByText}" />
+                                <Label Grid.Column="1" Style="{StaticResource StatusText}" Text="{Binding StatusText}" />
+                            </Grid>
+
+                            <Label Style="{StaticResource MutedText}"
+                                   Text="{loc:Translate Source_NotVerified}"
+                                   IsVisible="{Binding SourceNeedsVerification}" />
+
+                            <HorizontalStackLayout Spacing="8">
+                                <Button Style="{StaticResource PrimaryButton}"
+                                        Text="{loc:Translate Action_Edit}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DocumentsViewModel}}, Path=OpenDetailCommand}"
+                                        CommandParameter="{Binding .}" />
+
+                                <Button Style="{StaticResource SecondaryButton}"
+                                        IsVisible="{Binding HasSource}"
+                                        Text="{loc:Translate Action_OpenSource}"
+                                        Command="{Binding Source={RelativeSource AncestorType={x:Type vm:DocumentsViewModel}}, Path=OpenSourceCommand}"
+                                        CommandParameter="{Binding .}" />
+                            </HorizontalStackLayout>
+                        </VerticalStackLayout>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+
+</views:ContentPageBase>
